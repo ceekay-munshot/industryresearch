@@ -1,7 +1,7 @@
 {
   "sources": {
     "google-news-industry": {
-      "last_fetched": "2026-11-29T12:51:23.888Z",
+      "last_fetched": "2026-11-29T22:27:04.978Z",
       "last_epoch": 1795865703000,
       "etag": null,
       "last_modified": null,
@@ -61,19 +61,18 @@
       ]
     },
     "gdelt-industry": {
-      "last_fetched": "2026-11-29T12:51:46.947Z",
+      "last_fetched": "2026-11-29T22:27:10.240Z",
       "last_epoch": 0,
       "etag": null,
       "last_modified": null,
       "seen": []
     },
     "google-news-companies": {
-      "last_fetched": "2026-11-29T12:51:47.536Z",
-      "last_epoch": 1795933821000,
+      "last_fetched": "2026-11-29T22:27:10.986Z",
+      "last_epoch": 1795972265000,
       "etag": null,
       "last_modified": null,
       "seen": [
-        "CBMipwFBVV95cUxOQkszWFdyeThiWU4xdXRFaGJpNW1haDBKeF9LdzQ0T1ViWnVIX3h2TzlKNGlWSkRueTdKb1p4V2k4V1FabjRubmVqajFMUDJOTnZIclRHRFZqQnQ5aHNWMWRYNzRqbzVhR3V3YmZDeWJsRV9YaVdZbFVMMFB0cHJSclZJYVhNOFJQMnNaSDBXQktJMkZ5bmp2VHZsOTM5WnNGcE5VTVktdw",
         "CBMingFBVV95cUxNQnE3QU9ZaHJEa1ZzaFdlNy1VOEVHU0hOaVlRT1M2cWk1ZkhydHlvTEM4UTVfUjFFbUhVVVhSV0pjc1piOFI5cFZDaS02bFBIb0ZwSEVzemw3MktBdklFNUtYTHNMeDFwU2VGMWRuUzhBYlFlRVZGajJDanphaFU1M1AxcWE1cll5SllHRGJJU2hkTEJHMDQwVnRLdDN6Zw",
         "CBMipwFBVV95cUxPMEhIYTBvem55aEMtaTY2TjNIaTZKOFB2NlQ0eEdyMDZIdTV4MnVWWXZHbFdHZEF6T2d1aUNkVjYzb3FKN0lyU014b3E4UlFlSzNvQjVhR2U4ajVOWGhDLVRhVktLRGlSbXdCa0FjUnBseXpyenBYdzlWYmRZVVBqNk1BaEN4bTU4NkJDd3RvQjc2M3Rra0dQM0d0cWZibENTRUxydmRxUQ",
         "CBMid0FVX3lxTE5xbk9yclRzblc1VFQ0aW9FTzAxZ3B6MXVxNFRMaEZZWm9OLV9vNFhtS04xUTB1dXVFaWFISUpjUUpzNUxtXzk0a3pHYmNLR3RLSmZuX0k0Y2tyeEh0V1V6eUVGR0VaV1F4R0RwQXpsZVdiVEJQbm9R",
@@ -372,14 +371,15 @@
         "CBMinAFBVV95cUxNRFd3bjhtS0JRbE5TNW5CWmUxeEc3Z3l4ZnJyQWEwdG1kci1YaTZhV0ZQb284WFFXdXhsRVRTTDlrTC1saXV6cEloUlRGWkN1eXJoOWYxdHlmajh3eXp1eGYwZTNoYmZIUlhSX2UyNjBwQ3FFbEpHQ1V1cWc0R3BDX0pVSEZ1TWtqZnJ3TnlJU3lOVHUwRVlzMV9pNWc",
         "CBMiXkFVX3lxTFBOTGxuLWtSZUhKQzBkY1NETU0wajM0TWJ4M2hBMVcxb1I3dDBLVnVZLVg3VXRmTUdCZ3I3bExLZHE0VGpmTGhtdU1vczRPcWFRdDZtdVhuaXlBQWxGT2c",
         "CBMiQkFVX3lxTFBaaC1jOWFMRTd2Yno1Y0pydDNIVFhPcVJ6UmpxbEVnZUtCTEdYS0ZSNTBhVl9XOGU1YXdmS0cxaU5uQQ",
-        "CBMiggFBVV95cUxQMDZWbTBwNWkyWVhQZ2ZpakZZS3UzR2k4MGNtNVBhUm5QSTg3T2t5VXdhZnBUMDV5ZlJSY25DN0RKTUwzcVdta01BZjVEb2x6Wnd5MC12ZGRzQXBpbWZyem5UR2Q4NHA2eFJrNy1LbUtRRWM3OVlpbTBZLWVhT0RQQy13"
+        "CBMiggFBVV95cUxQMDZWbTBwNWkyWVhQZ2ZpakZZS3UzR2k4MGNtNVBhUm5QSTg3T2t5VXdhZnBUMDV5ZlJSY25DN0RKTUwzcVdta01BZjVEb2x6Wnd5MC12ZGRzQXBpbWZyem5UR2Q4NHA2eFJrNy1LbUtRRWM3OVlpbTBZLWVhT0RQQy13",
+        "CBMi8AFBVV95cUxOeW0wMFB3SDctQzlhajljWXRSM3lrRTNFbzV4cWdtNjJ6dEg2Q211a2h4ZWgwQVNaVGRobFk5aXkzanJCY3ZBNGQ4elVHSVN2a2toSldUV2RUZ19zUEE1cjhKck5HMzBjcFlPN0xma3pZN0ZkejNLa3JLOFoxOVMxY3l3Y1o2eFM1bjEtcFNISlE1RUQ0bUl0RmppX01mUVZMZjAtVy1zYnV5d3JnOHB1UjBHaGdhR2UtcmdHMGdXVTB1YmhnZ010eDBjOGRQSmttV3ZFa01NcmdoaU5FMkFmX1V4c2hLQTJoR0c3NkN2enM"
       ]
     },
     "et-industry": {
-      "last_fetched": "2026-11-29T12:51:47.596Z",
+      "last_fetched": "2026-11-29T22:27:11.024Z",
       "last_epoch": 1794224581000,
-      "etag": "\"059e2f76739d108cdc77e1a68d977ec33-gzip\"",
-      "last_modified": "Sun, 29 Nov 2026 12:37:19 GMT",
+      "etag": "\"0baf9120ef10297eae056e1c39b8d8348-gzip\"",
+      "last_modified": "Sun, 29 Nov 2026 22:18:04 GMT",
       "seen": [
         "https://economictimes.indiatimes.com/industry/transportation/railways/started-turning-waste-plastic-into-railway-sleepers-in-2015-australia-now-has-sleepers-that-could-last-up-to-50-years-amp-keep-tonnes-of-plastic-out-of-landfills/slideshow/134673600.cms",
         "https://economictimes.indiatimes.com/industry/indl-goods/svs/chem-/-fertilisers/srf-ltd-announces-600-crore-aluminium-foil-manufacturing-plant-in-madhya-pradesh-for-battery-applications/articleshow/135090288.cms",
@@ -387,7 +387,7 @@
       ]
     },
     "moneycontrol-business": {
-      "last_fetched": "2026-11-29T12:51:47.681Z",
+      "last_fetched": "2026-11-29T22:27:11.063Z",
       "last_epoch": 0,
       "etag": null,
       "last_modified": "Mon, 03 Jun 2024 17:36:31 GMT",
