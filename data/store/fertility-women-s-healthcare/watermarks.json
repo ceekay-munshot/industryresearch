@@ -1,27 +1,25 @@
 {
   "sources": {
     "google-news-industry": {
-      "last_fetched": "2026-11-29T00:56:36.703Z",
+      "last_fetched": "2026-11-29T12:48:37.591Z",
       "last_epoch": 0,
       "etag": null,
       "last_modified": null,
       "seen": []
     },
     "gdelt-industry": {
-      "last_fetched": "2026-11-29T00:57:05.795Z",
+      "last_fetched": "2026-11-29T12:48:55.867Z",
       "last_epoch": 0,
       "etag": null,
       "last_modified": null,
       "seen": []
     },
     "google-news-companies": {
-      "last_fetched": "2026-11-29T00:57:06.953Z",
-      "last_epoch": 1795788360000,
+      "last_fetched": "2026-11-29T12:48:56.881Z",
+      "last_epoch": 1795932948000,
       "etag": null,
       "last_modified": null,
       "seen": [
-        "CBMitgFBVV95cUxPeTZ2T0hLQ0F6eWJlX1hCY0U3Tmo3bC1Qb1YwbXdJcnhqcTd2NDhfSlNraHZhRWY2TjNPbzJHRHRVaXFod2dRM2premZzS2x3eGNBc241Z194V0lIQWUtcEROZkltM2hHaVVKUk03Rl9sdE10dnFLQjJ5S3RxOXFibWtUaF91cTN4N05HQ2ItcnF2NFduUWtlb2dvSlVzbHMtTjE0V0RzeXRrWEtMdTRDVkU3MmN0dw",
-        "CBMi0AFBVV95cUxOYVY1cTVDcFJhakVLNVZCaC1idk00WW5iOVBMNjhyQmFWd2FqdjhlZlRyT0RBaXU0R2g0WlpvZll1OUVCX2drYVFpTS1YeG5oRUtNQmhYZld5Um1FUk9GaExYTzlRZnpsLXJwSUtoVkhCZXJnVTk3WEZNZVlDWktZV0UwdXpVZlpEUXRnaVFCZ0I5VGI5bU5LM1B0bUFTSFo3dUE5SUNiak92eDZSLVA0S3hqOVNEUDJCSXlaRHJVSTFEeGQxQ1BOWm9hdW1OWjUt0gHWAUFVX3lxTFA5N2syTjU4SVpWUnVTMlA3SVY3cXF1X3M2YV9TdWdHT0NLdU40VDhWM29lSEJjbUZqQnpHV0hwaVFHMTI3dWYyZ1BHY0tGaHQtanVWazQ4YWZzSm9LUHFHT1hZY3JKMXhyeXhMeGpvemFmYWlTbllqczJLdERzTmIxdDBFbXE1bTFCVlZkSUlQVFluWGpHaWx6cHJDaG8wUXVsektaWVQ1ZHVxZ05ybW5JV1lkb0hWeGE2SFdDWDh2UWIyTWo4VUlJdHlYa3pYVnFWNWZESnc",
         "CBMiwgFBVV95cUxQVWJtTkM3U25QTEJaaEtxbTB6d2tkMDBicEFDTS1HR1BLcXB3TGY2VE5DTkZTekt1a0JGbmFtYTFScUM0REFEX0d5Y2VfdGM3YlU1dmdSVWJUZmYyWUdWYnRtMjRZT1l0SWNvUVJzMTcwdkZ2YS1BUU5iSHpEOTRkT05PdS1fdWRiOVZOdzZqajA2X3hmdEtETk5qVlpKZTY0VHRKVm5DdXJhb2lGcl9pZDRubzJQRVRjRVFlS2ZyaHR3dw",
         "CBMiyAFBVV95cUxNaWlEemdITTMyOGIzSFRWbXJwRFM1N0NIUnNITGVXNTkzWFNCc0c1eW9JSmZEWm83UDZWZEFaeXZETm9INnZfOU9TMkY1TlE3RzJjNVQ4MW1VZ1ZYRk5YR1l5ODV3SmtaeXRNR3lDa0xtMHVnaS1WTnFuTXZqVjB0MXdaT19feHcxcjhwUl90NFBMOF9nV05xcU5NMWNiTXBxN2h4QUZ6V18yRDRGbDA2MFlsVm92NXRBOGRRRmpiMVljOG9MenkyVdIBzwFBVV95cUxNSjVBVEN6ZkhmSGg2MEdoQ2NTUU4zRlRyYzZseW95dERYWmRKMER5YnlneWd1ZzViZC1xaXp0eGZlZ190Q01UOGhoZ2FBTjZBazhSSjg3alZ3SWJkUGRIT21jMTBhQUxwXzdlUDltSnJSMnZuV041SkFvdUdST2s2ejhxdER2UGVPTWlVVC1CVXVGbTI4VU5RMk1iVGdzaUZMX0tCcnU5bVR0alN2SHhXUmFqemlDV3M4cFlWeFFlY29pczFzbnl5bHlsUHJXa28",
         "CBMi9gFBVV95cUxOYnhPVFU5cmdnb1VtekhfOGp3Um56TE1CcnFmVWVpYm9xeHNMNWVnbWJGd3lHOUhfTEZGamJ4SFlOQTZjRndTOGlObENCYm5OOVVoVlVkdXhfTmg1emtJa3JDUExQVno3elZQN3NIWm5BX0IzeVZnWFFNZ1o0Rkk5bzdHSFZUSURYUl9BVmhXZEhucTRjcHRLZTRPeU5oN0N3b3pOb3JoWWgxTkhfa1lEbXFWQko1RXRLdWFieVRSV294LUt0ZWJmMnhELTNJZF9naXo3R1ZjR2t5WGE1VzBWT01HV3NuTjNvWGVqMlA2VExsR0xIWmfSAfsBQVVfeXFMTkpDanZrb2JBeHN0WmEwM3pLYlozVm5nUDNkWjV2Z0xReTFmQlhLdmJONEFUMzg3YzVVOUREUVZDc3JoSkg5Wmt4WnJNb3M0bENTY3czeVI0NWhiZmpxMlMxM2p6VGxJLUNuTzJESHVtbThYSjUxMzlVQ19xR0UzSHRBZ3Aza2EzTXJKY2pzdnNxVlliWmlnWkFNRzljbU15ckRjYUxPOEVhQzhzSldhcDhpdVpFTGswblRkYVhnZkZBNDF1UFJFdkJqUHNiM1VrWUNFc0oxZmlhVnVUWWxKUkM2dTY3Nko2REJ5TDMyTmhqYUZHWXZTNzkteEE",
@@ -319,17 +317,17 @@
         "CBMiiAJBVV95cUxNSV8tdXMyNHFKMUFyblAzQ1Etdm9yT0R0ZlRmNTFEQll6ajBRYUMxNnBMQWlFc1BucnZhWjd6MUVYMTdyeklka2Z6YlJLcl9FUnA0bU1wZS1pUnNURFJPM0NMYW5FeEtVRUVHNWgyek1FQXVGbUxvNXZ1eXRfT0lkbDZnRk1lUGVUY3JKZ0psU2xCZXFBQUs3WTRXNmlXT1MyZzUtdHJIQ3NBRzBuanlUUGpJclFwSEFzRmtaY1NaVEVsSVo5WEJGcWFWZHFxSUVFdGwxTWlhZGtQWkRFSkdrNHpFV0Rhbzc3Q0ZYU1ZQdWV1VGdDd3J0VW9saTMzTFotaFlPQjdYYmPSAYgCQVVfeXFMTUlfLXVzMjRxSjFBcm5QM0NRLXZvck9EdGZUZjUxREJZemowUWFDMTZwTEFpRXNQbnJ2YVo3ejFFWDE3cnpJZGtmemJSS3JfRVJwNG1NcGUtaVJzVERSTzNDTGFuRXhLVUVFRzVoMnpNRUF1Rm1MbzV2dXl0X09JZGw2Z0ZNZVBlVGNySmdKbFNsQmVxQUFLN1k0VzZpV09TMmc1LXRySENzQUcwbmp5VFBqSXJRcEhBc0ZrWmNTWlRFbElaOVhCRnFhVmRxcUlFRXRsMU1pYWRrUFpERUpHazR6RVdEYW83N0NGWFNWUHVldVRnQ3dydFVvbGkzM0xaLWhZT0I3WGJj",
         "CBMi1gFBVV95cUxNSEJzQWtxT1RqY0tfM0djTEI1Z0d1S1VoajFjVnNONHdhTHRDM09MbVhWWU9IeFV5Y0lOM3NCMVVTYk8wUE5CdWprNGhHVHdBNDZlanFvemdRWVQwVTlmUmc3aEJManVHczZ4RlFIbE45UEc0NXh3ZUUtODQ2bE1EaHpIMVRwTldPdUNiU2xwNF83UzZJMFloV1NDOW4tdTBISWVzbWZQMER6TUtpWGtDY2ZQWnVBQldKb3A2blhfeDhjdUoxUWo3WHp6S2JpYXpKNEg3dG9B",
         "CBMi4gFBVV95cUxQclBHTTA1OEVaRWNMMUxoNmNicWNRNU9zSHpVcmZBSHQyTlVwTGt6ZF9DSVkyRDVsM2JkSm8yRXhndV9OZDR3OC1hb1JmZDlQbnFJVFRyUVVMVEFqYTJEaVg2WldtN0Z2d1RWZGtuWThIRzJWWGlMOWhnb3l1aFQtQ3JWZzFnMHBtb01QYnl0NVBiSVY0LXQzeFNIcWs2NDdjeWExUU94N0JoOWZpOTZnV2gwUXZiQm5rQjNSUVpMbEYxZFpkUzdUZFBRVmR5QmpZNTNkcnhGYWRqQWVpb1Zzc0xB",
-        "CBMi_gFBVV95cUxPNmNTMmhsYWR1T2dQZkdsVkRGbFFwYTF3SnZ1ZmpDM1Vxd3ZTTEo5UzM4MGtITEQ4RzB6NldSajBRdzBrMFB3QzF5dFNEdTlVb2FSV0ZtZGlScmR1VFBSU0wxdzZkc1FRcE1BUmhfYXVqVXNHT0dSeG9YeTZzQnJQRDVkQWU4UEY0LUQ0aGp6ZHI0Rl9tVUJPZFNIWFA4bDduQ3BzVHNub1pjV3pPT1hpRVdjYm5aQi1SdGlhX2hYQXZfMm92a0VHUlJfdjAteWFEUjZQZjhNOGt6bThBX3Bhc0tFLVdfQmp5ZTNlb2pueFJUSXRzNDdsajhMT1hMQQ"
+        "CBMi_gFBVV95cUxPNmNTMmhsYWR1T2dQZkdsVkRGbFFwYTF3SnZ1ZmpDM1Vxd3ZTTEo5UzM4MGtITEQ4RzB6NldSajBRdzBrMFB3QzF5dFNEdTlVb2FSV0ZtZGlScmR1VFBSU0wxdzZkc1FRcE1BUmhfYXVqVXNHT0dSeG9YeTZzQnJQRDVkQWU4UEY0LUQ0aGp6ZHI0Rl9tVUJPZFNIWFA4bDduQ3BzVHNub1pjV3pPT1hpRVdjYm5aQi1SdGlhX2hYQXZfMm92a0VHUlJfdjAteWFEUjZQZjhNOGt6bThBX3Bhc0tFLVdfQmp5ZTNlb2pueFJUSXRzNDdsajhMT1hMQQ",
+        "CBMi0AFBVV95cUxPb29wZGM4bGNPQjhNZmFMNUU1YTdGTUlsaC1xdnRhNkVJME1fcFJYa3N6SUJ1cmRPb05TRVFIMmk0ckg2azhJbGFLUWNjX2hkYkwyUi14R003aldxa3BOTzBkbHN0emxEMjlxcHJQMnpCNE8xa0VxZ3R0MFVTLVhhMEk1RkhYWXhxYVdUNXRGNENsaU0wMzMwQTJvSWpEMzRHUnhXTW50VVpyaG56VWFiTHVLWFRBLTRuR1YzTWRLVFVmanRxejhKOE9iTnZtRENh0gHWAUFVX3lxTE1JUWlXQVRTRWxUUGJPRmxEYlRtTEN0aHR0QWRrWGR2YmxGQkVxWHpWcWVMem9pbTc0OXhfOVotcGxhdlF0d3pzX0RuWVEzbWJyY3pPaHZUS05pTDZ4di1IbHBITEZuQkRHZko0UGNZb2J3dmV4Nm1IV1M4OWFfM2FIU1N2ejEzYTVJV1lDaEJsaDRXay1pQXdUc0ptUXlFR1hFTDBvd1Azc1dIN2RxLVU1cnJhdDQ2VjlJTjIyMUVneTAtTFh1SXc3Vk0wa3owaDhMY0VVNWc",
+        "CBMiuwFBVV95cUxOcTQ1RUd1aVJTQWNvVUZueE50QUlyWEt3ZWdrRlFTOExiN21sZHFuUjBpcWZ1bE1GN2FaV2gtLVZlQWkyTFRqbE9fVzNLdlZqWFI0c1JwUVh0ZFNCN2N1SW9aNzdnQnBUNmtiWENyUXg4QTFiT3M2Yzh0bnRCVmxYeDJMWXFCZTZXbTFxMzVsZFBwZ0U3NHV0QVUtcDFxd0tVckFjTTJsQ19TMWZ3NEw1Z3M5bFlRUHNoQi1R"
       ]
     },
     "et-industry": {
-      "last_fetched": "2026-11-29T00:57:07.018Z",
-      "last_epoch": 1795801875000,
-      "etag": "\"09f8111e84b925f6684ef20d02ced45c2-gzip\"",
-      "last_modified": "Sun, 29 Nov 2026 00:50:26 GMT",
+      "last_fetched": "2026-11-29T12:48:56.910Z",
+      "last_epoch": 1795947678000,
+      "etag": "\"059e2f76739d108cdc77e1a68d977ec33-gzip\"",
+      "last_modified": "Sun, 29 Nov 2026 12:37:19 GMT",
       "seen": [
-        "https://economictimes.indiatimes.com/industry/healthcare/biotech/pharmaceuticals/neuberg-diagnostics-consolidates-its-maharashtra-operations-with-nm-medical/articleshow/134743483.cms",
-        "https://economictimes.indiatimes.com/industry/transportation/airlines-/-aviation/goa-adds-84-weekly-domestic-flights-for-winter-season-check-new-routes-airlines/articleshow/134744879.cms",
         "https://economictimes.indiatimes.com/industry/banking/finance/nbfc-credit-growth-rises-to-15-8-in-august-as-gold-consumer-durable-loans-surge/articleshow/134745477.cms",
         "https://economictimes.indiatimes.com/industry/banking/finance/banking/finmin-asks-pvt-banks-to-increase-participation-in-govts-financial-inclusion-schemes/articleshow/134741794.cms",
         "https://economictimes.indiatimes.com/industry/energy/power/discoms-in-delhi-to-offer-temporary-electricity-connections-within-24-hours-in-festival-season/articleshow/134739701.cms",
@@ -627,11 +625,13 @@
         "https://economictimes.indiatimes.com/industry/banking/finance/how-hdfc-bank-is-redefining-the-credit-card-application-experience-for-gen-z/articleshow/136216851.cms",
         "https://economictimes.indiatimes.com/industry/healthcare/biotech/healthcare/lords-mark-industries-secures-manufacturing-licence-for-radiation-free-breast-cancer-screening-device/articleshow/136214077.cms",
         "https://economictimes.indiatimes.com/industry/healthcare/biotech/pharmaceuticals/biocon-gets-brazilian-regulator-nod-for-biosimilar-pertuzumab-for-breast-cancer-treatment/articleshow/136212101.cms",
-        "https://economictimes.indiatimes.com/industry/telecom/telecom-news/trai-mandates-telcos-with-30-market-share-to-publish-inter-connection-rates-with-transparency/articleshow/136230484.cms"
+        "https://economictimes.indiatimes.com/industry/telecom/telecom-news/trai-mandates-telcos-with-30-market-share-to-publish-inter-connection-rates-with-transparency/articleshow/136230484.cms",
+        "https://economictimes.indiatimes.com/industry/telecom/telecom-news/indian-telecom-gear-maker-lekha-wireless-expects-to-deploy-6g-by-2032/articleshow/136264330.cms",
+        "https://economictimes.indiatimes.com/industry/media/entertainment/media/youtube-accounts-for-55-of-podcast-reach-in-india-while-regional-platforms-drive-higher-daily-engagement-sp/articleshow/136261729.cms"
       ]
     },
     "moneycontrol-business": {
-      "last_fetched": "2026-11-29T00:57:07.080Z",
+      "last_fetched": "2026-11-29T12:48:56.945Z",
       "last_epoch": 0,
       "etag": null,
       "last_modified": "Mon, 03 Jun 2024 17:36:31 GMT",

@@ -1,29 +1,25 @@
 {
   "sources": {
     "google-news-industry": {
-      "last_fetched": "2026-11-29T00:57:07.709Z",
+      "last_fetched": "2026-11-29T12:48:57.086Z",
       "last_epoch": 0,
       "etag": null,
       "last_modified": null,
       "seen": []
     },
     "gdelt-industry": {
-      "last_fetched": "2026-11-29T00:57:18.023Z",
+      "last_fetched": "2026-11-29T12:48:57.219Z",
       "last_epoch": 0,
       "etag": null,
       "last_modified": null,
       "seen": []
     },
     "google-news-companies": {
-      "last_fetched": "2026-11-29T00:57:19.615Z",
-      "last_epoch": 1795802910000,
+      "last_fetched": "2026-11-29T12:48:58.618Z",
+      "last_epoch": 1795931718000,
       "etag": null,
       "last_modified": null,
       "seen": [
-        "CBMi6AFBVV95cUxPTzZsUWRNWEhqRGVPNmpVRHNJVTdtMDdSUXZVMDRqMHdVUWY3MmQzOGFLSEdZbkd2Qy1YOUt6YjhUM19vd3YzLTJjMXlpd0ZPUDNZelRRSTJEZEgzR2o3NmdsY2otVzhjS2pDaHpzdG9EWnVfdHUtRlZPVTlNSlFnNDA5WGk0dnJMcXBsUjR2LVdFTWZGM1NITXdGUndPVkVOQ2xjc0l6cVBiYWpyTjFQTFpYRV9ZREF5Zm93VXJPYnJtYTJpN19Manc5MVNXbE11UTlyLVFrd0VINTAwRnVLNHlCc1RJd3Jo",
-        "CBMiugFBVV95cUxPd2I4MXNjMFhHWXUwd2l2VkJvMTVlUXZ6QmtfNE1lVlVVQkw5ZGUyWGtWVzhMMnJMdTVpSF9sZnNiZ0J4VzVHMk5FX0dodXRFMEFSeXgwRGlxOWFZMjhfQVN3OU1MZHk2aHd0LVhtYkJ0UzBxRU1ZX3ZLaUtQVU11YXFtQmltUkEzbG03LWt1bUVtSlhpLV80eHNxSmpTNjlsczdWWjZCejIyalRkRmdzTmhuQXRXWGFaS2c",
-        "CBMitwFBVV95cUxPMVNqNUdrTDBLQkhaNWNUclNwelRMUllEajk2cEY3UHU0ZG5zVlFzWkFLa3lEbE5wVXJ1SnRCMmoxMVRJWi1CdVVTUkl0dUVmY2xSUHFkU1ltVGYzWXAyN2dMNy1jbF95dFIwc2F4czU5VHpfZ1V3VUI5NGRRMDVYTGxnVHFUeEdyZFMteU5TZUQyRDJUUHlFSTQzSDNlbUFqOVNsZlhKNHVINjJKMHpSTVpFUDhJdVU",
-        "CBMi_gFBVV95cUxPRHNGU2U5U3E1OXIzUVBfMXgtaHNVNHlUUlQxbGNKNTUwR2dZRm1FSmxOcE9Dd2hOV2Q4UkNWZUlUZWlIenFXbkczUW9odmhDUG11aTVQQ0lDQ1dKQzNHc0xVYmJ5WlJycE44dDFyMkc2Tk1rak5fbGxwdTFrTlA2NVg0X0hUN29yZ2NyZ1NWUEh5bG1BMFpuOTM3M080ZmVnZmVKT0RKcTQwaEQ0UFJHOVRxNFluQmNXV1NReFZYNGRZNGhsUFdiVTduMHo4XzRSREJyNWZQRW5tNHhUX0w5Y3ZyRkIySUVGdzRHVU1iUXdadU1tRmh3VEJycGkyUQ",
         "CBMi0AFBVV95cUxNSllzVnpDeXQwZXo5Tm55VlMwamRWZ1pPVnpmYWZZNHdoanV5cXhMYVVGc3ZzTU1LQ093RzhtcXFrQmNiTHBvUHNFall3T05LRzNCRndjYzVLVzhkQ295ZjhicTZHZ2hGeWtpWTFfUEtZZHZiOExNLUdlanNvY00xTlMyMzNBalN5aHd4LUlXd1NRRTgwQ21GRjlKZVBVR3JNSkdGNmktYlJRNkhXZy1UQk9BTkhGQzYxaUdieDV6LWw4MXFoOXBzMjhxOENSTmQt0gHWAUFVX3lxTFBwWXQ5VmVzdFRERXBHcDI1SUJNdmdwLTNvVVZLZVRIakNwaExvWnhTa0hIR1NYbDhRSEZGOG5PM3NEcDRTekgxSXREbjRmVW5MbWlMRzhIMDJyNEdzTndPbGU2Uy0yeXpVekJESjBmbTNoc1dCeXFDeTNDWlNMOG9Nb2hRc0xVTUdKSTN6RDk0WExGVlZkeHJrZkRZV2RVWkxmYmZERUotQkZ1dXpqSnJaX2xkNG5kR3NCWUNLX0xpVzZZVU5CRXJoNVh1UWNrWmU4N1RCRXc",
         "CBMirwFBVV95cUxQVVRLN0t5SmpjbE5QUGdrakZJX2xWTHgtYTV4OVBBMlBDU2h1VWp2QWpCU0pZOWVjYmlNbE1uYjE0bWdUSXRPQnIzNDk4SE5ERTE5S21QYkpuUml2MWlEZWJOcVJrdFE2N3ZaN2RCaDBzdUlEU2RUcjMyT21FUnVJWVFEWFZXaTBBdTBPYUt4OG96bm1NR0lJMG5vWEdfTXVEd0RucW1ncVJ2TjZiRkVz0gG0AUFVX3lxTE1CcWxiZDJoSnA3ckZxckNVaVdEdTlVQ2RQYkliQzBWSTJBRUV0MFVLTE9IendhVVVoOUxHQ2dMLXRKTnJoMy13UVNSWGN3NUVzWkpiMnExQkJWYWlLdDlZYjhTWDI4YzFCZTBNQkY5THpiYnZYSFpqa2pPRmlzVHdZUDFtUzZiZEdUZGZFc1JIOEd1NTVuclpJQzlDWXRUUW12OVZtYmltTHV4emhtTGp3V0xvVA",
         "CBMipgFBVV95cUxPaUxDb1drM2VoMXRFR0lnd2dhUVRib25IcXExUzNRMW16WmRhMnhVRVk5MjVwR2VYdHNJdDBhQ0VXV21LX1VCdHlyQ0hmQ3BYTmZnajBWUmJNaGRiZjk1RlY5V2lIUzVfLXBrcVh5eTlQSy04VmdlRE9MWFd5NWVmcXdfTlB3WEI1S1E2djFNY05xMVR4b2VyU21GaVBzN0tic1lYZGpn",
@@ -319,17 +315,19 @@
         "CBMiyAFBVV95cUxPZjR6TnRLU1Awa0pHZFk4UnNTanZxbEcxMzFXeGl4NzRtZlN3QWllNFI5clpTbzR6Q0FXb2xRNy0wTlRMYVhJTjhMNmFFMFE1VmE5VGJhNUFmSnlMaTVhVTFid1Jla1c1WkFpWVNEbFRYdFFkeHNkOVNqYm1IMTJoMU9zZ2tXb2FNMUZuUzhEd0J1MU5mdkhkOHZtNDlzSTJpVWlCNWl5WE9idUk2NkRESjF2UXYzcHZhMzk4dS1URGIxdjhlX1Naag",
         "CBMiXEFVX3lxTE56dUNocjZtSkczTXhuQlZ5UXJ4WnJVYVdYbVRrcHlfTjMteHBma2ptYzZVT3Q2X1UyTWpEc250YUhVd0YwT1dMNGZ5NUdUemhDYUtQdFJZU2Z4SE1C",
         "CBMihwFBVV95cUxPMHp0VDRSV1phR2FvVEFnNG1iUXJVcDZmTHRXa3Q3VENCNFJkbTdrWU8yNnNoNmdfVlhuUkZyM2w4OThIdnRKUTU3N0UzbkVRR3dJVk9BQlZCd0tPTWczMFJOX0lTUmtJNnJzckRRNHYwVG1iUVB4OEJuVEQyYlNXZERYWHdVUGs",
-        "CBMisgFBVV95cUxNTW9CdVJqWnJmcTUxZ1dRNzhDX3hsUXZaakdCRktvVnVSVWpadTAyX2V6OUs4TlZMa01waWZFbllnTElmTHJSR1dTZ3ZtbHQyT040Tlp3MkdFcUE4c3FQZERGbm1qTUhzM0JQajNMbGJFWS1fU1lYVnZ5NC1oYjEtdjB5ZHdXZzBaR01wcFFJODNxT1F1bjJFbTMzR0NkdkVxTG1vcmVibXlzZEY1cUtDZ1p3"
+        "CBMisgFBVV95cUxNTW9CdVJqWnJmcTUxZ1dRNzhDX3hsUXZaakdCRktvVnVSVWpadTAyX2V6OUs4TlZMa01waWZFbllnTElmTHJSR1dTZ3ZtbHQyT040Tlp3MkdFcUE4c3FQZERGbm1qTUhzM0JQajNMbGJFWS1fU1lYVnZ5NC1oYjEtdjB5ZHdXZzBaR01wcFFJODNxT1F1bjJFbTMzR0NkdkVxTG1vcmVibXlzZEY1cUtDZ1p3",
+        "CBMi6gFBVV95cUxPbi11bDZqc0laTXRmV1JDdzE3Nkl1QVllMldZb3pOWEw1cjJVNlBaMG0wUjExWnhsdTV3WW1YZnNWVy05YW9ZbG0taEJadWk2QWxrSldJTkZzMWo5dmFwQ1RDU0Y3bFJRQnBibGlDNjkyQnZmaUdyeWlPbG9XVkF5aTB1UzZxRmh1QzJPdmhKcE8tcFBveVczbGkycDluNDIxSFlIVkp0Z0wycmxGRFBvcW1fQWNNR0ZfMl9GUEFQTExsRktOQkFEeEtmOWRvOHZKWjkzRWxzdUZPQUsydGdPdEt2aWRSTGQ3eVE",
+        "CBMiiAFBVV95cUxQT2VLdy05WHFXQkVCWGUzNmFlRVNMcWp5OURrSWhFYWhBVjJBUkpfVWIwa2g1YWNFa0JXRU1XZHNwZ20xaWN0VGt6TDhPSGdqZ1BxSGRYVUxBeHVkZDlnWGdCN3RycVpYS2VDUUdhMkRNYmxxVVRVTnViQnJVQkI5YmpNRkJuWV96",
+        "CBMiXkFVX3lxTE9UYjdzRXB4X2ltSDMzNVdsU09VaU9BODVFSlFSRmw4bTktc1g4VVlVTEpBYndCRW9QdGRfX3k1Z0tYRFhfUUpWeXlJLUxYaVdqb1REeWZiNnEzakVjOXc",
+        "CBMisgFBVV95cUxQYmVEZUcwSU9GRmp2bXljMWk2ZVdVVkt5eHJRQi1HYWpyNVVtaHNmQUtZMlh5ZjRZZmFjSW5VZDdZcFhneXZaYUZrQkF4cnpNS1A0eDBDUWFsVDQ3aFlsZmhwdnQ2TWFjbVVRMEtHa09fT05hY3F1bW9jN2w3M2pzcU1zUUZnaFhTaEVOeHl2bFRLUmxjejNlWkRhQlIybGt1UmZWMEdHNjhrbDhqN2g3SDBn"
       ]
     },
     "et-industry": {
-      "last_fetched": "2026-11-29T00:57:19.640Z",
-      "last_epoch": 1795797987000,
-      "etag": "\"09f8111e84b925f6684ef20d02ced45c2-gzip\"",
-      "last_modified": "Sun, 29 Nov 2026 00:50:26 GMT",
+      "last_fetched": "2026-11-29T12:48:58.635Z",
+      "last_epoch": 1795952764000,
+      "etag": "\"059e2f76739d108cdc77e1a68d977ec33-gzip\"",
+      "last_modified": "Sun, 29 Nov 2026 12:37:19 GMT",
       "seen": [
-        "https://economictimes.indiatimes.com/industry/cons-products/fmcg/soap-shampoo-toothpaste-red-green-brown-dot-veg-non-veg-label-rules-2026/articleshow/134405719.cms",
-        "https://economictimes.indiatimes.com/industry/transportation/airlines-/-aviation/centre-to-sign-mous-with-22-states-for-next-phase-of-udan/articleshow/134401745.cms",
         "https://economictimes.indiatimes.com/industry/indl-goods/svs/metals-mining/mines-ministry-to-launch-incentive-scheme-for-domestic-lithium-nickel-processing/articleshow/134414562.cms",
         "https://economictimes.indiatimes.com/industry/transportation/airlines-/-aviation/udan-scheme-expansion-21-states-sign-mous-west-bengal-to-join-on-september-28/articleshow/134407712.cms",
         "https://economictimes.indiatimes.com/industry/services/property-/-cstruction/resort-led-real-estate-gains-traction-as-buyers-seek-lifestyle-beyond-second-homes/articleshow/134419058.cms",
@@ -627,11 +625,13 @@
         "https://economictimes.indiatimes.com/industry/energy/oil-gas/will-conduct-tests-develop-full-ecosystem-before-increasing-ethanol-blending-beyond-e20-hardeep-singh-puri/articleshow/136198939.cms",
         "https://economictimes.indiatimes.com/industry/healthcare/biotech/healthcare/lords-mark-industries-secures-manufacturing-licence-for-radiation-free-breast-cancer-screening-device/articleshow/136214077.cms",
         "https://economictimes.indiatimes.com/industry/healthcare/biotech/pharmaceuticals/biocon-gets-brazilian-regulator-nod-for-biosimilar-pertuzumab-for-breast-cancer-treatment/articleshow/136212101.cms",
-        "https://economictimes.indiatimes.com/industry/telecom/telecom-news/trai-extends-1601-series-to-e-commerce-hospitals-airlines-aggregators/articleshow/136228504.cms"
+        "https://economictimes.indiatimes.com/industry/telecom/telecom-news/trai-extends-1601-series-to-e-commerce-hospitals-airlines-aggregators/articleshow/136228504.cms",
+        "https://economictimes.indiatimes.com/industry/cons-products/electronics/ai-data-centre-boom-pushes-up-prices-of-phones-laptops-in-india/articleshow/136266222.cms",
+        "https://economictimes.indiatimes.com/industry/services/hotels-/-restaurants/archer-hospitality-targets-rs-300-cr-revenue-750-keys-by-2031-plans-rs-200-cr-investment/articleshow/136260591.cms"
       ]
     },
     "moneycontrol-business": {
-      "last_fetched": "2026-11-29T00:57:19.956Z",
+      "last_fetched": "2026-11-29T12:48:58.741Z",
       "last_epoch": 0,
       "etag": null,
       "last_modified": "Mon, 03 Jun 2024 17:36:31 GMT",
