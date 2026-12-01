@@ -1,8 +1,8 @@
 {
   "sources": {
     "google-news-industry": {
-      "last_fetched": "2026-11-30T20:42:05.165Z",
-      "last_epoch": 1795998401000,
+      "last_fetched": "2026-12-01T12:54:26.813Z",
+      "last_epoch": 1796108622000,
       "etag": null,
       "last_modified": null,
       "seen": [
@@ -141,30 +141,23 @@
         "CBMisAFBVV95cUxQTDNWYm1BSVBmb2Z0TWhwNzZHaG9rXzE0OWJ0RU8zWk9nalk4NVU1TTZCQUttOWljZ2JWTHFzYktENnpzUm00QUlCcEh6TlZHUWZsck56bFlTUXc0UEZtTXoxaEVNQmVobnZMZnRjZ0RYTTZFUHpwdGdsUUtsbGtVcGxZeWhaLXRDQXdzRW1CWW5XR29aRVkxSmdrNlVBYzlLU19YMHJtam9rWWsyY3VMTg",
         "CBMiWEFVX3lxTFBUUTJneUR0ZEpfZ1d4cUF2ZUtKcm93cUZRNEhCMkZXSjdpVURTWlptZ3JDNXM2VXktSmNFQW12Tk5Jd2dTUG9BOHU5cTdyek9DWl9Sa04zbTc",
         "CBMiZEFVX3lxTE0zcnpONWhSTU51RjJfOGt6Yzc1LXp1SjRpY1BSUFI2WDhxZC1GSGRxU2syajlLWDQyMFRsMnBPMm81MUNpSjRNekNaUFA5SXB3RnZUQW45MUxVWHAxem93SExCd2g",
-        "CBMiWEFVX3lxTE5wek9GLVhpRjVJQzFUQkNuXzg5U3Y5NlRMd190UzRwV09kQWpCWnhTUG4xVTZRYkZsOWJRd2d2ejItS0NIYzZKQWRVNkN0aGxVSk51MFlXZ3M"
+        "CBMiWEFVX3lxTE5wek9GLVhpRjVJQzFUQkNuXzg5U3Y5NlRMd190UzRwV09kQWpCWnhTUG4xVTZRYkZsOWJRd2d2ejItS0NIYzZKQWRVNkN0aGxVSk51MFlXZ3M",
+        "CBMiS0FVX3lxTE5UVWNrT0ZVVXJiZkFXcTJTSnAydVQ4WWQtM2VVR3N0ZnRiLVJfUTJvMkFRUzZpNU03eVVxbTJ3cHJCWWtYQ25tQS1COA"
       ]
     },
     "gdelt-industry": {
-      "last_fetched": "2026-11-30T20:42:16.622Z",
+      "last_fetched": "2026-12-01T12:54:47.664Z",
       "last_epoch": 0,
       "etag": null,
       "last_modified": null,
       "seen": []
     },
     "google-news-companies": {
-      "last_fetched": "2026-11-30T20:42:18.028Z",
-      "last_epoch": 1796043896000,
+      "last_fetched": "2026-12-01T12:54:48.660Z",
+      "last_epoch": 1796118713000,
       "etag": null,
       "last_modified": null,
       "seen": [
-        "CBMiiAFBVV95cUxQODY5WEdGRS1RM1RGRzd1UFNtenhJQV9NSF94anRwVHRueHhvT1pVZkc2QTNvWnAtS0JmYjJiMUwzNWh3ajBfTklNLXhER3B6WS1ZMnYwUzBNRkpzUDRLYkV5VF9DSzlVVTNCMmY4V0x4NzQ1OHBOQlJubGszd2E5SnJ5RUZtWFpX",
-        "CBMi1AFBVV95cUxQNlpOeEtmZ2tPWHZXZk43Nkw5aDAySmVjV3RUdjVHNFRpb3oyWDVJbHZkdnhtYTVPeW5INEg1VkRKX3VYMHBpUUwzN19xRVZWblB4NTRPX0lzeEFJMmhMRFpKYWRFWDJJZXdVMVZjVURNNS1qUm9UMURyeXp6YncwMEM2UWhKTEJDWTNQQWhVSlFFTzRvQVM1RUJBbEJXX0NSSUVTVHVEaGVqb2F2WmsweDExZldoQTEtZVY2aUxkNGo1eEZnbDVPeENVOXRVcnY5azZYZ9IB2wFBVV95cUxQS1ZiNHhwRnRDRTBGTnNFU1pCREt2aThCMTB1ZnpQSGtwdmV1WkhZSlVOSWtNTEhYYUZyYS1Wa0RKNm1VZWZvZkhmNGthcnBNTE4wWnIzRlJiT0VheHBOX0xxY1I0TnFvSHN3eUZYQmdtSnJfOG5oLUM5SUZocHR0RjJuN053NGNSMkhzZ3h2V2J6d0dwOHVYZ01ma0ZTNUloY25jR1hHVGhfLUVXVXlSYk1FOUQ1VDJ6d3F2angta2tjaXBrWThTR1VqQkhBT1pzWDhEOHZiTmdVaEU",
-        "CBMiwAFBVV95cUxOS3RYcmtzby1mTF9kNW1LanpWak5lMWczSnpNR19aZ19iLXlVRDJySmFJcUtVOUpIZGxMdTdySFFnT3hObVEzZFh6X2V3VmlwQ20weklXVk9yb2F4dDJ1dHhNbTNrNzE0ckFWVlM2Q1BaelRxaG1ETWoyU2h5UWVHRjJ4V3BwUElndXoyYklHZHg5NzlfM01oTUQwdDg5cHoyaERXSlJiWWFKdTBHWWJiNnNjUGFkZjlFMFNBVFJ1YWU",
-        "CBMimwFBVV95cUxOY0FGQjR1c2lsSmFYZF84SHg0bmhWU3JudlR6akRQdG9CR3JsVWxTby1OWnlzTlJEMS1taUxkN0xaaUN3QTMxeENWRHhucVU3S3NzbGNUVTJZeUxibmM2eEx5a2xxLTJ2cV9Zd0NyOGJMNHdzY19DMHJFTEFSUjluY2h3aF9taGVMbTdMWHFVZ083VGR2Um9SWXAtZw",
-        "CBMi7AFBVV95cUxQLWlOLXhfYXVjR19fYkNwRVBmRDk2cG1GSGtkYldwZW9vb3JxTFRnNG1tTU1EaDBUdWVDQ21uSmltNVF5Vld0WndJc3dlQS0tUnYzLS1Gb0p1QkRHTmtHQzJfWHpiam1PbDlPdWJsQWFHV3loUWpnbzVVU3JiWWJBUUtQczE5Ty1jRXZXSHJNRUY1eDd6V1JkckhTbHJxaGFQWnk5Rk5QTmRJZXBVYTFhTnZoZ01tdXJFLXpDRnR2anVmWXpSQ09HdldZTkV5ejJjX05WWGlTQkJGOExzVU13ZzR3WFpqVUJuNlpLVNIB8gFBVV95cUxQcVIwZ2s4bmltSDNHM0pSS3dEb2ZRN01BOEhvWWxaclh1OEZiMkJ5THN3RzBIa1NvVUhTUlZ2Wjc2TmRqMmJBSnJIRGt3U3VNTFZnR0F5eno0cThkczlMZlRVUXk1QVgya21JVzVwMjVuMnJMVXg3VGJZWnp1RXFLNEhNUWhTN21tYjB0d0ZVaFJNSmZyQzhRdzhXa3JmQVVpNzE2TkM5MjRpbGVqYkdPUnE1dlBOeEVhVjIyU2lMc25YY2tKckt6a2pMRWJiNzBjZFdqelhKc1R0WnNvQ195YU1EcVF3ZHZlV216Z2ZlYVp6QQ",
-        "CBMimgFBVV95cUxNdHJ0TEZBVFRnODhfN1l6bXBnV05Sd18xYk1uNDctRDBUdjV0RmxkWWFxaVczSnJKRWVBWXV0WHhqTWR2aDdEQjNQWFdfcGRzTjVNNEZNd3BaUk16SVM3VFVMLTdueEZFQkhEbWZOSnBzWFhUaVhVbUVldzNiVVpSOEFIOXNRQVhON1BPaGtpdnU0T2RNWHhlekpR",
-        "CBMiWkFVX3lxTE5oY3ZnbnRRT0tPa3JNR1g4b0puYVVBdnpsblJULWtoMlZuekMwb193dUJpNVFDalJ0X1dDWFhuLXFoVGdBZTQ3cTZ0X293SzRWZFBrQTZUTEZZdw",
-        "CBMitgFBVV95cUxOdTE1ZmwwVXFTUFNzZ3Z2Y1E3aExRNF9YSkR5U3hJcktGbVcwR3JqUmdZYlRsVHFqOTh2bWJCbm41M1lpZ2tQVVhtLU5LQkJZUVg4LVBmeTdPR1gzZUIxTjZiZjItNUh3SV9TelozX3R5X1NhX05feEVwQVBZaGNEQ29WcnJiekNfZnVvX0dNUk9kX1YycVNnVTF1R3BxWi1CQnlCSFlPREFKcTljTVRmVkxfa216Zw",
         "CBMi2AFBVV95cUxQVHVOcjR5cTFRUXBTSU5fUkkyRFIzV2VXUzd1ZmtUZ0dVdXJCSFBJWXM1T0xnYzNmZjU0QkRjZkd3bkVCa1dlelZscW81blN1TUlmdHhKTG5naFNmbUpYWW84R25ibmhxRFZxOGFCWWlzc0dleFJGSlg1VG1fMkJJYWV0MW8tWHNjcUhlOHlDUXRGdS1vY0lfdEpiR0tIY0NydlZtWXk5REtRYUJLVS1xa254VFVLNW8wRTBIYUc3X3BDVjBWZjFHQXB5anZGWGt3NUtBeENDUk_SAd4BQVVfeXFMTkVsVnhybWN5akNydGVBcHJDaEFQU0w1R21jZnI1ZGQ2ZFl6RDJaV3BzQUNwbkVaRE5kVzY3cGI3MHp4cnlZX3dVQ1ZrUzdpMl9Xc0pnejEyMG5MZzlsT19nMEtxM1k1Ui0tN1dnMVl5S0VWQ0o3ZEtUNHJzU080QnZzQ21aY3ItSzBDRHhaNkZyeTVhMGFXc2tXQVczWjBVWWJ6bksxSmNEVVRLS190QTVLVDZhSG9JRmFETXBxcERLLUFSaE1rdHlpY1lad0dGNHlqUFBudGRMTmtMT1FB",
         "CBMiZ0FVX3lxTFA0R0s4SF9BLURSanRfMzVOUkgwcVJtV0tvTXVZYmNNLVdBcGxhQ0p2NHRfMG9ET09vWUhTVU5jVTVqQ3NvSVZQS2hJZVZ4SjRtQ1JHLVlGSDlWZ0VkYnlyZ2p5SlE3Qk0",
         "CBMijAFBVV95cUxONm0wZVhuNkg2anotSG9GM1V4czNyVDZ4bWJpVEZMNl84YnZlWmZ3czloSEVXRDk4ZnVvU1F3LW9HYURYQVVIaEJRNm5oZHBnU2taMlhXYmFnRE14YnpPbnhQeXNCcWFJZXNUbFZOZWU3UXJodEd4R3NyRk1FSjJTUGd2dThrM3VBTEVsNQ",
@@ -456,16 +449,23 @@
         "CBMi3gFBVV95cUxOLXhjRkVkb2NBNjBxamhOUUlycU9fRGRGYlNxMXRlZkhqMmFhcm03T2t1TDVXWE00V3gzQUVaUmVKVTNCSjRYWkdpeWFYR2dZdktHZjkwNm1TZ0MtWlNFTGxpRnBPcXI0TlJiZWxzWTB0cF8xSzdyWDNENW1YU1Q1ZUdZZkVlZkU2NkdfWU9HRkdJazdDVUE0MkxXb1NHZGJ0RjU1dUpiTzlWUmdlTG91aTJ5MV96eWVJamdlUndhTDFKM3Mxa2ljclgyRlNsLS1pVVQxLU1wYU95dUlGMmc",
         "CBMi6wFBVV95cUxPb2t6djZpWmgxOVlfQ0dFSUJXRm9iNHhJeFQ3dEl0VDI3RTE3UXVsV2dqTVpfU1lJdEJLSDloTUFDVmNPMVVPX1l6dHpUbTBIZ1hvbnJyS3lCLVZnY21KN3J5bW5NOWw1OEZvcXM4a3oySm5GRWZfRGFuRF9LaWFyaE15clBXZDJMRnEzbHVPcEdwTnZxdkNSN25uYVVQM1Y1T3dGT2pka2NMbVNnbjhWU1hWOTRFRjJCclVmY2t2aVFVNWw2M01nckM5UkMyQ2dnNGtjUURYc1FTNHV0NTBCT1dlTzhLR0FfVWw4",
         "CBMinwJBVV95cUxQM1ZZNktlN1l1VmZkbDZ6OWVjOGZlX3JWV2JDN04yRUxHNkJRMWdaNHpTZTl3eEhmelRKVUx5MGZrVFI5ZGlqRkxJVmk3X1JpeTlST3lic1h6b1I2U0NCM3BLUU9xd21jMkFmUE5kNDhWbE9ZSXludWxaWGJxNDE5OVJKalpWV1Qxd3R1bkZNQTNmVGJaaHJieGJ0M3ZfVHNKNDcxTl96UlBweVY0dDZPbk0yWXlTaFE1Q0p6ZWZiLWFqSWRyQ2xpTEFubUZEQ3Y5NnhBU2hFRmZIVnl0TFN4Unk4UVJJQ2NQZ2EtRHlfOWZCTkxqZURPODVEZFRzMHRjc0VtNXJPd3docjdLTDNVaWFTNVZXVDFieTFtZlNVSdIBpgJBVV95cUxOZHdRVHJTcUF3U2hXcldEX1czd2ZnY1lQNDBVUU1UX0lneU1ONUFlakxWc2xCZXVDSjhZaTJaamI5NEpVTGZDb25qaDN6WWRSXy1zczFCeC1hLWF4T05ubG44WnoxMVVtend3a3ItWmVxMl9pNlp2cTFLYXIzM2tsRFBIZ2NNajlJcVhYQXlQMm5CVVVJWHdVZ0dtYUFWZ0otamxxc2oxQzZMVmliU1lMRVhFSlR0NmhPay12TnBRc1BlanF4MDdjNldkVEhadkJpNkotci1Fa1RxZGo5UTRJOWRremlCWEZ5Q1ZqdHktVXA1MUpiRWpMdTdBWFNxclJFV0dwbnpQN3M3ckllNFBIZk5IZTE2dXU2T0xyMklYU2lnUmJhS1E",
-        "CBMilgFBVV95cUxPc1J4NEl2dzAwWDl1TFlCVVNLcWZsY3RvakU5cGlJTmtLUnRGamlOeEJFd3JoVVY3dWZKeFZYLWR1NlpseDFPcGhrSG5TVlRaOHFRcW1NaUo5eUVhcTNjVldvcGtBdzEyWEx5N05lNkJlN19VSHZIVFUxSV9aRjFkZnEtZzN4Ymd4d2JDQ2tzNG9FLW1LNUE"
+        "CBMilgFBVV95cUxPc1J4NEl2dzAwWDl1TFlCVVNLcWZsY3RvakU5cGlJTmtLUnRGamlOeEJFd3JoVVY3dWZKeFZYLWR1NlpseDFPcGhrSG5TVlRaOHFRcW1NaUo5eUVhcTNjVldvcGtBdzEyWEx5N05lNkJlN19VSHZIVFUxSV9aRjFkZnEtZzN4Ymd4d2JDQ2tzNG9FLW1LNUE",
+        "CBMivwFBVV95cUxPYklfeFZTUlVWcEQ3T3U4M2FqcTZRY01aVkc5R25uTFhLOU9BSkRZVDNoS3NXLVdOcGNPNTQ5NWhBemJMZERUUUpkZDJHMmxXR1d5VUNzNFk2Q2ViVWdTZS10SFpMVVhDNFRhSEJNVlR0ai1Del9xNHBaakFhbWpac0JQYTM5cjBpdHJQNGpSZXBBYm5HLUpVcTJRZUpDV1dCSm01UEp1dzA4TDR0ZTJ3Yk16YlhzbFdjbTdNLXNxVQ",
+        "CBMi4AFBVV95cUxNbVRfLTlKYzcwM0duMk1aeFJWSUZPS2JMWEhfSTMzVUthS2lCOHdfNUYxQkVpaFdleWRtcnZveWIydzVMRGlLVGxLY1hvYVFHWTdMOGpzYXEzRGtOWDlMdW50b2s4VEZmVWo3QldQeXozTTNmODA4QkZpSnBBSWFlSVVSYnlsMUpJTDhwdXNpMF9UU0JfRDAxOXZjYW9oRnlwREFQNjc3bTdRQ1EtRGNKWGN0Z2JSTld2dW5YZUVIeFBzTkVEY25tVVc1c0NsMUJPNmp3eWxPVXBycnl5X3VvMA",
+        "CBMikgJBVV95cUxPWVZ4QW5zRWNuVFV4VFV0Mm5lLWJqbzlMOWc2NlIzNDRXUWV3Q0VvMHFsS2hvZkNkUlloWGY0WHFuNTJlU0hLcmx0SXNBQVdFN3BwTlFheEhpUGJhMDVnaWJwU3BjLWs3T3JjVVB5b1BtZDJSbGluV01xcjlLRThWeGlnV3MtUV9LZWhYd1MyVUEwMk9hb2FLRmhCMXd4VGUyelF6Z2xDX2xyT0s4ekRzMjNYRm1rbnRhN055NzJZVzViQ2tsYmhOTUpJZHNkU3dGbVlrN1RSMXhFblpiSDZzUlhGNW5Rdy1QR3psQkRHSlN6WmRMOFp5ZlNIX0NkQ204VkdsdUtLa1paWEc3eFlGY1d30gGXAkFVX3lxTFBGYmtmVTRyU1M5VDhYOVRKNTd2SUJDQ2EzQVJpVVAwbjhNN3JfSmV2MXZqYVIxZ0pkT3JwVkc2eHZWSHRSZ1lCYzZQUUl6QnNBUENteDBoS3lRbWxkSUZJaUJ0a0VxdkxZcWNPcVhLVHdSc2g4YXFrUGNocEVmeS1YbEhYNW9wREE1dThCcndFTGp3VUtYV29SeUowN0VmcFBIdjhkNEl2dFpHN1dONy1MUXVvRktJejNMSUI5Q0l5T3p2Z3BIZTNObmZGMnR4M01Tbk9pcE9wUHVSUUFfaUkwdGFhTFhDejFheDdQOExDYXRKQXk4NndmUHFkTFAzNUJTWmZteG5pdGJKQkV6OWN3NzdhS2FiVQ",
+        "CBMinwFBVV95cUxNaExWYndEQ3k4RXpWbnBXN192YVN4RTVIVE1fTXZwY2dpRjRRbjczNmttUUZGZHl6VF9HWHZuNzF2eGs5UHZYQzNJdXM2NW5maEFYZENhSG1OVEJlM0ltbXV4UWM4c24ydDZDYzhmUmdLenpyTXRWNXZZck13VWdiNk9HRTRaekFORmJ4MmpGZmFTTDZIYkpWRE9xUEp0X3c",
+        "CBMirgFBVV95cUxPcFppMVBwUVJxUVNaM1ZiUVd1Zy13bjV2NHlsU210MmtialVCWi1aVHh6X2hqNHlHSU5GYi1jS1FxaWxWdFFYV0N0dm93aFZFUmZmaTZfY0pQeE8yVnhSWExBTGhYNEs0YnBpQk1FYnNhZ3N0Ni13T1VHRHJNY0tzSy1GT0dqM0tKZVFnc0Z2MlEtUjY3c29BbjFTRzVnVjltaU8wWVpTNU1qZWNWUXc",
+        "CBMiwwFBVV95cUxOSE53WDgzOGFHZFlhRFBfOFZWLWpqSHVaQmdqMjlSZldSR0JscWY5enNMTHBQeWVTanVxa3VWQnNEWEZfbEhBR2tzZ0piaGwtb2xFcS1EeExZWUIyWXFkeFY1c2VoU18tdnFJVW1nQVZvUU10bm1abVowUk5vVUYzTTB0bUZNdUctVTBYVDVJY3RRc0dkRFVNdDFJQ3N5R3ctZ0pBOW05QkJDRU1NX1lPWkUwWkw1UmdUZV8xRWtzcUNDN1E",
+        "CBMiuwFBVV95cUxNWGl2V202dkN6aC1qRkQ3NTAzNG9IQVUyQUJvVXRreVJ3elFQYmtKT1BvNmhBY3EzVXJyM0p3MjN5b0NTd0pwbUpBSkQ2aTNxZ01XNU9tYWJNLVk1RTRHYnRFd1F2UXVOai1LYXBBeFozWE02S19ZNGdIVjFvc3Rkb2ZlLVl3M0hrTHhjZ3pKXzJtTGgzXzQ1SlpqMmFzZjFPOTNYal9VdXpud1pwZ0kzWlhjTjFxRzJkS3dZ",
+        "CBMilAFBVV95cUxObENTZ1RpOFpDTktkbWpmeWZHeG1aMGpTbFhkMTlnT19hd29CeGo0S3FsbF9xYmNualZ0YVdBaVVWTHBsVU5SeU1kY1B2X2VhTjFNWklrd0I0RHRSYW5weGhKSmEySGhhTXcxWTN0dFpFQ0FFM2tlNWUtTzBtd3dWbWFUckxhQW0ySjY1TTRvQzNuUVNh"
       ]
     },
     "et-industry": {
-      "last_fetched": "2026-11-30T20:42:18.046Z",
-      "last_epoch": 1796024882000,
-      "etag": "\"0b1ab221541d585a6270a2ca418227aaf-gzip\"",
-      "last_modified": "Mon, 30 Nov 2026 20:29:18 GMT",
+      "last_fetched": "2026-12-01T12:54:48.727Z",
+      "last_epoch": 1796124561000,
+      "etag": "\"022f1745d584bc5c01d6505d30c52335e-gzip\"",
+      "last_modified": "Tue, 01 Dec 2026 12:44:44 GMT",
       "seen": [
-        "https://economictimes.indiatimes.com/industry/renewables/vikram-solar-secures-400-mw-module-supply-order-for-agri-solar-projects-in-maharashtra/articleshow/134541902.cms",
         "https://economictimes.indiatimes.com/industry/transportation/airlines-/-aviation/66-airports-under-development-india-seeks-connectivity-opportunities-with-115-airlines-55-countries-civil-aviation-minister-ram-mohan-naidu/articleshow/134561838.cms",
         "https://economictimes.indiatimes.com/industry/energy/oil-gas/west-bengal-cm-pledges-land-for-indian-oils-ambitious-haldia-expansion-project/articleshow/134558262.cms",
         "https://economictimes.indiatimes.com/industry/cons-products/electronics/tata-electronics-triples-equity-investment-as-iphone-chip-plans-expand/articleshow/134549126.cms",
@@ -764,18 +764,19 @@
         "https://economictimes.indiatimes.com/industry/renewables/greaves-electric-eyes-fresh-manufacturing-capacity-as-ampere-sales-surge/articleshow/136266911.cms",
         "https://economictimes.indiatimes.com/industry/services/retail/ikea-aims-to-double-production-in-india-in-next-5-years-increase-furniture-manufacturing/articleshow/136263304.cms",
         "https://economictimes.indiatimes.com/industry/transportation/railways/shatabdi-train-gets-a-made-in-up-innovation-which-saves-30-40-minutes-greater-noida-company-develops-detachable-brake-discs-that-can-help-maintenance-staff-replace-worn-out-parts-without-lifting-coaches-secures-railway-approval/slideshow/136259985.cms",
-        "https://economictimes.indiatimes.com/industry/auto/auto-news/maruti-suzuki-inks-pact-with-gujarat-govt-to-set-up-advanced-manufacturing-labs-at-itis/articleshow/136286631.cms"
+        "https://economictimes.indiatimes.com/industry/auto/auto-news/maruti-suzuki-inks-pact-with-gujarat-govt-to-set-up-advanced-manufacturing-labs-at-itis/articleshow/136286631.cms",
+        "https://economictimes.indiatimes.com/industry/services/travel/bls-international-wins-contract-from-jordanian-consular-services-in-the-philippines/articleshow/136328409.cms"
       ]
     },
     "moneycontrol-business": {
-      "last_fetched": "2026-11-30T20:42:18.081Z",
+      "last_fetched": "2026-12-01T12:54:48.812Z",
       "last_epoch": 0,
       "etag": null,
       "last_modified": "Mon, 03 Jun 2024 17:36:31 GMT",
       "seen": []
     },
     "pib-releases": {
-      "last_fetched": "2026-11-30T04:59:51.223Z",
+      "last_fetched": "2026-12-01T12:54:48.831Z",
       "last_epoch": 0,
       "etag": null,
       "last_modified": null,
