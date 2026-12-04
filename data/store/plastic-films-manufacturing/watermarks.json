@@ -1,28 +1,25 @@
 {
   "sources": {
     "google-news-industry": {
-      "last_fetched": "2026-12-03T17:43:33.740Z",
+      "last_fetched": "2026-12-04T10:10:50.434Z",
       "last_epoch": 0,
       "etag": null,
       "last_modified": null,
       "seen": []
     },
     "gdelt-industry": {
-      "last_fetched": "2026-12-03T17:43:56.873Z",
+      "last_fetched": "2026-12-04T10:11:24.942Z",
       "last_epoch": 0,
       "etag": null,
       "last_modified": null,
       "seen": []
     },
     "google-news-companies": {
-      "last_fetched": "2026-12-03T17:43:57.426Z",
-      "last_epoch": 1796308680000,
+      "last_fetched": "2026-12-04T10:11:25.489Z",
+      "last_epoch": 1796367560000,
       "etag": null,
       "last_modified": null,
       "seen": [
-        "CBMipgFBVV95cUxNWlBuVGRwcldXU25YaXpPMlduYzFFS0dBdE8zbWJBYVBQMmtsaDRnSlZFR0oxYUVuVlFDdTRGY0ROWGdQbDVob1VCZ0pvV0JaY0lyX255Z3pqOVJxcHhEQWhWSTdYeEgzUEQyblB4OHNSbE5uaWxYdUU0TVFHRjRnSmFjYzBSNXBzcnlTZmJEN2xtYy0wQ1FXNk1zeHNVSk9XVV8zcnlB",
-        "CBMilAFBVV95cUxQT2VRR3BBeE1vYTV1bmZpdll3NE1UaGljWENKeUdHYndMRWFtVnlVam5hLUlILTEycTRCSE51dnZUbWtwUHRYNEZEdWVxRGZMdVBBMnRTU3F2U2F0S3o5S254Wjk1QmlkT19PUWtLUmNoQUFRRFUydTFIOE5URE5BYnpKa0tFcjFKbVV1NkZiSGYxUnBr",
-        "CBMi6AFBVV95cUxNUWt5U0NtX0ZQU1daRzFWcDVCUUNLcVNwYnhOdU1OV0pWbEtLNWhUTEZNaDh6R3ItVllzSXNtWmgyNkFHYzVEV0lNTktqRnROeklfS1pKcVdDcDVhbGdvZmRkZ2YycEgtM2daVzgwT2xjR0R2V1BfNGsxX1VTcXNCRXB0UXFoV2xGZWo2VXdLazlrMWZvalp4emF3Mi02MmFfanlucEplLUJKWTZXYUozdk9LbXdEUTJBWld6UWNCdXBXZGVhaTlSRlgyY09pZmZXZ2I4LWphUmdHWUlWY1pJU29ZQmNZN0lf",
         "CBMivAFBVV95cUxNdERtTnpUbl9TREhQaG5YUkl6YW1scWFSbXplNWxnY0g1ajVQMWw2XzVLWGhlRHNZZXByaHc4NThfdVlPbDFrbkZyWHZweEdFM052TnQyWGRac1IxbXlwT1VNRUhobmpBQWhrcU5QNl9feXBWdGJzZlBHdG96R2xsZUlNazJkNU9HQUNrSzlIdkU5aGhrNG1KMFFJLVp6eFhVWjI0M2pISDNLSUNFbXhHOVUzYUYxZjNMY1pKTg",
         "CBMi4AFBVV95cUxPcWhUdi1DX25ra29SZUxLdXN6eG9kZTZuUnFoWkVtRVIzRXdRMXZjYmptaEd1eGZ2WTdWMXpJNzU5b3RpUjRZZUxSRVBHdmZhR3dzR3dqbC1oOVRmcEdFajBWeVlKdVRQTWJWd0JFRE1peDRNVG1XUklDU3Q0aTMzMnM2eTBDY3RiMWdVcmx0bEpzQldzZEpCVF9UNXU4Z196b3l6RzlrX01tVkNKX3h5ZVBlUEN2dllDTzBjcVhmMnZsaFFnZUY1dFBtbm10dTYyTk5XZDhReHFiazVwLWJxYw",
         "CBMiO0FVX3lxTFB0RTlMRHdQV3YzRUc4VldSUVRSQmhIMHZubDhmb3dDVk9FaWl1RXE2VUpkTjNiaHhYU2Q4",
@@ -319,14 +316,17 @@
         "CBMiqwFBVV95cUxQTHFjbU5kdUkzcUcwdmo3QmVpaEFHbGxWZkJXUk1MZ2hzTHMyZ3pOZTJiYUdFT0dpcEt2WWR0LVU5SmVQOHhUYy14d0R5UU4wWDhfTVFBVmdMR250N3NNRmxHWnlFbWxGX09kQ3ZMdkZlREdfaUEtNTRlTEh4RVN1SWJLaUwwZkRhNHk2VFBEQTJ6VUd5NVNwZ3NnbkRkN0daWlFRRjFianQzZG8",
         "CBMijAFBVV95cUxNV1NmVnV6d3hKSDJxZ0ZsbGNqZXAyRk1TZGVfN095QXJEZmc3dUZUUzBtU1Y4dHlYRlFxclg4VTh0VlhQTmUyY1pVOGV4Q21jNU9nX1FxM2s4eGJ2TlNLaWNUZVRjT0lSV1VEbEk3RkJfejVYNE1YX1ZQalBGQVNhQVJ1TDhTZFdrbGxSUA",
         "CBMinAFBVV95cUxOVFRJR0N3blJPckk2OGNReFpIcm5YNXJ4dFF3dXg4RkR3NUxSMGNJYktPaFUzenY1OGhiTXFRcGVzM3NQVW9LYy10Y0ZtM3RQYlUyVGdXcXdZemhnY2xqVzhBLWRxWkF2dkRwSlg0TnJFUWREaW41dDVXNEZsdTBKeG8tbXctSF9kVnJkcmx1TEllU1hhcjh3dE5jOFk",
-        "CBMisgFBVV95cUxPTzZFTDFySEM3V1FJV2NRcHZYZlg0RmFQelhQSWtNTktGaXFxRkYxQ3JrYmdrWWtHOC1nSWJQblNqclZPVGZmUHlNNzMwY0paRTNvdnJWb182OGdEcVh4YTg3Z0xfei1oZmZRNnNhZWlYcW5kNXJaNFM2eGVBWk9TUENPSWFDaVVtWGdmcDZET1BsMWEydE13OXQtN0F3d2Z6aUxSRmptT3dqaHhZUWZyaFhB"
+        "CBMisgFBVV95cUxPTzZFTDFySEM3V1FJV2NRcHZYZlg0RmFQelhQSWtNTktGaXFxRkYxQ3JrYmdrWWtHOC1nSWJQblNqclZPVGZmUHlNNzMwY0paRTNvdnJWb182OGdEcVh4YTg3Z0xfei1oZmZRNnNhZWlYcW5kNXJaNFM2eGVBWk9TUENPSWFDaVVtWGdmcDZET1BsMWEydE13OXQtN0F3d2Z6aUxSRmptT3dqaHhZUWZyaFhB",
+        "CBMigAFBVV95cUxPTG45Smk2ZVFKRjNMUTl4RHJTZUVKSDdiWmxvemJFaXRuLWRlSm9HY0x1b0lkNVdpOG12QzFIQXh2NURjQVBBb3h2VzNZTm1rVV9xa2t3OWFhUEVJMDUzUm1EZDlYRzM4Nkk0aG5PRWpYTTI2WjlBZmtPMDVYX0FhQg",
+        "CBMikAFBVV95cUxQdVN4RTk2emVSM1RmVk9FZDZNNDV3V3BhZmVWNWpfOUVtcUZOclR4QzJuMzRJdTNidFhuZDJOZktMd1VndlZYanRSeFlmWWJWeTItUUZLaDFaUXpfb09mUloxT3M1cmVGYzh4aXhwT0VXNlNmdW9qUjJBUnJUSnRfNmN3NDN2UzliNHF3dFlxN0U",
+        "CBMisAFBVV95cUxQMk5XTlptaFBRYkVCblNTS3pjNWR1NkhLdTBJUGE5M0paeVdudkVhWjBaWjhnTnlZajQzWlF3WVVQOG9XbW9nOXQ1YVJpNE9UcF9qMzFDNHVYc0hjLUFSdl83RjFxTnVCaGpBc0NnMjlpU2owSU03bmxLRXE3ZkktdGVEYjJPNlVHdTVmb3cyc1BxQXdhaWF6YmNIWEhGT09lZ2VTdS1GWmM4OVJLZkRlQw"
       ]
     },
     "et-industry": {
-      "last_fetched": "2026-12-03T17:43:57.475Z",
-      "last_epoch": 1796294510000,
-      "etag": "\"0bf63565ff1ad530ea21bed33eb413435-gzip\"",
-      "last_modified": "Thu, 03 Dec 2026 17:20:59 GMT",
+      "last_fetched": "2026-12-04T10:11:25.585Z",
+      "last_epoch": 1796366949000,
+      "etag": "\"02a2ccfff93f7b32c7e14e65058eeb611-gzip\"",
+      "last_modified": "Fri, 04 Dec 2026 09:52:07 GMT",
       "seen": [
         "https://economictimes.indiatimes.com/industry/healthcare/biotech/pharmaceuticals/rs-78400-vs-rs-7750-medicine-novartis-eli-lilly-oppose-bid-to-cut-breast-cancer-drug-prices-in-india/articleshow/134500531.cms",
         "https://economictimes.indiatimes.com/industry/renewables/easemytrips-emtev-rolls-out-electric-buses-in-bhopal-targets-5000-units-annually-in-5-years/articleshow/134487054.cms",
@@ -478,11 +478,12 @@
         "https://economictimes.indiatimes.com/industry/transportation/railways/shatabdi-train-gets-a-made-in-up-innovation-which-saves-30-40-minutes-greater-noida-company-develops-detachable-brake-discs-that-can-help-maintenance-staff-replace-worn-out-parts-without-lifting-coaches-secures-railway-approval/slideshow/136259985.cms",
         "https://economictimes.indiatimes.com/industry/auto/auto-news/maruti-suzuki-inks-pact-with-gujarat-govt-to-set-up-advanced-manufacturing-labs-at-itis/articleshow/136286631.cms",
         "https://economictimes.indiatimes.com/industry/healthcare/biotech/pharmaceuticals/piramal-pharma-receives-usfda-eir-for-uk-manufacturing-facility/articleshow/136413988.cms",
-        "https://economictimes.indiatimes.com/industry/services/property-/-cstruction/beyond-traditional-office-leasing-why-global-enterprises-may-choose-managed-workspaces-in-india/articleshow/136406740.cms"
+        "https://economictimes.indiatimes.com/industry/services/property-/-cstruction/beyond-traditional-office-leasing-why-global-enterprises-may-choose-managed-workspaces-in-india/articleshow/136406740.cms",
+        "https://economictimes.indiatimes.com/industry/indl-goods/svs/steel/irefcon-2026-shaping-a-sustainable-manufacturing-future-through-innovation-and-collaboration/articleshow/136443330.cms"
       ]
     },
     "moneycontrol-business": {
-      "last_fetched": "2026-12-03T17:43:57.553Z",
+      "last_fetched": "2026-12-04T10:11:25.679Z",
       "last_epoch": 0,
       "etag": null,
       "last_modified": "Mon, 03 Jun 2024 17:36:31 GMT",
