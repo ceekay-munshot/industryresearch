@@ -1,14 +1,11 @@
 {
   "sources": {
     "google-news-industry": {
-      "last_fetched": "2026-12-06T12:45:04.528Z",
-      "last_epoch": 1796546100000,
+      "last_fetched": "2026-12-06T22:32:10.289Z",
+      "last_epoch": 1796582612000,
       "etag": null,
       "last_modified": null,
       "seen": [
-        "CBMizgFBVV95cUxQTlZISVpYQ3pVdEVoOGtEU1NKbzZNTlJPMU9lRXlfNlBVVzhOcXFVMTFya0M3LWtqWUpqYnJhODNuN0JMMFRXZVd5dlBjS21aeTdzMFFldmhFYV9iQ0FmdWZrQ2VTZ3QtOXFnTDBpVmZSSjdwZG5vUXhBc0hqVnlOZEcwRldNbXpiM3RkUFlWX0ZMLXI2MkRJSTVxUEFLUW00VkxTVUY5engyTWVmR0MtOER0WTdveUxCMFdOVVVGOTFIMmVoclA3R0VsS0pTZw",
-        "CBMiigFBVV95cUxOeDFjOGhaOEV0WTdkbU5Fb2hscmZUeExndWJ3SkcxUjdVekVJMndZVXBlNW1BeTdmdV92MlBpWXlZQktNV0owazV0bWpsYmdsdldsb2lLRUc0bDVMa2s1dUtSRWM0X3dQWm10OTRTbXdMS2F0blZNWjNGM1psOXV2dTJFRDR0VS0yWHc",
-        "CBMisgFBVV95cUxPaWVWd0NjbDJkam1GWU85dEs5Uzhkbl9SVEdZOV9tRVJ3a0FCeExkS1ZQU2xuYjJwZ29BZnVMQlpLWFJadnZSWHpXdUFYT1prMlpzaXZqRndwWUUyNzlHZ21wdFlYX3JsN0xJUEtpLWZuZGFRdG5CNEViYktWN0tPZFdLd3o0NGoxY1h1M2tRYjJEZlVMVkVMWUhlTGJ1NjZHWnhzLVBQMnRxd1J0R2YzM3Nn",
         "CBMivAFBVV95cUxQVTFNMWY3SWxXTFhZOHlFVEJTQjBwTk5wNEdJdzVabGJoXzlmbUlqRFRVX2NmanlmcEV3V0xCc1NjMDBpTnV2UmUzRnR2LW9INnJqRjNVNFRsTEl1YWNVMVJiOERRVzdCQVRBb3ViY1YwOGNnTWVqZlROUUNnUFhweTg4MlFxWjB6OWd4clIwLW0tYWVncmVQRjNRZ0pYSHRWT1lxNVUxMWExdHZJeFpyclp6SWlwWEdOaHB2Mg",
         "CBMimwFBVV95cUxNS0N1aFFQWmlqSGk0djZJYzc5VUk0aC1zdUp5UW5iXzJ4OUp2Uktrd20xRGU5cDh5S0trMFJMUzBMN3VrX0loc2pTd1ozaEs3ZW12Q1lCUE1hX0Q0dTBEWWJPSzhiOEFQNEVzQjRCN0JQUHctMTBmcUxVX3JTbllvcUNoMm9nYlRpUW4yNmJwaE9IUEhlTUNzVklybw",
         "CBMingFBVV95cUxOV3A1SVp5R24zYWNIYndIUUhjZnhmVUMxc2NwRms1ZGxyUmtDTjZLbVU2SlRXdkMxVGJrNkRiUW9SMDVQdllTRy1tbUhzRG1yanZwNWtGa21yM0RFc0pGazVJbDVvLVUyeE1iQ0FsMGxwYnZfZXVQellpZlVVUDhSTmFwUmNxMDhVTnRyck9mZkdKemwzQzAxcEVSdEpSQQ",
@@ -305,18 +302,21 @@
         "CBMic0FVX3lxTE1SZXE1Z3dPMVViRVBTU3l6SUtYbXd6SGlHenJObXp2c0pKYzNFamRUWU9jOENkdEh2c1VtbmlHWVVTLVhpcGFNeDYzMDdEbXNSdlFkX0wweG85UENic2ZaWEd0Y19vZllCNW5sdzY1R2JIdjA",
         "CBMiiAJBVV95cUxPS2ZLZW1TWlVHWThqbDRDMDFjMXBvMjV3RmluOW5fYmdWTHVrRk5NWGNSaFl5X0NOZVE4dkJYZG95cXduTUZsLThpeGdXQ29RczlJdllHeW1iaHlWNmxFNDdhTV91eVZPMV9faWItclZ5cTVQWTRCQ20wZk4zRjBMU253QmhHclVEbldqNk5qMV91TTA0Z1RUT09WSDRzUmZ4RmM4MG1EXzBjcGpUVDFma2JJRklIWVR0NDdWX0NIOXhyYmd6aUI0bEZLdWQ4RU5OY0g0X3IzeHNNblFTcTgydlFSdGNHQjA4bkhqMTJqd2ppZzhQV0RUNXZtN3NyV19HbTVyVVpMTy3SAY4CQVVfeXFMTVVRY3NmQ052aFJCR1NmRjRUOWtqaGdDNVZ4eW5rbEV3c29FMVliNUtXYzcxOHRzXzZSMTl0OW05blF5N1U0cjNiay1veEpLTGxQemFDNkMxVDY4TXhSUXQ5YjRFcG9feUllUHZfVUJaNnF1NXBUck5qaUFvbXNEYV95MHQ2cTM0YkJpc0RjZE9BTnpCLU5pNWpZWm9IZXdlTWVkNTVjQmdTNWZyZTkyR0FDaU9tTGREZS15WmZvRnA0dkpvVi04eXc1eDlxNllXLXRRM1pTZktFbmxOeUdMUU9OSjE1TUxic3NESkJ5QXlTVFBkNnFVTU8wNmREQWxzZE1Ma1FCd3NyXzVXdVdn",
         "CBMipgFBVV95cUxOTEMwQWV6aFJyNjByZm5jdlJpNFc4eXl6Y0h1S19GQ0pxUW0wZ2FUQUxEX2E5YlNVck1rUWdERm5iNERqS1pLaXRENzZNbkpham1sMElmUW9EM0NzaHdXODFIOTJaWkR3eW4zOXF1b0hnZ3pjQ2VWYzFaR25mRFZIZmhubFRVbUE3NWhfeXA3SFAzbjdJaVMzQktuUUU3Rm9ZWEl2eUpB",
-        "CBMidkFVX3lxTFBnSVM0Wm9EOVBsaXhxYVFsamhjenFEMnNxV09iWVFjODg2VHNlbDdPcnVET2NXeldFbHllazc4S0g1ZzI3WUY3LXhLNkd3RzA4YXhsdTQ2T19oSjJaTVowUkIxd1RoQmRTWXEwMWpoWlV6Z2xEdHc"
+        "CBMidkFVX3lxTFBnSVM0Wm9EOVBsaXhxYVFsamhjenFEMnNxV09iWVFjODg2VHNlbDdPcnVET2NXeldFbHllazc4S0g1ZzI3WUY3LXhLNkd3RzA4YXhsdTQ2T19oSjJaTVowUkIxd1RoQmRTWXEwMWpoWlV6Z2xEdHc",
+        "CBMimgFBVV95cUxPdnlTOUVVSFhfaTVXUDdEeWVNTUVNbHFWYksxVFdESzFJTnhieGhGdzFwc3hBbUdpcTdxTHBxLXBzd2ZzalpyRTRTbmpLUllZckxCTkU2TW54WXBNdEZFQWEybUM1bnBPQnB3OFAzSVZ0VTZhd3JYNUFxOTlMNFMzNVhMem10T3hiYTdON1R4cngxU2F3WEYwb1dB",
+        "CBMiYEFVX3lxTE1FcnJHTnlnYVExWGs2TXd0bjc0OFZNT1RPamtUZFJnel9vOXQ5dFQ0d1c3VDAwQ3JsRlM1N0tFOUUwVC1LUVlzSklucm14YjFwTnk4WWZocE5KTm9vZ0xzbQ",
+        "CBMirAFBVV95cUxQV2xYbUFXWEE3V1NuYnBfRWE5bUZ5aU1Ja3JsYi1RTEQwOFk5YVZmZXcxeHdYeVhCcWFBTWtMa0Etb0NCSmVXTFd3UkNVb2dFaVNobW82TWNLQkdySExxNzBHY3M2a1d4Q2JmOTN0QWVqdVdjTkpZMnRhOTJCUnZ4bUtuaklpNEdoRVp4QkRNUzgtSkJPcVNEaGw3aWVacEQxejNYZFRJZjN0SXZS"
       ]
     },
     "gdelt-industry": {
-      "last_fetched": "2026-12-06T12:45:39.006Z",
+      "last_fetched": "2026-12-06T22:32:45.220Z",
       "last_epoch": 0,
       "etag": null,
       "last_modified": null,
       "seen": []
     },
     "google-news-companies": {
-      "last_fetched": "2026-12-06T12:45:39.998Z",
+      "last_fetched": "2026-12-06T22:32:46.139Z",
       "last_epoch": 1796503407000,
       "etag": null,
       "last_modified": null,
@@ -624,10 +624,10 @@
       ]
     },
     "et-industry": {
-      "last_fetched": "2026-12-06T12:45:40.049Z",
+      "last_fetched": "2026-12-06T22:32:46.178Z",
       "last_epoch": 1794376647000,
-      "etag": "\"09e496f4c2cb20f7820f4e26d22a0e707-gzip\"",
-      "last_modified": "Sun, 06 Dec 2026 12:33:28 GMT",
+      "etag": "\"0b15c26fa89b18ef3fd165ce3746959b5-gzip\"",
+      "last_modified": "Sun, 06 Dec 2026 22:26:26 GMT",
       "seen": [
         "https://economictimes.indiatimes.com/industry/transportation/railways/railway-passengers-beware-of-what-you-buy-onboard-irctc-seizes-8000-water-bottles-ice-creams-other-food-products/articleshow/133336176.cms",
         "https://economictimes.indiatimes.com/industry/cons-products/ambanis-reliance-enters-ice-cream-market-with-launch-of-bombay-creamery/articleshow/133678139.cms",
@@ -644,7 +644,7 @@
       ]
     },
     "moneycontrol-business": {
-      "last_fetched": "2026-12-06T12:45:40.170Z",
+      "last_fetched": "2026-12-06T22:32:46.230Z",
       "last_epoch": 0,
       "etag": null,
       "last_modified": "Mon, 03 Jun 2024 17:36:31 GMT",
