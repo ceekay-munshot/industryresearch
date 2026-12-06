@@ -1,7 +1,7 @@
 {
   "sources": {
     "google-news-industry": {
-      "last_fetched": "2026-12-05T16:45:45.119Z",
+      "last_fetched": "2026-12-06T01:26:16.519Z",
       "last_epoch": 1796434052000,
       "etag": null,
       "last_modified": null,
@@ -309,19 +309,18 @@
       ]
     },
     "gdelt-industry": {
-      "last_fetched": "2026-12-05T16:46:19.752Z",
+      "last_fetched": "2026-12-06T01:26:50.987Z",
       "last_epoch": 0,
       "etag": null,
       "last_modified": null,
       "seen": []
     },
     "google-news-companies": {
-      "last_fetched": "2026-12-05T16:46:21.341Z",
-      "last_epoch": 1796487558000,
+      "last_fetched": "2026-12-06T01:26:52.368Z",
+      "last_epoch": 1796513305000,
       "etag": null,
       "last_modified": null,
       "seen": [
-        "CBMisAFBVV95cUxOaURzcC1GeTItZHZ6bGk2NEQySWNNRmVPd3Z5NXJPZTNvR2tlUFhlOGl5M0dLMzdJR0lCak54aEoxWUZRcnJ4c21nMjdQbFBoVlE4Nm9VdXY1cWFUWXVFR25MX3lxQjc3c1RQWkpnQlNsRjBwU3hWeVRaQlo3VUlPcTZkeUd4SVhrSnoyTHRVMXdDNzk5a1E2UGpoWVNuSTlMQ2t2bkRFdkN2WnNBME0yUg",
         "CBMixAFBVV95cUxPWEktT080ZGhsaVNYT21Zb2VkNzRQT3ZSV2lzRzhaajZBNTE2NjEyaWdmaHN0UGEzRlVSY2FFaVpOYUExZnJkbHNtOVIxNG9sdnR4TEVrdFFEX2ZWejJSNUswTi1EaXpHYkVSSG5wWTloQ2FBNTFGMTc5empDR0M5ZjY0ZHpPNjkteUdqY3A0MGtOZThwOGJDX3BxX295LTNpMFA4YXgxWDJ4cE5EdzVQUDdBY1BIZk9ja25sTUNsWmZ3Z3FD",
         "CBMivwFBVV95cUxPZ3Nrc0JaUkY4d01ad1hJZVdTSDdUbWxOdFRuWXlDWE1VWS1PSnE5a2VIRVRaZnE0dVJyWWp6ak5fbEgwazJ3S2piaC1HdXkyYzQyWHRxWUhUTFFPeHNFUGVGZXJsT1dQMjdDOHlDam9OVTJHd3hUbHhvc0FkRnJ4Z1kyV1JnWFdCZnZwVlpFRkxnc1JaY05WNThVelZMZlFndVdjelRrVEVyR2lYRFdhclpEeDR1UkRINGsxTlUxQdIBxAFBVV95cUxOQWVLRnFPenlZTkxlYUIwT3JvQVZMd0tCT2dGRjFPWkJaalp3U3pYOUp0WndVZ1ozOVp4YVRPazhOVU5HeGlTeFpIdTdlRHBwYUdFbHZPN3BhR0x1TW1FUFFDQjk4SERhME94MFZpeFZiVGlSY0NQd21QcTVhaDVLMDRWamhCNXB3THgzRmwzOExrM2hSUktrMDkwR3VZc3hTSW42Qml3d192dHJnVklLc2JLcEpZWm90WVk3UnZfOWJfVUU5",
         "CBMipwFBVV95cUxQMnJzbFlEc2VMQUtrNTNLbENEcDVTcnEwczB4UzV5a05rRnBfNXRRNjBaX1B5U2hUSHp1Nmo0YkZfdnoxeEtuMmw3T0RaUGY2dldWRFZVM2M5Rl8wUUNQUnZ0dmp3eGoxRVV3cTE3eXJYNnN4cklMR1Z1TWlQeS1icDhfdGp3LVl3S29ZR083R1FYR0VQdEZhLXEzYXEtcVlvQlR2TUphMA",
@@ -620,14 +619,15 @@
         "CBMilAFBVV95cUxQTVoyZXRRQmhTYVpBUlFzbHlLNzZ0Y0pCejhtb1k5Tzl5Znl2UFBUZ0FfMnBJRlZaYjVzTHNtWlI1cVBjZm1NM2lGdWxuWmdEYTVMRlU1NGNpQjM3WVQzRlFHLS1rTWdZbGcxRlBoOUhhTjRabGlYVnJQTWE5RXRfMGlxZU1GNll1dHlZV3Yxc0pjaGhN",
         "CBMiTkFVX3lxTE9vczJQNENfQXkzUGdmT0RGbHhLb2M5d0FiejJhdlhCd3NyMGFJX0pwS0xHYmJUUE9qZkd4V3VZQzFMWjl2enZwdTlDSXl0QQ",
         "CBMirgFBVV95cUxOZWoyazNLdkF4NGI0UEFQekgxSi1mOUxLUUVfUDdjRkRkYXRlWlVyc094blM0Qk9BN1BjUDhBRHBRTXA2SFVkd1RmdTFwaDBFRzA0ZDhtSDd4Q1NIMVhLM0JqSzBzeS1fMGNOc3hXdzFHUHdKT3dsdzVYWWNEQm9TcXZ4bTN4X1hQTzlOOVEtLTM2Z2VpZ1MtM0pYb2NWNkNoaURHcXV5RkRaTmltWkE",
-        "CBMimAFBVV95cUxOemEzY2FERTdZaGxmNElkaVZTaWwzVjYtVzB1cFQySEZyeGtSYkhxc243bTJaRGtjVUp3Wkt6WUtMQXJIWHU2VDNUdjIxMGtjMWpQaGtUUHc2QjRTTzlUNVdHQUNYaUlaMGdlNzRtbHFTS3NxVmVfTk5MZk11Z3dJZ2FFY29naXVfOC04bjlJVFBqN3J3RlZ6Yg"
+        "CBMimAFBVV95cUxOemEzY2FERTdZaGxmNElkaVZTaWwzVjYtVzB1cFQySEZyeGtSYkhxc243bTJaRGtjVUp3Wkt6WUtMQXJIWHU2VDNUdjIxMGtjMWpQaGtUUHc2QjRTTzlUNVdHQUNYaUlaMGdlNzRtbHFTS3NxVmVfTk5MZk11Z3dJZ2FFY29naXVfOC04bjlJVFBqN3J3RlZ6Yg",
+        "CBMimAFBVV95cUxPM1VGLXRmeHpQSHhDZkNIZXBpM0ZEdzRkYXRyWFl6NG5OdzNfMFlrUlhjRVlCRUE5d3NtOGk3dm5fMnZvelU3UzlkRGxkYURLUUpIaDQ3Vk1CRGpFZzY1dXU1TUI1Ulp6X2FtbS1pS1cwUTJJc283VEhRQXRZR3dvZTk2RUs3OGlHQ2NWSjc1WVJFTEVpdG4zcNIBnAFBVV95cUxNQjEyR0JlN0JKTGJsOUlFZm9LRzVvbEFzN0owZ3pPWlNFUDlkNnhCY3BpRmhpZjIzbmtibEZIa2xvQTcxZHZLQmhGNFRYanlSMEhTTE9paE95U1hWYUtkdVZCekczRTBhUEw1cEUtZ3d3X09ZREpTcGpSaFNFUEJxRjB1UFlnMVZITFFSdlpUMmZLRG9RMjlJdE4xVFg"
       ]
     },
     "et-industry": {
-      "last_fetched": "2026-12-05T16:46:21.496Z",
+      "last_fetched": "2026-12-06T01:26:52.542Z",
       "last_epoch": 1796296701000,
-      "etag": "\"0713dc536ae772dea7d6e6fc132752729-gzip\"",
-      "last_modified": "Sat, 05 Dec 2026 16:24:04 GMT",
+      "etag": "\"04dea1efe8e2229424524563e79fad564-gzip\"",
+      "last_modified": "Sun, 06 Dec 2026 01:07:14 GMT",
       "seen": [
         "https://economictimes.indiatimes.com/industry/media/entertainment/anymind-group-launches-anycreator-stream-in-india-to-help-creators-monetise-live-audiences/articleshow/134408355.cms",
         "https://economictimes.indiatimes.com/industry/cons-products/fmcg/reliance-consumer-products-quadruples-authorised-capital-to-40000-crore-as-fmcg-business-scales-up/articleshow/134445016.cms",
@@ -733,14 +733,14 @@
       ]
     },
     "moneycontrol-business": {
-      "last_fetched": "2026-12-05T16:46:21.819Z",
+      "last_fetched": "2026-12-06T01:26:52.635Z",
       "last_epoch": 0,
       "etag": null,
       "last_modified": "Mon, 03 Jun 2024 17:36:31 GMT",
       "seen": []
     },
     "pib-releases": {
-      "last_fetched": "2026-12-04T20:09:22.516Z",
+      "last_fetched": "2026-12-06T01:26:53.245Z",
       "last_epoch": 0,
       "etag": null,
       "last_modified": null,

@@ -1,26 +1,25 @@
 {
   "sources": {
     "google-news-industry": {
-      "last_fetched": "2026-12-05T16:46:51.216Z",
+      "last_fetched": "2026-12-06T01:27:29.367Z",
       "last_epoch": 0,
       "etag": null,
       "last_modified": null,
       "seen": []
     },
     "gdelt-industry": {
-      "last_fetched": "2026-12-05T16:47:02.610Z",
+      "last_fetched": "2026-12-06T01:28:01.017Z",
       "last_epoch": 0,
       "etag": null,
       "last_modified": null,
       "seen": []
     },
     "google-news-companies": {
-      "last_fetched": "2026-12-05T16:47:03.020Z",
-      "last_epoch": 1796486971000,
+      "last_fetched": "2026-12-06T01:28:01.283Z",
+      "last_epoch": 1796495464000,
       "etag": null,
       "last_modified": null,
       "seen": [
-        "CBMizwFBVV95cUxPSk9GcE5QR2k5RVE2d3RVeXNPOWYweWZpblhOb1k1cm9NWnNTNkRxbXVJalVTckxLOHJDekNsZkNTZFdDQ3hPTkJKbmp5dmxnWTRpZG14YVlNYTFuRnpFU1V1U3hFS2NfcDEtU0xtZ1BiYXY1bkE3cWFlYk1UMjFyaUF2NF9nTzZSWlljOXlxeG12RkJOU1Q0UmpkWnNVU0tvQzZHcFFRT2htbXJYRTVFUmlhc09wN3l2QURLUWtnMWZ5Y0VvMHQwS3V6RWRNWG8",
         "CBMivAFBVV95cUxOdkFIbElLSjNnNVhCa2dsTXhuZEJ0TG5sTGxnUm9mQ0pXM2ZCN0RPeU1iaTFkM29VcU9wbDBlMjhwU3VzTTBCbHFQckVGV1hkOU1pRmxJeC1kUHFZUy1aTVRmSDV0NmE4TS1tY0RwUV9XNEFWbHV1RkpYZDRURXhjeUdtTGdPR1h0VlpkcXlrTGVqZHotaEtrd3BNRHBubjBRMERZTzBHZWVHRGlCc1RMQkdjNVRfd1ZraS11Nw",
         "CBMiuAFBVV95cUxPYmRDejdxWHFHUWFoSDBDU2tFV2FseE5CN2VySFdDR0tqWjc4dDZ5RzB0UFVqcTlDMHV2bDFhcVJ1NTZEdjBRUEN6SGlSU1JSNnNHZ1dSaGw0XzkyOXdLUWVWcWpNU0RHYjlOaUF1dzAycXp4NXlnTEtwQXdvSlNnLU0xMFlDaFIzTGluSWtRR1hpVXlRdjBibllFd2ZFcmFtSUpWcWY4T2pCNENPY1NPWVd5TXpkZGlO",
         "CBMivgFBVV95cUxORXU4ZkdIUjdlbm1WY1BuLVNEMUg2b3ZETGtrNmJXc2o1UENjZVFMSFhzOWUxR2MydnlJaW4zOGhyZjQ3RU5XeW8xWTlQVFdkeVYxVHVtLTVtTGkzbklYOXVsc1gyZnpuQWhxNVhhT05xSFVCQngwSjd2M1Bsd3QxcnllZ0w4aFdicWxqVi1qZWZaaXh2N1ZZekNYb2owTWhvNUZoVlE1OHBXN3pwMUFWbFZUTGQzRTZSdHJVMk1B",
@@ -319,14 +318,15 @@
         "CBMiugFBVV95cUxNSlkwR0Q5LVJZNmdkLTVaMTk3T3VJMWtUUXBLNXUyNHNtc0VpQlBGTjVIb3IxcVV3WXJ4RkpNZHhSLTU1UVRxbmdaUkhlWUlRaFFBYVlOTU5oMElyel9waGpZZXU3cl9ldl8zZU5MNmo4c1FQOWI5VTR1eGhOejJhNk9JSEVnSVRVbTJkcEZEbW5VMVVITlZEd1lQcVBhR2lqN29uVXBLbkdyY1ZWUmpNOVZYWGFIcy1BQnc",
         "CBMiTkFVX3lxTE9vczJQNENfQXkzUGdmT0RGbHhLb2M5d0FiejJhdlhCd3NyMGFJX0pwS0xHYmJUUE9qZkd4V3VZQzFMWjl2enZwdTlDSXl0QQ",
         "CBMirgFBVV95cUxOZWoyazNLdkF4NGI0UEFQekgxSi1mOUxLUUVfUDdjRkRkYXRlWlVyc094blM0Qk9BN1BjUDhBRHBRTXA2SFVkd1RmdTFwaDBFRzA0ZDhtSDd4Q1NIMVhLM0JqSzBzeS1fMGNOc3hXdzFHUHdKT3dsdzVYWWNEQm9TcXZ4bTN4X1hQTzlOOVEtLTM2Z2VpZ1MtM0pYb2NWNkNoaURHcXV5RkRaTmltWkE",
-        "CBMimAFBVV95cUxOemEzY2FERTdZaGxmNElkaVZTaWwzVjYtVzB1cFQySEZyeGtSYkhxc243bTJaRGtjVUp3Wkt6WUtMQXJIWHU2VDNUdjIxMGtjMWpQaGtUUHc2QjRTTzlUNVdHQUNYaUlaMGdlNzRtbHFTS3NxVmVfTk5MZk11Z3dJZ2FFY29naXVfOC04bjlJVFBqN3J3RlZ6Yg"
+        "CBMimAFBVV95cUxOemEzY2FERTdZaGxmNElkaVZTaWwzVjYtVzB1cFQySEZyeGtSYkhxc243bTJaRGtjVUp3Wkt6WUtMQXJIWHU2VDNUdjIxMGtjMWpQaGtUUHc2QjRTTzlUNVdHQUNYaUlaMGdlNzRtbHFTS3NxVmVfTk5MZk11Z3dJZ2FFY29naXVfOC04bjlJVFBqN3J3RlZ6Yg",
+        "CBMi6wFBVV95cUxNa1NHS1RGV0tOeTlnMVhIMmJWZTZvb285SmtGTFdwRFJKeFJIZ21Nb3dpZGxEQ0o3TW1waDFnMV9NYmpkZ1h5R05CMnBhSkF2cnpwNENXVExwMTV1dk9NZThXV1NMOTJyWGlBUjZDaXFBaWg3dmptRWZUUVBuQXhSdVY3anFkUGdHd0txbF9tS2xjMFFoNE9nM2R1T01Ua1lITjQybjlxdk5ocW1lODd1Z01KVkg5UGgtU0tkcklULWZaeHczdFBUa0MwQVNDbERObklaVGlKY1lUWWs3Y1ZPSlpqUTNnUE1vTUhr"
       ]
     },
     "et-industry": {
-      "last_fetched": "2026-12-05T16:47:03.110Z",
+      "last_fetched": "2026-12-06T01:28:01.558Z",
       "last_epoch": 1796366949000,
-      "etag": "\"0713dc536ae772dea7d6e6fc132752729-gzip\"",
-      "last_modified": "Sat, 05 Dec 2026 16:24:04 GMT",
+      "etag": "\"0ebd0775e422a4282a68fbae5598be3c1-gzip\"",
+      "last_modified": "Sun, 06 Dec 2026 01:23:15 GMT",
       "seen": [
         "https://economictimes.indiatimes.com/industry/healthcare/biotech/pharmaceuticals/rs-78400-vs-rs-7750-medicine-novartis-eli-lilly-oppose-bid-to-cut-breast-cancer-drug-prices-in-india/articleshow/134500531.cms",
         "https://economictimes.indiatimes.com/industry/renewables/easemytrips-emtev-rolls-out-electric-buses-in-bhopal-targets-5000-units-annually-in-5-years/articleshow/134487054.cms",
@@ -483,14 +483,14 @@
       ]
     },
     "moneycontrol-business": {
-      "last_fetched": "2026-12-05T16:47:03.233Z",
+      "last_fetched": "2026-12-06T01:28:01.655Z",
       "last_epoch": 0,
       "etag": null,
       "last_modified": "Mon, 03 Jun 2024 17:36:31 GMT",
       "seen": []
     },
     "pib-releases": {
-      "last_fetched": "2026-12-04T20:10:40.481Z",
+      "last_fetched": "2026-12-06T01:28:02.252Z",
       "last_epoch": 0,
       "etag": null,
       "last_modified": null,
