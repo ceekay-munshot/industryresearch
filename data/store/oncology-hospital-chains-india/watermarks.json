@@ -1,26 +1,25 @@
 {
   "sources": {
     "google-news-industry": {
-      "last_fetched": "2026-12-06T01:24:01.839Z",
+      "last_fetched": "2026-12-06T12:47:38.087Z",
       "last_epoch": 0,
       "etag": null,
       "last_modified": null,
       "seen": []
     },
     "gdelt-industry": {
-      "last_fetched": "2026-12-06T01:24:35.084Z",
+      "last_fetched": "2026-12-06T12:48:05.494Z",
       "last_epoch": 0,
       "etag": null,
       "last_modified": null,
       "seen": []
     },
     "google-news-companies": {
-      "last_fetched": "2026-12-06T01:24:36.411Z",
-      "last_epoch": 1796495431000,
+      "last_fetched": "2026-12-06T12:48:06.996Z",
+      "last_epoch": 1796523675000,
       "etag": null,
       "last_modified": null,
       "seen": [
-        "CBMi0wFBVV95cUxNcllHeWFlS3BlY1hJRDk5cldZb2I2amxlYlF2TE1rSUowTFVKdFRPVVVJRlJ0SmwwTTJ3b05kbmpPcnV1SWJRb0E2LU5vMmZsd29MaU1MWkhzeE9TVkw1VE0tbFJ5MmRPcllKQlI5WmZEZmM1WGRLNmlHbVN2Y01lVDRFYTVfTkxTaDY4bU9nZG5LczdGS3puWlVlVnZlSkMwczVLLUdqRFVRVE5TV09fNnR3ZVhJeEdtVnZ2Z0xQc1BnS0tQZ016QXl3NmxEbEhUNmdB",
         "CBMi2AFBVV95cUxONmFzZFUybGZadWhlMEsySlNBaWxFeHp1bjRaQVM5YlpFcGZkUFZuUXd3OHpuRXU0YTBncTZPSmhyYkNhZUVNekNuanlXTEctUnk2VVU5Q2lPQ3ZoQm1FQnBIeU16WE9wQzRWc28zMTBpaU1nRUloTzB4bUdhQW1QUjNCZzk4a1U5OWd4amtveU9yTnZoSkZhS1htRzIzaE1sWm5OTzBXZlo1Wlh3NHpVWEhIdGQ5UnluN2ZsVzFyc2U4emJJbGtnLWo2amxremRfajVLWEJ2S3U",
         "CBMivAFBVV95cUxONWVPWWxEb3BqYncwVXRfaHppVTQ4eE1sVGRfSC1qNGRfdG9hYnhoNi1WTnRnMGpSUnJsOS1QZms5SWtuVVVqWmsyRlF2UWlIa1NUd0dldnl6Xzd5eVVwSFFjd1JhUDgyNi0tS25DdmZpX0xEQVFpZjVPMUszYkRJcXkzdjlndHM0VDZYblBCOGNSa08xM1J6QVR3UXFQUllCUm9rQlhsUmhFWGdMQ2tSRTVFeXdCWjFmZlpoWdIBwwFBVV95cUxNOG16YXJIcFR0VFh5eHdCZjFkV2w4c3NocGJEZEhxYWIwSWNjTXBkM1NUMTFfdFVZdkh6MXlwbTVDWGpMaGw4WHBIYkk4QXcxN1phWjVnSFZMTTl5ZURCdHpxbkZfXy1tTmJmQUtmb2FGQnVBYXVNcnZQR20tTXNfUHBnVjc0WWR4SmJBWmFScE9MRlBHTXA2ZXlhT3RvVUFsUkhRYnZKUktjYk15MU1LbUw0bXA2bjBaSlBFWjZ0QktRanM",
         "CBMipwFBVV95cUxQMTJoNFBZVTZLVG00Z25xelFJZDRpOVhxYTNVQ0dDa1VyNkNzdERObW5pMmptWXJZNFVrUFlVTEtpSWJTQUd6OWp3aVlHenNfandSWlU3Q0RNMUNlbmE2MzRFZGFna3dxRUpfRDQxRTFpb1NyRy1kMTBoX1RqZkIzU19CR1V0V192aTRkb0xHVTRrbjR4cjhnSXdaQ0xTejdZb0NGNmpzVQ",
@@ -319,14 +318,15 @@
         "CBMi3AFBVV95cUxNZUI3UXBVQnZlTFFEaXVMYTZXb2toTnJtWWd2R3kyYnV0YVFseVhCNFZ6R093YWlxcWhiOThPLUhXTHlUNlFNeXV5aE1DbGtQMmhKby1aWU9PT1QwbGZOQTBJQ0c3NnMtLW13MnNpWmVES05wNU1QX0RBTmtrNDNJYUdXWmt0V0t1eHdiYkpUeGNScFUtVS1KbnB4YXFORTh1eTBVZTlvaEJZRkFNa004Y1NMVy1uamNhblVNRHoxeWpDZ0IzVGVPSjdIY0xDOGdtbWFFRjdmYzJhUE5K0gHqAUFVX3lxTE1xbkJhdGFqM0ZNRWZZLXc3U2FwOVNUTGpJZGNtQ2VCRl9EMnZaR1hNUVZpYVhsYXZyaW5rb3VXRUNJM0hXaUxiU0w4VVM3WmJwb0VmVmszWkx1UUtDR0dGc1JwUi10aFIxWHFPWS1Ga0tydzR3Q3JYZlhHQ0huS0g3SVloRHVpVVRiY1ktaTlqMkVaZWdJb0VvMVFpT3oxR1NKQWNCN0FUbllOT0tsZVNHVENSYUJRb3BHTkllWnJfX1AxYWhGRWdpZzFTcFRJdnFtN0o5aWg3YXEtQnExV3pSaFd6RU1aVkliQQ",
         "CBMinwFBVV95cUxPRzAwYkZpclZNN0hXX2ZRcTgwSjQ0YmlMMGZ6WjJOaURpSG05bUkyQ09RTnhuTjhUVjIzV1IzSWk5OWhDNFNfUWZTRVJPLURmQ1ByRUxJNHE4UFgtNWdKMXRxNjFvcGtEaUo1QnhQelhjTUM1MmMxRDA4QTI4dWJoTngxR3U0NVAycEQ5bTAyUV9kS0RFbGxCZnR4eW9CZmc",
         "CBMixAFBVV95cUxQSzBVT2hVUVZ4Qkc0X3lIbjhUelhMTHFSa1RnMzJMM1lOdGtLaVl3QU1Hbl9URVUyeW9Qc25WR1pIM01COGxaaWRYRkhZMFBYZUR1b004MW52QjJGRF9BN1hBeFJRT0xYZmRPWkVqbTcxWFRBZHlzYXMwTUdtclRPYWZxZGR6NmtJVTRQV1BTZklXRS1JdExQT3Rsd0F2LTdrWEJUdUZoT2psd2oweVIyZ1RZWFFnQzlTV1gtajJUaGp5R3Rf0gHEAUFVX3lxTFBLMFVPaFVRVnhCRzRfeUhuOFR6WExMcVJrVGczMkwzWU50a0tpWXdBTUduX1RFVTJ5b1BzblZHWkgzTUI4bFppZFhGSFkwUFhlRHVvTTgxbnZCMkZEX0E3WEF4UlFPTFhmZE9aRWptNzFYVEFkeXNhczBNR21yVE9hZnFkZHo2a0lVNFBXUFNmSVdFLUl0TFBPdGx3QXYtN2tYQlR1RmhPamx3ajB5UjJnVFlYUWdDOVNXWC1qMlRoanlHdF8",
-        "CBMi2wFBVV95cUxOd2ZIcXNub3NUYVl4T1NfdXloNXFSUUFMS0t0cXktb2JLeVNFalJ3V3FQNlpDTWtPQ0ZkaXR6b1VjRHJhWGMzcWR1VlFKTWV1MG9ESEd3alllNzNDSzlvV094b2p0cVVfUWpOR0RXZFJrVVdydUhRb1p0bTkxUmZaeFFSd0wxY1N6akdzOXdiWEtHY3FLWUljRmVWZ2xxSUtBemFVbFJqWGRXZHRlak4xaFJlQ1BjRENmS0ppZVppaXhRcXRmUUVLcTdUdEktNjh1cHZfRlJLbTZ4dWs"
+        "CBMi2wFBVV95cUxOd2ZIcXNub3NUYVl4T1NfdXloNXFSUUFMS0t0cXktb2JLeVNFalJ3V3FQNlpDTWtPQ0ZkaXR6b1VjRHJhWGMzcWR1VlFKTWV1MG9ESEd3alllNzNDSzlvV094b2p0cVVfUWpOR0RXZFJrVVdydUhRb1p0bTkxUmZaeFFSd0wxY1N6akdzOXdiWEtHY3FLWUljRmVWZ2xxSUtBemFVbFJqWGRXZHRlak4xaFJlQ1BjRENmS0ppZVppaXhRcXRmUUVLcTdUdEktNjh1cHZfRlJLbTZ4dWs",
+        "CBMi8gFBVV95cUxNRS1sS3NKWnRpUXFvaERONXdjQ3V3SzdPaC1lalNORWV2ZngtcEdEVE5HUktIdXoxR1Axb185NjIyRGZCc3RkZkczdWlFVS1JYy1xTXFnSHhaeFZMYVh6bDJ4bHp5OERxbGdEYm5tMEhRcXJvRXRqTnpmRE5yWVRSWkVhX2gtUGZ1RXlVbTFaeFJyb1NSc3ZwbHNpaG1kNmR5WGhNN0ZHVkZSLWNORzBEbTZvZDZubV9lUlV2c2xyWDVuYWdSZW83RVZCWERaVUN3R1hHbXpBV0t5enUwMUhWaUFZdjltX0sxZlA5QUZpTWJUZ9IB9wFBVV95cUxOZmQtTm5ueDlsQ05MT1BrUFl2SHU3Z09xb0RtNjZNYWUxam1fWFFILVloa0ZOTTVENHNvV2lITUtRaWk1QmQ1SGgzd09qUUhRS1hQTmxHNHhlZnhVOHI0UU9GLXM2d2NFaE9CbEZiTS04ei04bTdhMlF2TTJVdnNhR2h3UmszQl9wbktvUVQ5Xzg3Q1NhcFJvOXJNdVVfNGdsT1BVZm9MZk82NVhLV3NLMWlqcmptTEFNZEJQc1NLQTVxbEFWZmtNZUhNN19JcEtldVBzSmNDS0gyX3F0OUJQckF5X1JodnRRQ0JpclZrRmhidGxwZnAw"
       ]
     },
     "et-industry": {
-      "last_fetched": "2026-12-06T01:24:36.590Z",
+      "last_fetched": "2026-12-06T12:48:07.059Z",
       "last_epoch": 1796197090000,
-      "etag": "\"04dea1efe8e2229424524563e79fad564-gzip\"",
-      "last_modified": "Sun, 06 Dec 2026 01:07:14 GMT",
+      "etag": "\"09e496f4c2cb20f7820f4e26d22a0e707-gzip\"",
+      "last_modified": "Sun, 06 Dec 2026 12:33:28 GMT",
       "seen": [
         "https://economictimes.indiatimes.com/industry/transportation/airlines-/-aviation/udan-scheme-expansion-21-states-sign-mous-west-bengal-to-join-on-september-28/articleshow/134407712.cms",
         "https://economictimes.indiatimes.com/industry/services/property-/-cstruction/resort-led-real-estate-gains-traction-as-buyers-seek-lifestyle-beyond-second-homes/articleshow/134419058.cms",
@@ -631,7 +631,7 @@
       ]
     },
     "moneycontrol-business": {
-      "last_fetched": "2026-12-06T01:24:36.722Z",
+      "last_fetched": "2026-12-06T12:48:07.411Z",
       "last_epoch": 0,
       "etag": null,
       "last_modified": "Mon, 03 Jun 2024 17:36:31 GMT",
