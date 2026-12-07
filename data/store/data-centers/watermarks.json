@@ -1,7 +1,7 @@
 {
   "sources": {
     "google-news-industry": {
-      "last_fetched": "2026-12-06T22:31:33.179Z",
+      "last_fetched": "2026-12-07T05:01:05.556Z",
       "last_epoch": 1796545800000,
       "etag": null,
       "last_modified": null,
@@ -309,20 +309,18 @@
       ]
     },
     "gdelt-industry": {
-      "last_fetched": "2026-12-06T22:32:07.657Z",
+      "last_fetched": "2026-12-07T05:01:40.034Z",
       "last_epoch": 0,
       "etag": null,
       "last_modified": null,
       "seen": []
     },
     "google-news-companies": {
-      "last_fetched": "2026-12-06T22:32:09.361Z",
-      "last_epoch": 1796587006000,
+      "last_fetched": "2026-12-07T05:01:45.765Z",
+      "last_epoch": 1796612487000,
       "etag": null,
       "last_modified": null,
       "seen": [
-        "CBMiZ0FVX3lxTE9fVlVWMnJZZFRiTnU3cVBXZ3MyT04yNEU0MzVRQzctaWU3OHFfVHFXd0k0MFY2TDZaaTBhVVRoWHczSFJ4aXhnRzdBb0JYcmt3R3ptVEp3enpJb3Rkb2ZoQUhrcUtBa3M",
-        "CBMi0gFBVV95cUxPdXVtMFB6MXNmN3VHYnJycklPRjRsWTJucU01RGx2b29weHBGSFhKU0hxM1l0WEY1T05PaU1mZFJZTXVfR2VLcGRCM21kSWZVWlhhUHA2MnRtRVVOdS1LVlBuZGhEbDNBTl9hUWRHTTZ2V0JqZlNrWV9wbU1wdDF5bVUtdE9MTW5rSHR3emQ4c19qT1lBMEJMS3pQMUM5Q1hNWWJ3SVJVeXF1cmdRQkRPbHNfSmdiTFhXZTMwZnRad2hVRTF5RGRxbElYVHJHNXFwMkE",
         "CBMivgFBVV95cUxPOXdlZS1ZRU45OVNodGJKbEQyVlczRFhHaDljYzNpM2IwRVdnYTd4eWFkRWRzZ0NyRjFUd1d5S3dqaEhPMjBfXzBXVjJYS1VJOVJyaUpjZlV4OGpoTlM4MVFUZXk0UEpVZGE0dnlYV3FyeGE1TEtXbGdVTk9WQWZxaW9JdFhrQ1BFa2lpWmNaejRidGx1U0F6NV91UTVMU0FDMk5taXFUdWxiWElFN3ItaDhQR1RXVFplUFE1ckRB0gHLAUFVX3lxTFAtaFk4c2NaX1lETTdBXzgwMnpWZ180b1JtQzlDTnRUem9pay1zNDduVVZDODl0NjY4bkJiQ3REU3ZQSUFIVldlcnR4RE83TVVoUWhlRldiSFkxZlpKMlRQc1p2X3lPRzN5bVl6amkxSXdiX1BySW5DR0VQVElfc1U0YXk3VFpvck4wTmpwSWprY2tUUzNXUklvYlF3VDZIbDFDN2NuLUFrS2xKS3NRdEt6cnZqbzdiVnFYRXZaVWZMTldpdlcxaHluM2dB",
         "CBMihAFBVV95cUxNbVJuM3RYZmFyRG8xUmR4SEh0V19uZ2VpSlctRlNBcnhJSGFkZmt5Zk1qVEswTmdEVEpxVmZpd0FscUVQdGtJS3hTaEJUaFljSXFhTHFYSzFOeEY2cU5LZmNtU1VMbkk3RUFWSlhBR3B4WEttZm9yTDI1V2hDSEQwU0JRNnU",
         "CBMi1wFBVV95cUxQU2oyNGtJU2ZPb2xmVzJXdUFuLUkwTEJpWFVmazl0TGlOcUhDclRSVUxkbFdqVFlrbnViNkk4cEJMcEV0WUZxc3RsS0tuWlU3YkUyLUJKM09ZMktPSHQtVTZvcHJmckh0aHJZRTRqWWFuNnppZDREUkFnbXNZUTNWUm42TEd3WTZ2X1FoTlpDN1AtMWY2SzM0WDFrQnRNa29SNnVfNlRGQUU3Y05CdTV5V05VdHNJY2hCbDBQbFJPUHVKdERMdDRQYjJQOVpkRGxCQ1lCQWRxTdIB3AFBVV95cUxOdTNqSEF6Ujk1OXQxRlk5d01DdWxSZFFlQUFZUHBHV19xOTJVM0xWMXZmbEdSd2pVeWR5VjVnUkxBQjV4Undvcndua0lWNzc3Ylp4S2FScUdqOUdscVg2V1U1OU9CVTBtbHNKQXdGaWxqT1ZyYmRyeWVjRVRtTHZqZU1mOHVYX3ZXSDZYRnJyZXh5LUs1RGNHSVdGcGxWRVVjS252ZXhRZHUyRnNTcHY4SHpaNFN1LUR3RnBzeDFQaS1UQnhrMWJ3YXZhYjZQdG13Y2pPaGh1TVpucHlU",
@@ -620,14 +618,16 @@
         "CBMilAFBVV95cUxOc3AxdkNiWEVjbThUSzZNLWxpTjhvUDc5MHB1U0N0Z1VPQTFNVmlrd1lqNU85SmZJdUpHOU5PU0ZvalF3Vm45ZEd2SUZLZUtIUnpDVGRfQ0xuV1VlUGd5blRYQU02dTRLaHpOU1NhODlKOWhISUE4dnhrVXpDQ3VCNi1oLUdicjkxdndnOElObHlxbElz",
         "CBMiswFBVV95cUxNcWVzTEtyd2o1OEhleG53T2haalJwTnQ2RmMzOHo3eTdTaENwclFJeG40eUs5Y2NFY25KUjMyNk1hR0k0ZVVqZl9VT0JGS1JteGVnM2hnQ0NUa1hpVzc1WmQxZU9jLU9TY3ZINnZkY2REY21oMTF5TG94ZFZ4MWQ4YllMYVRKNVk1OXU3bVRIWjZfWmdzempKQWprallPbU9PWGhCcFdnMU92bkdrUm9HbldDONIBwAFBVV95cUxPRzgwX2dGYWlxNWcwOTY2cTR1ZkpVOWx3NGwzRjJtVXN5bGZDUjVnYjlCWGcwS0E3OEVkMFh0YllTYk9IclBjN18zaEtCaFBUZGNTZDBiTmlwMGpvbU5kamN3SkcxUXl3cC1fR1IzNlN1UW5ERHlPNjJxcEYxeTBSZWp2S1pwd1JGdWtkNV9uNjc2WUs0QjNZWnMxNzM1N2tfUjJ1Zld0NU5rSlVzV0ctUVVZQmluRHR2V0NUTE8zVmk",
         "CBMikgFBVV95cUxNYWppZk02bEphaUV5cGRrSkxuZlg1WEQxaFBrUDRsQkt2SEJZRmp0dWtoMmhLd2FIby1URElrTjZrMjJPMVdpNnlzWFozWkZWMnBJd1ZUMVVEeGZib0RVa1d6ZnV4Yl9uOFFtM1RUN3BfNURCX1NTUjkzR1JUWHp6bEh5Sjk3UHlGRDVVNElfa1lLZw",
-        "CBMioAFBVV95cUxNVXNjSGJrQktXWHhxWlQtcnY2QlRqV3FtbHRQcWJlUHhoQmF5Qm9HMEhNNGtQQXlKUWxXd0ZVeG9TcVZsWnU5ZFAtVHF0UllBeVhnZXZyT1hCVnNpNVFESzJKc0Q5ZjI5VjBsY1pjYWNnSUdDdFJHMnhGNnYtQzhVX1Vud1RSLWx4V2ZGQkwwQnM5elkyQXMwSGpfT0l6djha"
+        "CBMioAFBVV95cUxNVXNjSGJrQktXWHhxWlQtcnY2QlRqV3FtbHRQcWJlUHhoQmF5Qm9HMEhNNGtQQXlKUWxXd0ZVeG9TcVZsWnU5ZFAtVHF0UllBeVhnZXZyT1hCVnNpNVFESzJKc0Q5ZjI5VjBsY1pjYWNnSUdDdFJHMnhGNnYtQzhVX1Vud1RSLWx4V2ZGQkwwQnM5elkyQXMwSGpfT0l6djha",
+        "CBMizgFBVV95cUxPLUdrQnd0Y3NhTVM3TmcxWldRc3hmbUhRWkVoTjhpNEV2cEE5d0JFLVBoYkpweVFNWUdxZFNyRHlNOGI4VmhhVzdzQWJBOUZVREs2RG9uUklMZ2VOOWRKZUE5c2VPVkFMaXBVa2JJQTkwY3hCbTVnUTJDQkVHR2Z3N0VLdjNEMjlIOU5ZQ0hiaDlHVWdlUU1wcnhDSlAtXzEyblM4TzRneDU5eldPaW1IM1RxMDZZbTFOczVYSkdVQVVrcUlzVHVGTzcyckctUdIB0wFBVV95cUxNSTMzcGh4ckJkNmRWVmFYSVljal9vaE5kWkxTaEt3c3FhckZDa0RWRmRGelFTZFJtSW5RQm5maWUtaDNYTS1iRkhrY1hDR082dEg3OHNxSnBZOXdMZ3JwSHYwUmdHaEswSTgzVGdDaVRabDBJd014UURGU2FQRDVlLXNuZ0JFaFo2dVkyZm5ES0pXV1EzZU11aFdVU1hsUl9UZmdZdXZhX3V5OXdIVVF4UWU0ZGJpUFhDaGJubjU1MlM3NGpOT0xqWVJmSEJBS2dQWk80",
+        "CBMi1gFBVV95cUxObjFCcUQ5VkhLT1dDMzFFYXNLaTM3S1RSaWRNLXdSZ01GTlhPOXo1Ul85Z0tCTnR1aXZXSndDRW0wTzRIU2x6RFU0S0VjemRQd3V3UUVLZDlaS2ZXZk16TnpzaUk1eXc3VkdNb2lYZm5aWm1aaWFHRzB1a1p2NVZCZTlSeEZyMmN2UHdUYWJtUUFfZTNETmR5OE1lU3dpaDZBb2RnNGQ0MWFyX0xkY3pRTVFPSDN1T0xxMFo2ZmZ2OGoyaENKTEpXODZEQ2cxOWxQcnJRdkFn"
       ]
     },
     "et-industry": {
-      "last_fetched": "2026-12-06T22:32:09.459Z",
+      "last_fetched": "2026-12-07T05:01:45.920Z",
       "last_epoch": 1796283704000,
-      "etag": "\"0b15c26fa89b18ef3fd165ce3746959b5-gzip\"",
-      "last_modified": "Sun, 06 Dec 2026 22:26:26 GMT",
+      "etag": "\"01bad929f4b13b73260c8e7d21b850206-gzip\"",
+      "last_modified": "Mon, 07 Dec 2026 04:43:13 GMT",
       "seen": [
         "https://economictimes.indiatimes.com/industry/media/entertainment/media/international-film-festival-in-kashmir-ends-on-usha-uthup-note-films-makers-want-more-local-participation/articleshow/134028049.cms",
         "https://economictimes.indiatimes.com/industry/services/retail/centre-tightens-e-commerce-sales-rules-puts-fake-discounts-on-watch/articleshow/134027726.cms",
@@ -932,14 +932,14 @@
       ]
     },
     "moneycontrol-business": {
-      "last_fetched": "2026-12-06T22:32:09.771Z",
+      "last_fetched": "2026-12-07T05:01:46.021Z",
       "last_epoch": 0,
       "etag": null,
       "last_modified": "Mon, 03 Jun 2024 17:36:31 GMT",
       "seen": []
     },
     "pib-releases": {
-      "last_fetched": "2026-12-06T01:21:20.326Z",
+      "last_fetched": "2026-12-07T05:01:46.404Z",
       "last_epoch": 0,
       "etag": null,
       "last_modified": null,

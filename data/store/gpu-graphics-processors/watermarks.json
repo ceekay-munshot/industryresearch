@@ -1,7 +1,7 @@
 {
   "sources": {
     "google-news-industry": {
-      "last_fetched": "2026-12-06T22:35:22.815Z",
+      "last_fetched": "2026-12-07T05:06:29.522Z",
       "last_epoch": 1795647244000,
       "etag": null,
       "last_modified": null,
@@ -20,19 +20,18 @@
       ]
     },
     "gdelt-industry": {
-      "last_fetched": "2026-12-06T22:35:35.216Z",
+      "last_fetched": "2026-12-07T05:07:06.689Z",
       "last_epoch": 0,
       "etag": null,
       "last_modified": null,
       "seen": []
     },
     "google-news-companies": {
-      "last_fetched": "2026-12-06T22:35:37.545Z",
-      "last_epoch": 1796572438000,
+      "last_fetched": "2026-12-07T05:07:13.107Z",
+      "last_epoch": 1796585579000,
       "etag": null,
       "last_modified": null,
       "seen": [
-        "CBMinAFBVV95cUxQUjJVOFZYSk5kbjVGWlFnUFNjQzMwcDFRZkROWkdjYlQ4dllhYjNFS2ZaT0JKUDdxV2h5ZVc0UHhQUGhFSXFUdFFScXR5eEZsMG1aRVBNbm95dldZRWdhQXRFdXNHRkszc3luSWhZcG05dS1PTFJEejIxQ2prazVzdHNwSjJWeDZNM3lKSzR4SHNqYzA4X29tMTFjM0HSAaIBQVVfeXFMT24xTXNMOG9Hc0xRVGVIejZzblEtRXVkNEoyYkhzODVkUlc3MkdQcmtsaWtGRUp1X056ZXVZU1VRazY4YUdKMW9ONm1Ock9MS0ZfcmthdlBrUnpSZm9JeVpVNVlYQUtYU3FIVVQzUEhhdzFiVGZCSV8zcm9YSnBuWkRjLUhkMlNMa091MThydF9iUjI1OTFfcHd0R0NDVTByeFpR",
         "CBMiiAFBVV95cUxNeVpiVk9va3pSQm4tWmVGck9mSWxta2poMFNfVFdFRGtsN2l4c2c0WlFLRG9nRnhXM2dXdlBmQ2toWmtWbFRwb1NLU1AwMG1FMnVNLUhpU2FwUTN4cHRmejRsRkRFdGdFc1hDTHhCWWxDdkRKNVBxb0ZHb1FzQWZCWmJEbWp2X3dV",
         "CBMihAFBVV95cUxOVHJrOW9PVjh5OFBNZG9oUDBwS1gxUG1aSm5DZGFHMVJCa1V0azZpWTFtX2xkTm9HYXBLbjJuSmktX0hTV3BwUVlVODVSdFNTYlU0VVB4OERRS3F0a1VOQlIySFRmMjhKek52cmd2WWNnOFQtejN2bUlNTXlSWkowR2d1eGg",
         "CBMieEFVX3lxTE53TFk0ZFZoVm1EaVMyQTN4SVlDWVR3aFJ5cVdtU3IzMlAxZ0dTS3BiUXA1WHF6QnNYYjBfRVJSSnpIT0FsV0lkUXhkRkw1cjV6NllsOFlRcU5PZnd3YjVjLXl2TWk3MXpkTVJ6MTdxZWNFVVYtQWptVNIBfkFVX3lxTE4xS1RzSlRwM2w0WVF3MGlYT3ZiU1BhYmxLdmE2a2ZYT2lfVzBIUGtzU3hac2FYMHdxbHBBRG1RUjBRWXNLaHBUdHNSZkNPM0pQdnBlcFdWT3NXUjFnd0tzV1g3VDg5dUtpNjRmMkJZVzhBbnhsM19EVEJKVU9yZw",
@@ -331,14 +330,15 @@
         "CBMiywFBVV95cUxOWXJyY0VzLWt3T3lNZ0hpekRrc0FmXzJocXlUWWYweS1fMzNiM0NsS1czcWItN200V1pLSWdqRnZkT0FTMXJnZVJqNFljWmxCUjZJbmJDdERZV0o0TDljellHOFVFRGs0cnpzT3NKUXpIbDREMXg4MmI0YmxUcjktVFJQVnJORGxNUXc2TFRBd3hBTjlBVmRjdmd3Tk9JSmxYZUE2eE5TQnpwMUp3MjYyb0FrNUswWEVld252Ym1reGRHNmFsbGc4Ykw5MA",
         "CBMieEFVX3lxTE5BQ0l6T09HZEZvVmphTVdPWk13ZDhCTDlGamhMT1NVMXYxU0pkUDRWbFNsMG40T2VVcDBxNmNrSnV2R1Q0TlNMMVVfQU8wQndBUnprLWFuc3NITGpFZjZfcGZMV0FhcWNGOTFMaE9RM0RQRXZnbWVTMw",
         "CBMizAFBVV95cUxNd1BnQU1WWlNZUkp1MWFvSUFSaExsQThDTjVaWjRZa1BtN20temp6ZDZkbU5OMDNzNG4zckRMMWZBVmxaTG5HLXRzbEY1ekE3SWFUOFpCelpPOUFIbndRNGVISDIydmNIVHluN2tYY3F4d2pEbXN5cV9kU0wxc0h2ZzVuU1l0WG4tUEdWbHJjaEFQN3hmTzRUaVpOLTdhbTY2d0hKdkswY1cxRFZNVkdBWjBHTkluNEUtLW5GRUl3X3Z2cm5uNElCVzlUbUg",
-        "CBMikwFBVV95cUxOQXp2SW5wc3lrYWwyR09lY0J5TVJxQm5ETWdHVnA5blJQaFAwWl9vSUc0SHpabzRWaTFMT0dMZU93WVNra1ZyNmF5bklIcUt3SzROQzQ1MnMxaVlPbWppZUt3TGhMRGRydzV3dlVkSXJXaUF4ckhRaFZGc043T19BbVZyYmJHZlFUWXNsV1JCNzFQSTg"
+        "CBMikwFBVV95cUxOQXp2SW5wc3lrYWwyR09lY0J5TVJxQm5ETWdHVnA5blJQaFAwWl9vSUc0SHpabzRWaTFMT0dMZU93WVNra1ZyNmF5bklIcUt3SzROQzQ1MnMxaVlPbWppZUt3TGhMRGRydzV3dlVkSXJXaUF4ckhRaFZGc043T19BbVZyYmJHZlFUWXNsV1JCNzFQSTg",
+        "CBMimgFBVV95cUxNTEU2cWdObVRzY1JrYkk5QjYzeTJaQWswbVNhYTRiNlQzaGRpdTNFMHJ0by1Rcm9LN09JNGtnVHk2Mk9ZT3V5S2YwNHI1a1lmc3d1RFRfNlJoTE4zdy1VT0VkZW1mNWVWYTBsODdOZ2Q2QXdLRkVfMXlSaHVZZm40eHpUZG12R09IN1RCbjU4N0xfeGE2WEhIUzVB"
       ]
     },
     "et-industry": {
-      "last_fetched": "2026-12-06T22:35:37.587Z",
+      "last_fetched": "2026-12-07T05:07:13.278Z",
       "last_epoch": 1796294754000,
-      "etag": "\"0b15c26fa89b18ef3fd165ce3746959b5-gzip\"",
-      "last_modified": "Sun, 06 Dec 2026 22:26:26 GMT",
+      "etag": "\"01bad929f4b13b73260c8e7d21b850206-gzip\"",
+      "last_modified": "Mon, 07 Dec 2026 04:43:13 GMT",
       "seen": [
         "https://economictimes.indiatimes.com/industry/healthcare/biotech/pharmaceuticals/novartis-india-to-acquire-pfizers-minipress-trademark-for-rs-1250-crore/articleshow/133870192.cms",
         "https://economictimes.indiatimes.com/industry/media/entertainment/media/youtube-pushes-indias-content-industry-towards-owning-ip/articleshow/133849782.cms",
@@ -463,14 +463,14 @@
       ]
     },
     "moneycontrol-business": {
-      "last_fetched": "2026-12-06T22:35:37.639Z",
+      "last_fetched": "2026-12-07T05:07:13.412Z",
       "last_epoch": 0,
       "etag": null,
       "last_modified": "Mon, 03 Jun 2024 17:36:31 GMT",
       "seen": []
     },
     "pib-releases": {
-      "last_fetched": "2026-12-06T01:25:28.176Z",
+      "last_fetched": "2026-12-07T05:07:14.203Z",
       "last_epoch": 0,
       "etag": null,
       "last_modified": null,
