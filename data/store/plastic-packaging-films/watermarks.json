@@ -1,7 +1,7 @@
 {
   "sources": {
     "google-news-industry": {
-      "last_fetched": "2026-12-08T09:01:09.490Z",
+      "last_fetched": "2026-12-08T22:51:58.125Z",
       "last_epoch": 1795766400000,
       "etag": null,
       "last_modified": null,
@@ -27,21 +27,18 @@
       ]
     },
     "gdelt-industry": {
-      "last_fetched": "2026-12-08T09:01:43.974Z",
+      "last_fetched": "2026-12-08T22:52:18.611Z",
       "last_epoch": 0,
       "etag": null,
       "last_modified": null,
       "seen": []
     },
     "google-news-companies": {
-      "last_fetched": "2026-12-08T09:01:50.114Z",
-      "last_epoch": 1796676420000,
+      "last_fetched": "2026-12-08T22:52:19.536Z",
+      "last_epoch": 1796767740000,
       "etag": null,
       "last_modified": null,
       "seen": [
-        "CBMiekFVX3lxTE1zN1plWGdmMHhkQ2Z6SFFLVUYtSzJ2RlRTT0w4eGJYdkRUcU5xNDUtcXcwZFNYMnQ2UlRRMkI1bFFuUUlBbkF1QktyMEVMTW50d2F1RG5WLWxDTUV5ZDBpRzdvbTJKSmhyRFU4My1wclBuUF9KMUxXZFhB",
-        "CBMif0FVX3lxTFB0TzZpVHExZ0pfXzVhcDV3dnlkQ3ItamZ3SXkxLUNIcUFxbDFuZlBZYTB3c0k4Ym92eDc5Z3lMRFZsTHNvWExSZ2hUZFNmWkxFTF9BTkRXRkNrY3J3MEdfSGRkMXJQbjdhdVV5amJ0Uk90RHJyWmtnSG1WVHJBWmM",
-        "CBMirgFBVV95cUxPMTRWYlFGckZwUWxIOEdrSzk4RWtGc1hERE96NWVlYVFmbkJhZ08wNWZVOHZsYVNZdl9meDFSN0J6d0ZneVg4NGx4bTh0Q3dmdGxNSzcweXYzS1lWT3FjWVNaMndsSkJ2dE1QaXNGSzBfZ1VQa1Jtd3liZ0RVWFRaNGkydXZGTzlQZ2I2Nml3R0EwZTBERHNrWDN2T0p0VlEzbmtweHRkMUdNSkhPTkE",
         "CBMifEFVX3lxTE5uWHM0V2x5clhWbTNVOThkR3N1Q0NSQ0Rxd05RNjIxdzFjZ3NpRHY5SEpWdnIxS0pKMV8zdWUtRFN0Z1ZZQXJDd2FvaTQwclE1ZmhvSTBPZW4yUml0RzJnczBLbnp6NEFuV0VoalQ4b2ZmWXI5dUY1eWs2M3I",
         "CBMiggFBVV95cUxPU3prTGRtaDJvZEZQdV81SzA4RTQ5UmhVb2xyN2JMakZmcUZvbTdOSElVQlBmQi1QYkJlbHJoRWI3ai1obGtqcUFLdmdnanh3aU9jekl2ZU5lX3BRNzRhWDQyQ0l4eHU4eTR5V20tTzU5VkQ4Nkcwb25TejhSSXZsMjFB",
         "CBMi1AFBVV95cUxQWW9kNWpIa3pUcnI1RVpLdUtHcm42TGE3Rk1DV1Z5TEFjem5CZGo4Vzg2UGF2QUdmT3FueEdTOTlQRkxWVTRXMFZaWHprMnN2c19lZ2VQaG56Q2RHOHVFaHBucVdvdkhiYm92cWNlemJfMXlRMlhlQU9fc0IyLTctSERHVkd1emloVmJodERpcEgtYVZXckNIckl4em50UWxkMVhBOFBuRDJ4bDVGSm5xekpkT21MbE1Fd0VmZzVwODdRcEdDdGFHdXlrWC1uVGR5bS1lOA",
@@ -338,14 +335,17 @@
         "CBMirAFBVV95cUxPN0NCVkRoS1Y3eVZFRTlNOWp6X2Fsd0VHNEJqZE1VdkVTS0thZUwzS1NWZjVkV0dJREJhZURQRWI2Q2pBcnM1V0NaeTRBclRpYjhQR0N3TWp4aFFMUXhmYldVVzVtWGo5SVRXNDdXUEp6cEpNUGVvMFlmby11RWVZd2ZIaTZFSy1ZZ1laZW5KSF9Mc2drOG0weEw0QVVLN0psNXpNekZlQmVyemhy",
         "CBMirwFBVV95cUxNYS15bENNbUlwSXlFd1VOZDRIWUNSTUM0Ry02TUdQQUgxS05VMi0zeWVsVlRoY2hpendEMENnSWVtSXMwQUtuaTV1TTlPcDFLd0dwTXRXTi1yY2tMQmwzVWRiWUhlTjVIRC1vX1hWUXEyMV9RdnVraHBLeXdEU0g5amYyX0xjaHlMTjk5ZU9fRlFiLWNKY2FfWUVTZDNSWHJXVnZNVktLRlp3OWpvbEtJ",
         "CBMixAFBVV95cUxQV0VlRmp0cEZPU0lxbWlqbEVRT1gxd0Myd0daSDRJay1vb24wcDBNSUItR1JTblo5aUpvWXJmektfYzN6S2F4UWNsdjVhWTFYYkk4SExDTGlxeVFnQi1yMkNHcm1VcXJxVzNqQkZMZlU0cHVPYktBMEhBMUVhdDJvWDB6TE5jYWUzTmtGNFhvaDl1LTVfd1lCdEtTN3dvUXhEclZ5RjBwWDFFNGF5Y1FYNTZzaVdiT3B6VEp0cmtGRm5Vb08w",
-        "CBMivgFBVV95cUxQTkhMcWNiUkRLU09QOExKcVdwSkZuNUNQbEZ6OC1kdGphbFJQUnNLYzR4NERzZ2NZZFBsWmpjRFNBWGlyY3VqVWU2MndYSnZZMWdiWG9TekphMGpHT2RkOEJzdDNoYzVSbHBRT1NoVXFyZTY3cXBvbzkzM2xhMjVmM2hTNlowRHNVUllzUTZIUjcycUZ0Q3UwTW0yaTNhNG1iOWhPNllDeExJRUdWWFozbmp4MG1XSDlYemNFWnB3"
+        "CBMivgFBVV95cUxQTkhMcWNiUkRLU09QOExKcVdwSkZuNUNQbEZ6OC1kdGphbFJQUnNLYzR4NERzZ2NZZFBsWmpjRFNBWGlyY3VqVWU2MndYSnZZMWdiWG9TekphMGpHT2RkOEJzdDNoYzVSbHBRT1NoVXFyZTY3cXBvbzkzM2xhMjVmM2hTNlowRHNVUllzUTZIUjcycUZ0Q3UwTW0yaTNhNG1iOWhPNllDeExJRUdWWFozbmp4MG1XSDlYemNFWnB3",
+        "CBMilgFBVV95cUxQOW5wUHJaUTgwR1o2aFpBcndvdXlhN0dSdzJCZlBWMmJKc0JVaWN5ZnhTUGdxa1NvazkwLU14VUJoeGhHaTlOM0N5MlZJY1R2QXBvODhxTlVTdDA2b242ajEwbWlpOTRHQ3czck9TZ0t6SnZYWVRUaEpmNng4amJJUXVMTnJ5Zk1VSzJ0YWQ1VnNMTUgxVXfSAZsBQVVfeXFMUFl2MzVnWmw1b0FDeTMtaFlWQm9hUmJCaW5qY2dOYTF0NktHcUpwMnZvemtXNzQyU0FHN09Db0g3SVEwNGtvZUNyTXg3WDNwV2RveWZpejl2dEZuMUpIVUgwSkdaS3RxT1p1VWJMZTIwR3Jva1pkNHhETDJjZzJrdk85a0tMTDlTQ1ZrUjdNS1FDaXdqaUhTb3MxcE0",
+        "CBMixwFBVV95cUxOTy1aMnBlcnR1eGJsdWJEWlBtS1hYdFYzbjVXeHNMWlFYUlhTdGp5akdHd1BiWHhZQVVsaU4wemI4YTA2eDdFOFB6aVg3SVB1dm1XUXQ4OUNDSzk1UDBYQ2JIRjNyUWhla3czOFJqTU5zalk3QUtDSkVPSGJqWE5pb01UV0JYcnlvbFhsM25IdVItWjFHTFl6S2k1N2RaQ3VuNXlhMkEwdmk1akV2bVNBRXhUVHJvcHFqdGhFVE5yZzlVSmsxbW9n",
+        "CBMirgFBVV95cUxOUXR5cUQxdUZYS3NHMGoya2phVm8wdW8zUzY4TWszNzhIZkN3YUJJNUNlVF84VnpkWkRNaEI5TTR1NnN5dlF0YjJlRE04N1V3X2EwVmZkYjNDUmY2N2NjM293TTdvV2tKYkVPa3JlaGNFTlVHV3J4c01haGQyaENLTndPbzZxdXR0aWdCdVpmZVdOUzVEX2pSdG4yeHMwX3kwRDA0TnFqcFVtV1dhTUE"
       ]
     },
     "et-industry": {
-      "last_fetched": "2026-12-08T09:01:50.210Z",
-      "last_epoch": 1796284119000,
-      "etag": "\"089fb814407d6d7844c004e0b6956f37c-gzip\"",
-      "last_modified": "Tue, 08 Dec 2026 08:43:22 GMT",
+      "last_fetched": "2026-12-08T22:52:19.572Z",
+      "last_epoch": 1796738635000,
+      "etag": "\"06bb43ab814e1d240542e88b55b262255-gzip\"",
+      "last_modified": "Tue, 08 Dec 2026 22:32:23 GMT",
       "seen": [
         "https://economictimes.indiatimes.com/industry/banking/finance/insure/jobs-in-line-as-irdai-commission-caps-force-insurance-brokers-to-rethink-models/articleshow/134573767.cms",
         "https://economictimes.indiatimes.com/industry/healthcare/biotech/pharmaceuticals/maharashtra-fda-cancels-cipla-warehouse-licences-over-drug-violations/articleshow/134641214.cms",
@@ -365,11 +365,12 @@
         "https://economictimes.indiatimes.com/industry/indl-goods/svs/paper-/-wood-/-glass/-plastic/-marbles/balrampur-chinis-rs-3100-cr-bio-plastic-plant-to-start-commercial-operations-in-jan-mar-cmd/articleshow/135680755.cms",
         "https://economictimes.indiatimes.com/industry/renewables/tata-motors-and-finzo-ev-solutions-join-forces-to-revolutionize-electric-commercial-vehicle-financing/articleshow/135730496.cms",
         "https://economictimes.indiatimes.com/industry/cons-products/liquor/delhi-hc-restrains-old-monk-makers-from-bottling-iq-gin-packaging-similar-to-greater-than-gin/articleshow/136243836.cms",
-        "https://economictimes.indiatimes.com/industry/services/property-/-cstruction/beyond-traditional-office-leasing-why-global-enterprises-may-choose-managed-workspaces-in-india/articleshow/136406740.cms"
+        "https://economictimes.indiatimes.com/industry/services/property-/-cstruction/beyond-traditional-office-leasing-why-global-enterprises-may-choose-managed-workspaces-in-india/articleshow/136406740.cms",
+        "https://economictimes.indiatimes.com/industry/transportation/airlines-/-aviation/delegates-dont-just-arrive-they-are-flown-in-why-airlines-now-shape-the-success-of-global-events-/articleshow/136563859.cms"
       ]
     },
     "moneycontrol-business": {
-      "last_fetched": "2026-12-08T09:01:50.259Z",
+      "last_fetched": "2026-12-08T22:52:19.625Z",
       "last_epoch": 0,
       "etag": null,
       "last_modified": "Mon, 03 Jun 2024 17:36:31 GMT",
