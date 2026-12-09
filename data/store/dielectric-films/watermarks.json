@@ -1,7 +1,7 @@
 {
   "sources": {
     "google-news-industry": {
-      "last_fetched": "2026-12-08T22:52:52.539Z",
+      "last_fetched": "2026-12-09T08:31:22.218Z",
       "last_epoch": 1796738243000,
       "etag": null,
       "last_modified": null,
@@ -70,20 +70,18 @@
       ]
     },
     "gdelt-industry": {
-      "last_fetched": "2026-12-08T22:53:03.444Z",
+      "last_fetched": "2026-12-09T08:31:56.281Z",
       "last_epoch": 0,
       "etag": null,
       "last_modified": null,
       "seen": []
     },
     "google-news-companies": {
-      "last_fetched": "2026-12-08T22:53:03.932Z",
-      "last_epoch": 1796745272000,
+      "last_fetched": "2026-12-09T08:31:58.131Z",
+      "last_epoch": 1796773206000,
       "etag": null,
       "last_modified": null,
       "seen": [
-        "CBMiqwFBVV95cUxQbGRac2pSNzhSWVNISmgtMEs4U3lIVmNTSGRSTFl3WUkwYmlEeGZndmY4bzRUYW1OZVJUbm85N2dsbXNmc0VySmJlQzJFcFcyV0lHdHJvOXR6VUQ1bmRlY1R0aHBPNkI1OWxjTTJqWVdzYnFmZkk1bWlvYUd2aW9kdG4wUEpSczV4aUdVZHRoa1I3cGUwSzIyQzNIX1Q0OTZmZ2dmM2pwYkFZRXM",
-        "CBMivgFBVV95cUxOb1dhcUtnYldJM24xdlBxeGVvVGNYdHBRU2FVTzdDejA5S2hkekFlWWVuRXZBYkZrN3l1YXpta0liTnI4R2FVT3hQYXlJdE9Lemk5NGxhTFJpbWxhZlJIN3VSZVdvbzhnVDhhTEw1RWxzd1ZvczVyRjRnaHJ3dXJnLVhIMzR1U04tNnVxRXVVUDd3QjhwTDU5SzB3c1lXNnhBb2ZOY2t1bFQ1emZpS0Nodm8tSjFTMEdHWkEtVHJn",
         "CBMixgFBVV95cUxOeVllcExPRVRRNFc0OXREckRwVG9oLUlxV0owUXp3TDZQVU1SdGVKci1PTThhLXB3S1VKVVEtbW5qZEt4MHN1UnpXcEp5TTJNMjJMaUZ4U0JSaGNlRV9PYlZrR0IyUFJaYjZkc3RIY2RqZG5qenVrVFAzRWFXQ2hFNFVpOTUyQUVyYnVaZ3pfbXB0OVpXaVAzUllwcTdPdU90X0NVbXJteUF6c2VvZmRSSUx6bUZaRjF3OGhlUXVBX3FsWThDV0HSAcsBQVVfeXFMTUctMGE1Tl8yQjlSbzF2SnRYdmtRZjgzNkxOaFA2NkJYWU1iSTZ2OHNxZnQ4NWRHTGMyTElaTDg2a2dybGxlWUkwYjc4MzMxUWRxOHlMN2JUNDJnYlJtcFlQanVRMGI3aFFaUnNHVTA3VktYcWZpR0hQQmFwdGxQMy01T1VWa3lROVNoRGM0MEZZUGlBS3lXT2NuTzNtSjhFMlJzWTZJVHZtN2g5RndGdERCcXRxeDdnU1cxQlR6SXptMmc3eEZYMWlwX1E",
         "CBMijwJBVV95cUxNQ3dzQkdIZzdYQUY3U3FRbnBKNUUzbVpMT2ZpQnFCRDY2dUtYYnNMeF9KUDAxWnZVcTlraEIySGV3bHNOaWJWNjhXd2QxanUzMVo4bVZZUHY3NVVCT2I1d0piZUlyUnpuOXlaSzR5MTlEcDZSVk91N0JpbVhYT3RndGJyZWxuM2FHTGZRZGpNbU5xYkFFN0x3Z20xNXJZcWhUWXp6cDI5aHJuYlJhNzM3WHhJOExKNFJ4Z0NfeFlFWUs3anZNZWhqNHRJb2g1bEg0WXZvU05SZ1B6Sl9Hckw1ZU9tN05BaFZ0WDQyR0lxRmdwaWRGUk4wQWNPdWpvX2R5MGo3Uzd0RGRsVXdYUjdN",
         "CBMiuAFBVV95cUxObzYzalN2R0ZVNC1NSHFWbGtNU0tEbTdJTlA2TnJxMVNLMDQyZ2cxN25Uak5FdDllMTg5blVjSXN1aXF1S1ZSVHZ6MW5FdUlTTmc4dFF6TWtodTdTSGZ3aUZIa2IxQzlZVVZSRnFkMUNXT0hxWVdoZWVSN251ZzNMNEl6NXBqYWxsMjJHRk54Ti01MFhUTDhvNmhIbjBZVlpVT2pPdUp2T0Fla2hpUEhqcThXZ1NYTGVI",
@@ -381,14 +379,16 @@
         "CBMijAFBVV95cUxNU2pEN1hnMTdnYXVRUi1CekFJaDhoU3JHZmtmdjJ4U2w5TUlueThBT2NpdWtTTm53NTZKWW1DaDRtcXNSVklXQXc0VmFQLUhuSG1qbTVuLTBULWxTNEt6NWo5eHhHQ3pNNnhkeWZGQkQ1NTRvWVRsWEU4VEc5bzRsWW1PcUp2UjZtc0pqQQ",
         "CBMiT0FVX3lxTE1RaFJqcFN2UDJKS3pLcnlMX1l0aUwycmlyZUdXYjZaX2haRTNweDJwbmFCMnNWWElLRXBpYVU1cmZBd3VySUdGUnpfeGFzM00",
         "CBMihAFBVV95cUxNMm1lSjZnYVFxQkxLa0JaV1FLZktDYTRFOHlSUTE4b2dvVmF5aTh3RDBWaElIdklDUlVRZjFKSDM5N09FTnBfYVZ4OXFOTUw5MlBhSmRrN25YZm9Td0VkVlFZV19raFh6RWszQm12NWtBc0g5WEhmbzQ2RzgtdHJ6MkZhck0",
-        "CBMilgFBVV95cUxQOW5wUHJaUTgwR1o2aFpBcndvdXlhN0dSdzJCZlBWMmJKc0JVaWN5ZnhTUGdxa1NvazkwLU14VUJoeGhHaTlOM0N5MlZJY1R2QXBvODhxTlVTdDA2b242ajEwbWlpOTRHQ3czck9TZ0t6SnZYWVRUaEpmNng4amJJUXVMTnJ5Zk1VSzJ0YWQ1VnNMTUgxVXfSAZsBQVVfeXFMUFl2MzVnWmw1b0FDeTMtaFlWQm9hUmJCaW5qY2dOYTF0NktHcUpwMnZvemtXNzQyU0FHN09Db0g3SVEwNGtvZUNyTXg3WDNwV2RveWZpejl2dEZuMUpIVUgwSkdaS3RxT1p1VWJMZTIwR3Jva1pkNHhETDJjZzJrdk85a0tMTDlTQ1ZrUjdNS1FDaXdqaUhTb3MxcE0"
+        "CBMilgFBVV95cUxQOW5wUHJaUTgwR1o2aFpBcndvdXlhN0dSdzJCZlBWMmJKc0JVaWN5ZnhTUGdxa1NvazkwLU14VUJoeGhHaTlOM0N5MlZJY1R2QXBvODhxTlVTdDA2b242ajEwbWlpOTRHQ3czck9TZ0t6SnZYWVRUaEpmNng4amJJUXVMTnJ5Zk1VSzJ0YWQ1VnNMTUgxVXfSAZsBQVVfeXFMUFl2MzVnWmw1b0FDeTMtaFlWQm9hUmJCaW5qY2dOYTF0NktHcUpwMnZvemtXNzQyU0FHN09Db0g3SVEwNGtvZUNyTXg3WDNwV2RveWZpejl2dEZuMUpIVUgwSkdaS3RxT1p1VWJMZTIwR3Jva1pkNHhETDJjZzJrdk85a0tMTDlTQ1ZrUjdNS1FDaXdqaUhTb3MxcE0",
+        "CBMiU0FVX3lxTE41LUU2T3FkcHgwUTdYZ1pjNGJONExfaGRhWGZSb0MxSFhwZzZLZERyOUh4UFFvNlRXWHRWR09uLTJmMjJnSGhNUlBReDdLY0pwUXhB",
+        "CBMiUkFVX3lxTFBJU0xhV1pKOXNsaDdzOUI0RGxtdjZYblVzaDVjZXduN0RjcWh5OExHYU8zZGxGbFIyX2dCVmRyeFpfS3h4bzhISFRtX2dLTlhoZGc"
       ]
     },
     "et-industry": {
-      "last_fetched": "2026-12-08T22:53:04.009Z",
+      "last_fetched": "2026-12-09T08:31:58.179Z",
       "last_epoch": 1794224581000,
-      "etag": "\"06bb43ab814e1d240542e88b55b262255-gzip\"",
-      "last_modified": "Tue, 08 Dec 2026 22:32:23 GMT",
+      "etag": "\"0a666abc7693e6bb0a4eea9a4136c6783-gzip\"",
+      "last_modified": "Wed, 09 Dec 2026 08:10:03 GMT",
       "seen": [
         "https://economictimes.indiatimes.com/industry/transportation/railways/started-turning-waste-plastic-into-railway-sleepers-in-2015-australia-now-has-sleepers-that-could-last-up-to-50-years-amp-keep-tonnes-of-plastic-out-of-landfills/slideshow/134673600.cms",
         "https://economictimes.indiatimes.com/industry/indl-goods/svs/chem-/-fertilisers/srf-ltd-announces-600-crore-aluminium-foil-manufacturing-plant-in-madhya-pradesh-for-battery-applications/articleshow/135090288.cms",
@@ -396,7 +396,7 @@
       ]
     },
     "moneycontrol-business": {
-      "last_fetched": "2026-12-08T22:53:04.077Z",
+      "last_fetched": "2026-12-09T08:31:58.260Z",
       "last_epoch": 0,
       "etag": null,
       "last_modified": "Mon, 03 Jun 2024 17:36:31 GMT",
