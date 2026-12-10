@@ -1,7 +1,7 @@
 {
   "sources": {
     "google-news-industry": {
-      "last_fetched": "2026-12-10T01:59:17.206Z",
+      "last_fetched": "2026-12-10T19:06:53.918Z",
       "last_epoch": 1796773642000,
       "etag": null,
       "last_modified": null,
@@ -159,25 +159,18 @@
       ]
     },
     "gdelt-industry": {
-      "last_fetched": "2026-12-10T01:59:26.717Z",
+      "last_fetched": "2026-12-10T19:07:29.613Z",
       "last_epoch": 0,
       "etag": null,
       "last_modified": null,
       "seen": []
     },
     "google-news-companies": {
-      "last_fetched": "2026-12-10T01:59:27.924Z",
-      "last_epoch": 1796860500000,
+      "last_fetched": "2026-12-10T19:07:30.940Z",
+      "last_epoch": 1796909437000,
       "etag": null,
       "last_modified": null,
       "seen": [
-        "CBMickFVX3lxTFBLbWpvWjJEOGFROERfeEljeG5waVdQZGhtaG5CbmNtSzd2YXp4WVVZOVlEcmJYcFlWcU1nQ29zRW45cEhsT0VlblljcEFfY1Z2VmVnOElobkpaNUF6QzdlV0Z2azVJbThyUHlTT2ZudmQxdw",
-        "CBMi2gFBVV95cUxNdjNVaDVrOE5QSnRBczIya2pSOTBoekFrZEFncXlGRThhQmdWQktUeUp4OFhzS0JVWHMtc0JkeDhDTVlTdU84WkJScUlwTzRZRHhtamFGRHc0ZG0zTXM0a0k3TU9lVFRKbWpTSWVoVE8tZ3dKZ0xRWjVGN21PVGxsd0I4bHVXaW5Jd0s5WFNuWDRKY1EyMUVxRUFESGlRZmtfZ1R0SzNEY0s1VThnU0RrdUVhVDV1RHVoLU9vZmlhdkJmZk1fRGhDSnhnbE5tTUNkVTZWZVRQa2RLQQ",
-        "CBMi4wFBVV95cUxPYlJZRzd1aDlmOU1qNi1MZEVfdHNfZFNlY1BJNzYxZzRhWlhlaWNGckR1NHlybDVnNWpidFQ3UzJvV0pBM1hQdkpodm5qbWktMXFZWWVGaXZhV3YxZDdGbkh4VEx1RzM4bEItTmdpVlV6bl9BZXE4cFhIU2N2UGZhQXJQQTl0M2xpcmRzZGsyQVl2dml3UXBOdUp5T0w3SVVsMHlJRzJrZTBONktJaGdzWVlTTFU3a01PMlMtTFNFZkZ0Ri1oWENUZzlKd09Ca1RMSkVQTU1xWkRFcmVJdFdqOHZWRQ",
-        "CBMi8AFBVV95cUxNTmVoMnFHTHRxRlAyeTJYa29rQVhhUFRwUFlVeVFqd3VKWHA0ZzZQSlR3QzQ0WVJ5b21oOFVOaWk5dWtDbEdCSklhSk9LcC14Nkg5bVpzQ21xTTFQeE9adUJPS2ZpQ2psak4wUndrU3RPWmtsVjAwYVRuNUVGTURTVWViNU5ma3pYTUxTT1VONXBLcnVzbUNfX0wxZlBJTjFtQjQ5OVNkQWd1Y3E3OTFvM041OGNfMHpxMkR4enJ1Wmd4aUZRellXdDdLWkxOV3JDQzZTSlpLekpURlg2ODh5YTdfS2JIU3MzMEE2ZF9hX1TSAfYBQVVfeXFMUHVMSlNPbFpjZGFhVmlZT0ZkcEx5cWR5aWVQOWdvYXlWblplbDhoRDEwaGFWaElvUGVRVG1aWW5rdGpCdFhXNnRobWVfY2J3R2ZsV0NsRWdjNjZWcjNhYk5RUkNQcFA0U095dHVkT0N5NVY5cmhhLV9SLWtsWHN2ekJER3JsOXhoUld3a0ltYVlQeHB4ZVBqTlYySkNQYzMtaWNsTDdzdkNFbFhZX3g3SzE5ZEM4OWJoTm5ORnVEeVgxZ1oyLUN2cVZVbUlaM04xcldJWk1wM19lWDdmSkwxV0RaSXkyNVpZZndWMU04VWlUQzBjT0N3",
-        "CBMi2wFBVV95cUxOcXZhWERZbHhBMzdacEtmNlVreWFDNFIzNWs1bTJUY1lvLTVDYWdtWXE4MkdvdkZlWTFzMUdtUmI0RnZBYkd5SnB4TG9UeGNjUk5MbkNpbjV0Wk0xaWlhLXVjR2g4akRhUURXRWJEdDk0V2RhMGJEd3ZmZV9VRVZ6Q2dCelBDY1pncGJtdF9BZ0l0dE5vcmlyM203VjExYVJ5RnRSOTB6QldMR1hid09IbDY2RlQ2eFlrWVNPRWhwTzNIVlduTC1uUFF5dzJTUHM4bTZSVm84N1Y2Qmc",
-        "CBMi7wFBVV95cUxNb0xZSDFqdGhlRmJmaG5LcWhDY202SDRIOFdRdUVTM1hMM21aMHdOODB0aXBZZWpBVVlvRDBITDhQTGNKSi02b0MyTEdMbm54WFlobUJNZ0otT1ZsTl9YRXZ4TWRVUEM4X28tclVCVUdjM1E3Z29sdFhoVjlLVmZoVmZlWkhVcXZIaS1TRUNGTlNwNjZUY1Njd2JLUUlUZUhGbV9yT2w0NUlvTnZrSGxVM3FwMHFSRzRrdVpSMTR4aVB4OHYzdno1NTJaSzdKZjRSU2xwc0FMbWNOc2lEcWROUFFUcll6X1dJcGkwUzNSb9IB9AFBVV95cUxNakFaejV4ZEdocjl5c2FQc2t2UGpja3RnbGtTNXViT1ZRd2ZzdnBGSXlCSjNER195SW96MlpJMFMwNTh5VDV6NGVXOW56X2RRSHkzcWZ5ZW5vcFlPaDA1LXV1SDVFMzlOUW9rLVRVekxMWjNoS1hYdnJsTjNKdi1iR0xlVVN0NHNWamVLUFlvVlFLY0Z4bzVodGxocGwxeUhGVFhHdjFDbk5tYlVjWDl6WlBIV0pabmllOVVydjFvNk5MYnpEVVZVMTBsYkJUZmlXaDB1Ni14MHUzT3NFaU4xS0JBanhwVmVZdm9jUDFKR2hYdV9L",
-        "CBMiqAJBVV95cUxQYU5relNRRWV6QVRDU2dZRTl0ZEtqVVdEN1pfWjJMdDlCRk9NYU5jY25wNmJ2dll3R0ZIa0hGRmUwYUF3ZjBGQk9aYmMwYkhacEhvLVkzYkNuMW4zYTRRU0o4eTJsWVVHNVY1ZVRLWHVkZng1SXRrOW5NSjdLQ250LWhLN2hDWW9ZWmxZX2Z3aFhVYWtWazEwWFZncDJqT0tHOHdaY3NQdEVCTTBiS204LUlsZTRDSmtEVG9yTVg5MEdwS3cxT1BtV19RSjFXN2JnS2kwalM4N2VWT1JoZXN5a0RuYUgtdmZkZlpqVUhZbGNWcFNrZkp5ODRheWVXelhqMXd0LWx3VTQ3cmZ6aFIxZ3hkdHNabF9HLVZ1MUFqbTBzU0RuSWN3SA",
         "CBMi3AFBVV95cUxQSVVaMHcwa3pERUhpb05ncUk1WnpVb21fSm1LQ0owUmpmRW53ME1IYVVIa3VLYTRKMWhHZ3A5SkhHQ0FZUnVBeDQ5bEZwYWtZTXVsWEtTbzFfdWhYU1ViTHM0TVhoaFR6QzNORTB1WTJBZ1VkZlMtRHlfVk5PSXlNdThRWDFWWVpOUUVWQWkzU0ZXQ05LNXBkT0JRdnVGRTVzby1NWmtQdWU5S1RpeThkT3VuUGh2ZGQwcndHbzE3dmZXR0h6dDJCNnNaQ1R1NnpRS3ZwbjBrUGNmQU1C0gHcAUFVX3lxTFBJVVowdzBrekRFSGlvTmdxSTVaelVvbV9KbUtDSjBSamZFbncwTUhhVUhrdUthNEoxaEdncDlKSEdDQVlSdUF4NDlsRnBha1lNdWxYS1NvMV91aFhTVWJMczRNWGhoVHpDM05FMHVZMkFnVWRmUy1EeV9WTk9JeU11OFFYMVZZWk5RRVZBaTNTRldDTks1cGRPQlF2dUZFNXNvLU1aa1B1ZTlLVGl5OGRPdW5QaHZkZDByd0dvMTd2ZldHSHp0MkI2c1pDVHU2elFLdnBuMGtQY2ZBTUI",
         "CBMikAJBVV95cUxQSndZWExPUkdsSzl2a01SUUJ1WlJ3QUY2U05KNG1IUlNzSzR2VnR0RzVxVHgyWHg0YUlkcEZlM05yQXotellZcUZVamQxQzBramMyVmxDMUtabUlzMmZxUzZ0TDl0WndBR2VXRjJ6UGpCN0RKbU9qN1ZHSHRDQXFDUWJDdHo1R0tmX2tMZ1c3WjZzanF2UFNvUE04cUdpZEN0YkFiT0NxWEpEYzVmQ1NKZmMzYnlhNzY3VEJTVHFPS3hXd2F0N2I1RldZSVc3eV9DQUd2SGlzN2x0QUdZNUc2bWVLUEJEQzVza0pvV3NSSDJSRjFOc09WckxqLVl4dFItZUk2WHdXSVVVNWo3UUFJcNIBlgJBVV95cUxPNHVpOGFaUUJVcXFZVEhuN2RlOTRzLU9vcmhtUFBKS2w2WHpkb2t2QnpwS2VvVUVZamZROE1WQ3hTRlJWV1pnS0ZDN2xzOUFGQWtiT3BBY3VOQjdxcXBXNHN0UkY0SVNteGtNSlM5UEgxVDhFRG5lT1hkQjBiQ2tSWnlKRHlRZzJ0bUpacVpjd3h5OWZkNzJxWXp1MWttSnJ0Tl9rOFhuSDJZSm1BMVVyNm83ZldiZHFUZzlieWdjVUxPazhPcE8zYW5BUDAxYWtSZXJDSjlrajEzSThuUkd4Y1BYNk40TVowOEU0UE9mdXlBLWxEQ1JNTDVodVpOdmh5a3hkeXFIcHBuWGpRME5BME4za2FOQQ",
         "CBMikwFBVV95cUxOdmtPdU5WVkFMUi1rVjdDTlMxUFY2cDFNSHJfTEg3U0VMNGFuWkNOb0RBTkdXb3dTaEE0WWx6UUtGVHZGd05SWFcwTkZsc1RqSWgyc2o3S1RzOWZXbHhVc2I2WU1vZnk1VnZPNUFCVE52MTZGNzlQRU5XRTdYSWNJYk03WWdpVmZZbkRhR2pKQmp6N1U",
@@ -470,17 +463,22 @@
         "CBMiiAJBVV95cUxOR29yX3B3blR0LVpzcERJMGp2RlNxYTdGZ283Qkh6QUlOY0dUU2RGM2QzNm1kQm5vR3h3cUNSVEdGUnR2dWJkMmVPaklYMk9TQWFoOVFxTkdyZ0thRFh5VV9jNFE4WkR3RE5BUHlwdDA2bk91a2ItOHFwZFV0U3VSYmRxQlg5OVdRN3FhZ1RZXzRsd01HOXdQdmNnYzJNTkJhRThUQmNFdTAwekFzemZyQ0tUMjZWajEwUjlHQTdzNDdlbzh6NXlzNXJQbF95b2YzMVp3TkdheGxjOTMxWE9jQTdsdHlyc1lyZlN3OEQ0ekdUbXo4ck42QkdjRTdFdW1aUnZpZUFoVzk",
         "CBMiX0FVX3lxTE05UTFRb2NySWFubm85VmpmazBXR3NNOWE5TGpwSVp1ckZlMHFtZ3Iwd1RENkY1WXI1czVEQ0xpZlhFc1VvSF9wcEhMa0dOd045aU9HYWYyNTdzbm9Fci1Z",
         "CBMiwAFBVV95cUxNY20zM1UzX0JLakMxRU9iOTBOVmwycXJ0X1d6SjFXSDF2QnNkOFVpcW9vQ2ozYnJFVTF2Y3NxMmZYVUFsdkR4dGhlQTJkMFZNNk00OFpfVVg4VjExOHRuenVGcGVFYXRBdC1NMGI5RTc1eHI4cU9ubTZBOUJZMlozUW5BRFU3LUM3WC00Y1Nhd3lRdWs5LUxILVRqSXBnNWhRRzBsR2ZMWEREYU1BT1hZNkNBOWhlM3JLYUloQkF2Z03SAccBQVVfeXFMT2ZQRmlITmJaZjBYMVFQTEk3TEs2bDZyS1VXTVpWMUxsVDc1MTJGeVlaaVoxMl83NGloQktWNkN1Nko5eVdWalBhNktXZHk3ZmlHQVhIWkRfcXFYNnE5UkhpMjBNY3VYeGtZWHFJcjhUa0dyRDBrTEM2elVoemNkdHFDUDBmVktkUTc0Um9ycXpSR0pFQUx3bERmSkhzbjNoVjdGMU5wRU9neXZJQXZDTkk1dlVudDNyNHN0NlNib3NfWHEyYlE0Zw",
-        "CBMi0AFBVV95cUxORmdYbDVROW13OF8tLXE0SWJHekpxUjNadWowdHdWWVJkR2RaOFJyVkliQ3BxcDcwVzlyRGRVTWoxMUpnN3hSUnJjdzZlRGRic1JSZ3JnRXBkLVZQc0w2YnBZQjhobTFzM05WQVROWmpaRGM3TnRwX2tsd0lkNmxqcEN1OTdvMHZaRHk2Sm9BV0szNjEzZmpXd29EQzF6LXJMYW94b2tIY0tJVW11WGFQNWQxWDFSTzUtQXhnQ05RREtKZUlIQmJmejBDWjhIRzJ1"
+        "CBMi0AFBVV95cUxORmdYbDVROW13OF8tLXE0SWJHekpxUjNadWowdHdWWVJkR2RaOFJyVkliQ3BxcDcwVzlyRGRVTWoxMUpnN3hSUnJjdzZlRGRic1JSZ3JnRXBkLVZQc0w2YnBZQjhobTFzM05WQVROWmpaRGM3TnRwX2tsd0lkNmxqcEN1OTdvMHZaRHk2Sm9BV0szNjEzZmpXd29EQzF6LXJMYW94b2tIY0tJVW11WGFQNWQxWDFSTzUtQXhnQ05RREtKZUlIQmJmejBDWjhIRzJ1",
+        "CBMitwFBVV95cUxQRzhER19HcFhwZXZscVMwQ2d6bDQxbks2Z2RTM1ZfS1V1V2hKZVlRamZ3ZFdYNHRoRm9NZUZWd29OSTl1NmMwdEF4U0g5blpTWkpBNDJHR2RzY01pWmk0REVrMVQxVHh2ZEtvU0pKS0ZnUDloaTBYUmlBRkxSRDUxS1dXU29YN0FmVGlWU3oxdjhqNW5kOWc5SWlvaF93T3FHV1VXenp6dlYwalVfRVJpelAyV1NOSlE",
+        "CBMizAFBVV95cUxPWmZKbFJnRmhXRWEwNFBUcGRpaTJOcFlES21IcVdPc1ptdXU0SGtySFlSOTNTZXdFai1PUTBUR3hudTFzXzc0SndYLWRYN183Q2pscjRwb1BWbS01OEtqSE9LYzFrVjhuX01uTXQxdzFwbUlCVHM2MThqNFd2aXUzVUdIdTJtZWFtU0hrRTVfQXNDaEo0ZnYwN1hMY20zQVpzc0VTdzd4V1ZVenNZU1FLdkJlcGpDWVNBRjRieTlmdHp1a1BUU1pLM3FncTjSAdIBQVVfeXFMTXJJVG9hX3VJLTcxMWtXR1ZtVnM5dGl3X19Lb242LTMxeV82UzFqdWlsTUNSRGlpaEZ4YkxYc2dIczA4VnA2dUJfeWNBLXVJMDRTT0dTM0hBTnVSSnY5VmVlZGVoSDkwcnNxM21hNGRlTGd1QWN4N2QwZm5XaWhlSkdfejRwbkI0VlpGWU9zd1BmOVlGMFR3NXNyTkVQWXpoSmc5V1VpX1pmZm9qZzNNcVBHVTN3Y3NVVDR4MnUtY3dNVnNNd0V2X3c0ckhHQlc1ZFl3",
+        "CBMixAFBVV95cUxQeEtHNkx1T2xqNkRfc2dkSlNpdk1hUlhhYTl4ajZMcWpERGhpMTdJVW1vQU1qZzhXbVN4TFdONWItSnVpcTNKUDRZQlZFQkJzbTduQThOQTcxY3ZsR21KTER6NmFnNjZreXpwSWxqRUViWnNrckhuRi1sVkY3UlZUdDRFb2Q1Um1UWFV3R21mVEFaU2lFTlhuSzlzMGMxa2RLay1RMEtYZDAtZU9ldFk1NjAzZVRfNklmcnNyc0tfckpPZW1D",
+        "CBMivwFBVV95cUxOUVlHS0xTS1I1aVlvRlJhOGJaaHI5TDE1eFRHZWh3bGVwRXYzQzdnTnQzdm5pOHlCbzBob01uaUlXZUYtTVN6Z2ZpUFV4c200c25ROHNPUUpBVUJHNDUxZmVMN3JROTRMRXEtOGh5WVFaQkVaNy1pTGV1MjFINVg4OTRJSllIekdEYTRwXzhCQWpjNzN4Tk1vWWRmd1lGakpONEJSRUpQclRlNWhSdzJtaUIyRW9ZQy1MSVNVNldWYw",
+        "CBMiwgFBVV95cUxQTTlrcjdaVDVYMHhjbXJNdkxrWVFyQklsbW0xWFRGOUlqNHozZTZpNzFBMHBtdFBXdjNKM05QLVVPOW5ONzFoVU05dG9PWm1zQVI2TUdtNHBHdjdKejZla21tVXIzNU4xNXM1NGFsVWlTQnJTa1lMVHFKX2xiaUZ2Q0k4VjFNTUlzaGtQanE3eEFud21lZk05QU5WZzFBbXJkN3h3Q01mOU91azRmTFZ6Q2R2VGh1Z3U5S2ZCZ29MUms4Zw",
+        "CBMisAFBVV95cUxPRXllNmUtYXplai1fMVdkd2pkSy0xb2J0YjJtdl9xTGJfMEpUN2ZjNlJEYXhEMjNCbTdwRy1CalZXYkdQYUM4TUFuR3M1OTd0T2Q5MXpWSzVERVRUNnNIcXhuaUt1b1hkQ1JTWmJiLTFOUFUtSXhzbmhrdnlkLWV3azEyelNpNHFDdjJGUjF0d3FiWFZMcVVQWl91ZlFMYnMyMVpTVDlRaVk1UkNPYkVFMg",
+        "CBMimAFBVV95cUxNaXAxcC1TWVpPcENWd1B2a0Q3ZEFKU0pDS3kzQmJlaDNPV201UE9GQnRBWEZKNlRMblQ1bFNZWFhPUVJZN0VqNU9mRkV4Njljd3lTeWJqTklNUTlNeldsUjBrZ3huZWFrQm5nbzk3a0o5NmlNa0s5aE5YOHNkdlg0cm41bS11SU9vSy1leVlicmdIeXI0OFYzZw"
       ]
     },
     "et-industry": {
-      "last_fetched": "2026-12-10T01:59:27.978Z",
-      "last_epoch": 1796810487000,
-      "etag": "\"01d6783df30520e2aa80a57991b202614-gzip\"",
-      "last_modified": "Thu, 10 Dec 2026 01:41:01 GMT",
+      "last_fetched": "2026-12-10T19:07:31.202Z",
+      "last_epoch": 1796885467000,
+      "etag": "\"0f6ec863bb233f350d54131177028a6e0-gzip\"",
+      "last_modified": "Thu, 10 Dec 2026 18:47:03 GMT",
       "seen": [
-        "https://economictimes.indiatimes.com/industry/media/entertainment/indias-decisive-decade-7-business-trends-every-ceo-should-watch/articleshow/134573545.cms",
-        "https://economictimes.indiatimes.com/industry/transportation/airlines-/-aviation/indias-domestic-air-traffic-falls-7-5-in-august-worst-among-major-markets/articleshow/134598554.cms",
         "https://economictimes.indiatimes.com/industry/healthcare/biotech/pharmaceuticals/govt-extends-import-price-curbs-on-two-pharma-raw-materials/articleshow/134597668.cms",
         "https://economictimes.indiatimes.com/industry/indl-goods/svs/steel/naveen-jindal-weighs-bid-for-eu-firm-celsa/articleshow/134601730.cms",
         "https://economictimes.indiatimes.com/industry/banking/finance/hdfc-capital-shalimar-create-rs-750-crore-platform-for-up-real-estate/articleshow/134601749.cms",
@@ -778,11 +776,13 @@
         "https://economictimes.indiatimes.com/industry/healthcare/biotech/pharmaceuticals/glenmark-usa-settles-antitrust-litigation-for-usd-6-6-million/articleshow/136497681.cms",
         "https://economictimes.indiatimes.com/industry/healthcare/biotech/pharmaceuticals/bharat-biotech-biofabri-to-start-late-stage-tb-vaccine-trial-in-india-eye-2031-launch/articleshow/136555118.cms",
         "https://economictimes.indiatimes.com/industry/banking/finance/insure/irdai-may-dilute-proposed-insurance-commission-distribution-reforms-industry-sources-say/articleshow/136584116.cms",
-        "https://economictimes.indiatimes.com/industry/healthcare/biotech/pharmaceuticals/strides-pharma-receives-usfda-eir-for-chennai-formulations-facility/articleshow/136588332.cms"
+        "https://economictimes.indiatimes.com/industry/healthcare/biotech/pharmaceuticals/strides-pharma-receives-usfda-eir-for-chennai-formulations-facility/articleshow/136588332.cms",
+        "https://economictimes.indiatimes.com/industry/services/education/india-canada-fta-education-emerges-as-key-pillar-of-strategic-partnership-expert-says/articleshow/136613784.cms",
+        "https://economictimes.indiatimes.com/industry/telecom/telecom-news/optical-fibre-makers-seek-five-year-extension-of-import-duty-exemptions/articleshow/136601445.cms"
       ]
     },
     "moneycontrol-business": {
-      "last_fetched": "2026-12-10T01:59:28.055Z",
+      "last_fetched": "2026-12-10T19:07:31.622Z",
       "last_epoch": 0,
       "etag": null,
       "last_modified": "Mon, 03 Jun 2024 17:36:31 GMT",
