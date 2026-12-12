@@ -1,22 +1,22 @@
 {
   "sources": {
     "google-news-industry": {
-      "last_fetched": "2026-12-11T10:03:51.542Z",
+      "last_fetched": "2026-12-12T04:51:09.260Z",
       "last_epoch": 0,
       "etag": null,
       "last_modified": null,
       "seen": []
     },
     "gdelt-industry": {
-      "last_fetched": "2026-12-11T10:04:28.964Z",
+      "last_fetched": "2026-12-12T04:51:30.350Z",
       "last_epoch": 0,
       "etag": null,
       "last_modified": null,
       "seen": []
     },
     "google-news-companies": {
-      "last_fetched": "2026-12-11T10:04:29.972Z",
-      "last_epoch": 1796833837000,
+      "last_fetched": "2026-12-12T04:51:31.291Z",
+      "last_epoch": 1797004807000,
       "etag": null,
       "last_modified": null,
       "seen": [
@@ -200,14 +200,16 @@
         "CBMi_AFBVV95cUxQbGxtRUQxbzNHWXV0ejkxV0t0NDktcE9zUFJPNU1kOThEd085ajJsZlBXTERlcU5aRk5XbjR1MnN6WkJUQnFCT2lfMk1DT1czRGZBOFRNMmJlSUJMM1Z0Wjc4S0NTbUJua0JvRXFudDJUU2hsbVhLMy1IbTVTa2VFVTNFbl9tSzA3aEhjSEpPYXQtZzRXQkc4VGRuak5jcWVwZ3VfakR3UjRXLTViN2ZFcm9IaER5QzF0cmVHeDQ0Qml2MV9VOG5JbTNuUmhoTHRhMDlvYjR3V193ajdtZ0wtODk0R05rdXlSZWpZMV9TVE5XWlJCSk4wb0ltQUk",
         "CBMiXEFVX3lxTE1sV0tsUGE0NndIVzlrVFQ0cVJ1czZwaGo4aVlSOE9yZkNjbDVtYi1xV1BkZXp5Mktkd08yZEVUb01CODJ4RVJFTFBMcDllQnlkZWNqcnBjTXpkaDhf",
         "CBMisgFBVV95cUxPZzdDSHpMcm5kRGNDaHE3VGs1WTNRUDVqZXpjbmFkLVFIUURXUjVHbDJSdkVGdGs4TWkxT19LQ2NJLW8xNjNVaE90dDhyVGc3U1JYc1VvQk1jOU5oemlyTEVqRGxmZFVNVm45X1pwMllFcExJRTRzZmQtMlFKZHdwQUFWM0JkdmZVbXhQdlNIYWY0OF9wdktHT05CWDQ0WmxuU2o5M1ZJQ1R1WGExbkpzd0Vn",
-        "CBMi5AFBVV95cUxPOEctMW1od0RvUms0ZU83VkRTbmJwU2FnUVVqamc2Yzd5SGIyN2c0MEhWaWhoUWZ3QnRvcTNnX2hYUi1ON3JPcDVUaWpLUHEyZGtpTUZkbXhocXFpVDRjdEQ4ZU9STndXUEFZMEFuYUg1bUtMck5uOEhNQnliOTZTZjFFR0RMYTVNT2NuMnRZNHRYS3otSFhMY0dXVzZDSFMzMEZUbENIMUtDeDlEV2hPRllmNnNTYXo1SHBBaFd1a1NidzdaajhmWkVIajB2c054WFJzUlUzNlJINVZDcmtMYWF4N1A"
+        "CBMi5AFBVV95cUxPOEctMW1od0RvUms0ZU83VkRTbmJwU2FnUVVqamc2Yzd5SGIyN2c0MEhWaWhoUWZ3QnRvcTNnX2hYUi1ON3JPcDVUaWpLUHEyZGtpTUZkbXhocXFpVDRjdEQ4ZU9STndXUEFZMEFuYUg1bUtMck5uOEhNQnliOTZTZjFFR0RMYTVNT2NuMnRZNHRYS3otSFhMY0dXVzZDSFMzMEZUbENIMUtDeDlEV2hPRllmNnNTYXo1SHBBaFd1a1NidzdaajhmWkVIajB2c054WFJzUlUzNlJINVZDcmtMYWF4N1A",
+        "CBMi9wFBVV95cUxPakR1Q0J1Uko3RUloc0xvQ21ndU1pLUQyMEpZcFJhWmtHWmFUWlFyS0JjelpSWFhPbnJaTHdLOTJZeVNTNVVYdTJoUDRkdkV0QWFXdFBkYjAwUTZjMjBkbFJZZmpEbzdmR2RSNTFwOXMzN1hHNGEwOURlSXVFb2JXYUtibTVyR2pvcmdWWFRKQlkwQll3dTdHMkpaVkZLSGZzRVNoVUE0NnhkWV9meExZVkNtM0hxWDJEcHE4dWNBVzZiVldqNldLclpCaUluLU1IYkp0RWY3WHRfYlpJN1A1a0RGVzhGT3gyM0xZclRoZnZpWXVJRnUw",
+        "CBMimwFBVV95cUxNaENaY0VaYmRZdXhGTFh0MEZiNXR6WF9QSWVYdkdxOFZOZ3hxMWNsR1BNWHFFMFhfaUh6NUd0T0xIRklLTGFpS1YzTW1zU1ZtSmtvSTg3Rk5LeHFqbE9vVjhvR09aWXV3eEM4WUZmUjJOMkVnb0U4MjZrX3NuVEhOeElxRnBBVmx4T2x1MmxXNkRsR0V3d2VaUmtGZw"
       ]
     },
     "et-industry": {
-      "last_fetched": "2026-12-11T10:04:30.072Z",
-      "last_epoch": 1796896643000,
-      "etag": "\"0958719a31f986302107080094c42959e-gzip\"",
-      "last_modified": "Fri, 11 Dec 2026 09:41:47 GMT",
+      "last_fetched": "2026-12-12T04:51:31.446Z",
+      "last_epoch": 1796988024000,
+      "etag": "\"0f1ae011df38883735bf4165ba822badc-gzip\"",
+      "last_modified": "Sat, 12 Dec 2026 04:37:33 GMT",
       "seen": [
         "https://economictimes.indiatimes.com/industry/telecom/telecom-news/trai-issues-draft-audit-manual-for-drm-based-digital-addressable-systems-seeks-comments-by-october-30/articleshow/134840672.cms",
         "https://economictimes.indiatimes.com/industry/services/retail/e-commerce-festive-sales-touch-rs-24000-crore-in-first-two-days-mobiles-lead/articleshow/134868597.cms",
@@ -285,11 +287,12 @@
         "https://economictimes.indiatimes.com/industry/services/education/from-data-to-decisions-why-business-leaders-need-to-understand-analytics-and-ai/articleshow/136531713.cms",
         "https://economictimes.indiatimes.com/industry/services/education/k-j-somaiya-institute-of-management-opens-applications-for-an-executive-mba-designed-to-move-working-managers-from-functional-roles-to-enterprise-leadership-roles/articleshow/136529653.cms",
         "https://economictimes.indiatimes.com/industry/cons-products/liquor/pernod-ricard-india-appoints-full-fledged-board-ahead-of-its-listing-plans/articleshow/136552768.cms",
-        "https://economictimes.indiatimes.com/industry/csr/policy/flipkart-sustainability-action-summit-making-sustainable-choices-easier/articleshow/136614365.cms"
+        "https://economictimes.indiatimes.com/industry/csr/policy/flipkart-sustainability-action-summit-making-sustainable-choices-easier/articleshow/136614365.cms",
+        "https://economictimes.indiatimes.com/industry/services/education/the-new-management-blind-spot-knowing-how-to-use-ai-without-knowing-how-it-works/articleshow/136652998.cms"
       ]
     },
     "moneycontrol-business": {
-      "last_fetched": "2026-12-11T10:04:30.133Z",
+      "last_fetched": "2026-12-12T04:51:31.495Z",
       "last_epoch": 0,
       "etag": null,
       "last_modified": "Mon, 03 Jun 2024 17:36:31 GMT",
