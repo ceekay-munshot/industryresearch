@@ -1,28 +1,25 @@
 {
   "sources": {
     "google-news-industry": {
-      "last_fetched": "2026-12-13T10:43:54.686Z",
+      "last_fetched": "2026-12-14T02:53:59.612Z",
       "last_epoch": 0,
       "etag": null,
       "last_modified": null,
       "seen": []
     },
     "gdelt-industry": {
-      "last_fetched": "2026-12-13T10:44:04.756Z",
+      "last_fetched": "2026-12-14T02:54:32.983Z",
       "last_epoch": 0,
       "etag": null,
       "last_modified": null,
       "seen": []
     },
     "google-news-companies": {
-      "last_fetched": "2026-12-13T10:44:05.916Z",
-      "last_epoch": 1797118794000,
+      "last_fetched": "2026-12-14T02:54:34.314Z",
+      "last_epoch": 1797210000000,
       "etag": null,
       "last_modified": null,
       "seen": [
-        "CBMiwAFBVV95cUxQOWJGeWlVb3A0M0xPVUZnUmxKYzJQYXBLYlJWMDhTMGVoazJBTlk5dUdGR1pDZktlTGtqdXJtTnhiZHNvUE5pQlFtYm8xaWZjMkc0NFBrV0tUN1NlNXhKV0gtRnhhMURLb2pXOVRWZXgwMXRjbnhrNWRVMVFIdjZ4Vm9KalowWUotRHEyb2lvdHN2SHdNZVdLOFlGOHZyNTVzdzY0UldzdzhpcDlDTXE5ZUFvcVJ5dkFOUmpNWHJrS0c",
-        "CBMiwwFBVV95cUxQdVNYQnhiVTJEYzg0SEpnVXFOUkZYa0R2NWVBdjNiN3lvUmM3dThlQ1A2ZUlva1BYVjBnbDEwUzNZZlVqQUlSXzhvRFlPVzNJdWloUVduRTZEZWVhQzEybTFyWmF4bXpVTUFJWWMtTHhPNWlpcXVJMzhrS096X2xDNFhDRUVZdVNWMURzb0toUHlMRHdPNTJwY2Q3T0h3dmNHMXNkRm5GNGttSGw5OFh2YUxLeDMtSDlYRGg2TVlQVm5odE0",
-        "CBMioAFBVV95cUxPaHJfSjlhTzctbDNrWV9Ic1NzTHVEZjlQNHljX1huanMtS3FxUU1zVEhZTWhlNFFZd3FFdXpFWDJ6ZTFfS0NiRm5YU1JxWmt2TGdOTWZOOEdpbXZPTDFrdGtjQTEwelN5TmxqZl83dl9Kd1ZIbUlpeGRQa2hTNmJWTXQwWHlMczJaUU5KbEx1OWlMQ2Q0ZTFFeTFQSFNEc2Rj",
         "CBMiwwFBVV95cUxQTkdSOWhac0lkZ0pOWkstZVlYWktvY2pCNWF2TFg4UkNtTF92US01bzlzdXNUSy1GZGZqemd0MEVrVnh5LXZhT1BkenQ5eDFPblljZVNZOXJCVDBKOE14SjkxUXNlRjdndU1SS3duR25sWTBTcGtFTWNVM1h6dlBmN1ZKY2NlMEJnV1lsdU1BelNiVHJKeC1hRFpmbG9GRXpyeHJJd0Z0b3BlOGpIdDVqaWU2bWlrZGRZajZHcmpJMmhiUUU",
         "CBMi8AFBVV95cUxNdlFiUTJpSE13TjRsMk0yYWw2N1YtWnBQNmtQVFZoTTNpSHE4Wk1qRjk2dklJU3NHSGFCSVU5cnNNN3NwcW0zVjU0NHM1c3JCeHp3cGFXQ2pLaHhZbnNucmlXbHBsaWx2WGc1TXZ1cktBR3ZQSTkzUG0xRFdIaUh5eUFTeEw4QnNhVEYwcGpBRVl4SWRDTjRRS2R6ZDlua1lwV1FRa19LX2VRUFRsMV9qMU5sNU5aaWNIQTlrUEl5UEFxdXd6d0NuUndEYVRJNDlGWmVkWkxpcnFETFAtUVE1LTRVTEVwSEwxYU5yUjl6clQ",
         "CBMi5AFBVV95cUxObC1YUy1XMDlLbV9IRHRweUlZMXBOQUtjaGhMQktBZjg1a2E1Y0pjZGhDMFkxQXJCeWgzVUVtLWFyYTRUTUdTV3NVZTNkNzNwWjBMODNTV2pCNVo0TDFFc0UzVkJMaDFDYkxtNzhYY2RkTzVVSm4zUFNfZzVnSFN0eVp4aC0zaDNtekh1REFOaG8xZWNrRjJNbVNacE5TMUFzNXBQem1CcDAtQTlIYnFqWTBKUlJaUUlKakxEV3B2b1dtRjFkalVKdi1hNXd2M0k2dTN4bDNTRi05QXlVUWtWRzd5WTk",
@@ -319,14 +316,17 @@
         "CBMilwFBVV95cUxOMThXcDdSdUZoSWN2eGpRUE5pR0tfOWtOaXhLcXZvemN3Wm52VHhHOFV6eE9PSXhNUlYxNUFQN1RvN2ZNdlhtWHJjc1VZYktiM3R6SUVfQkxHalpuVzRPdks5QjJsMm1aRFdmRzdFODNKOWxmSzVGc1YyMHhDaWhPNURxU190R3NXeDdUSmR1N080aG9DTXZr",
         "CBMisgFBVV95cUxQMnFCdXhEdy1QSWswZ0xCLVZsakkyM2hQRXFDOTl1Vi1hdGxuZ3FnN0twNHQ4ZmlnLVVYVkJuOW1vTXVBV09wWHhhcmtyN1pnQ2VnZWVEWEw3U0VRczczUFhfdkZic3BkVWVNRDhNVDhVRk5BLU04NWxWYU14bDNYM1p1aEtjelJfc2kwNExFalM0STd5Z0JHamZVTUdRY1BhTHlWcDhudXRmb0JmUFlRNzVB0gG3AUFVX3lxTE1QNnZnTzAtTnpkbmVabmNUMmpuaERtUnRzWldFNl8xdkl5d0d5MFdxSnpWQWZmWE9qQ3RQcGxTakNqT01mTk9TeFdIZEl4blpTZ1N4djViQ2JFVEF4MTZrdGpaVnF4SXc2R1J0eGoydDVFYmhEQmZBclh6dEV0NG9fQkpCQzQwOWViMUUwNTNmWnZ1YWV3c2xFQ1o1WG1LY1RqcDNYOXZmX0puU3BSdEtqSGFiRVhPNA",
         "CBMipAFBVV95cUxONTZMaDZPcEhPRVpsTklJbUN3NHp6cWJUT2YyNHZxOWxuczdtOGhDd1dQbzdPRWQ0Vkxabktua2l2dThjbEhmWkFvclJIWmVfVkV0OE9fbnR1cFVoVW5MdDRRNTJmM3gwNkxXRzMyaVN0NFA0aERVSVR2VEI1UTZQa2hyTTVpeHo2T2FnWlp1NFl5QTAtekxpSzFHdGg1bVhZM1FDdw",
-        "CBMiygFBVV95cUxQMlFyckQ1MXNzOWRuWVB1VnR0aHBJZm8yUEdMRUZhZlh3MHhzMFdWYlF3di04X3ZHc05oc2hMTGsxeDY5eDdyYzFDX2N4dld6WGIxWG1LWWdjRDdmaTE0d0ZLM3JZQ1BmbDZpdW1OOExsTnNEdDZ5TzlybnhaMWgtakZSM0xadGYyc2t5cUFtMFU4Rlc2MWV5TE5MRVg1OElkTWNKN0pPU2JPRlUzM09NU1M3WnBDOHFIVlZYbV9hbUdNQmJBdXZ3d2J3"
+        "CBMiygFBVV95cUxQMlFyckQ1MXNzOWRuWVB1VnR0aHBJZm8yUEdMRUZhZlh3MHhzMFdWYlF3di04X3ZHc05oc2hMTGsxeDY5eDdyYzFDX2N4dld6WGIxWG1LWWdjRDdmaTE0d0ZLM3JZQ1BmbDZpdW1OOExsTnNEdDZ5TzlybnhaMWgtakZSM0xadGYyc2t5cUFtMFU4Rlc2MWV5TE5MRVg1OElkTWNKN0pPU2JPRlUzM09NU1M3WnBDOHFIVlZYbV9hbUdNQmJBdXZ3d2J3",
+        "CBMisAFBVV95cUxQQ2hnTUZTQS1yQXk3UThWUndsQjJ6Y2J4LXJKVnFULUQzOUUwcWhVVXdZajBaMXdySXphTThLMXpIU2VsMjMwOHY2NmZ1YkVRV2llMGZ0bEVGUzc2MTA5T1hPZjE0eGdUNjJfV1EwQmtNNE1UUG56anRSTW1BMFc4alpka19iZVVFY3hYcDVUOXlqMVEzRUY2OWFCVktiVW80X1lsX1I0U2c2SVdPOWx2c9IBvgFBVV95cUxObHJFZTQyWndvTmd6SlNsWm1URE9wZGY5UjZPXzAtSjV3SUluS0FKNDhOZF9tTmhzSEU3RnBCUjBvVVdndHRDQmZucGJXLWozZmNXMzhDSjA4RF9mc2dpREw4cEFTLV9Xd2FqREsxcHJuUXRRZEpndjg4aWVQMHI1R3VzT1YwMzJxZzkwaXZFTXpTYUYtQ2NzZlV3T0ZSR204bzJxU1pjUmdrR19NWEp1SGFhR1hlTWdfdjNGSXJ3",
+        "CBMizgFBVV95cUxQV2V1ZV91dzFMdVpIMHZfdUgxd2hJeGF0SlhqNDZQaFlCSm1ZZzFpQlZYcXoyekczUkc2cTJONjJROVBEendBNVgzN0loeWkxYml1eEJ0MGdfWC0yek9DbEFtaGdoa0s1QUxiZlZYUlVhbEFXZmhjdm9WcGZSNU5WQ01jSVdlalMtanNwaUgtelNwb1J5aGZBdWdHWGlQLXhJcHFBT204R0dDdUhvekZ0SkhPOTBTM1VQYl9NX0o2LW5LcWlwczctVWRHRHA0UQ",
+        "CBMiggJBVV95cUxOeF93ZXNBUnZmaVVIWGJuN18tMFFxemRPZjlGbG1HQWxKY0liRFc1S0xURkxtc0VnbzFCV0hvZ0pMbl9YeUZfRzRnRlNBT3NYSzRKYUhucFJSQnNuN3JTcVdNcUpha2tUU1JtX0NraVhFX2JVTnl2T3kwQW9iTzhNdi1UYWNNVnlseEdiZS1LcXZGd2F3T0dMUEdrNDZ0bVJDMnBXaVdMRGZheXY4TUp2SmJVcVNDbHNSWks4aC1jWUNvdHBSQ0F4ZGhta0hBYVFXWkNHa29PdXNGSDFRZ3liZ25rUE5WamdJbm4tSDlUU2pXRWVIR3hRcXlQVDF4bUxTc2fSAYcCQVVfeXFMTWZnOGczSktkTXBLNTFNTDFCZ1d2VlJnSFVuRElmclhQblJZa3dUMkZIczlPRjdlOGhaWlpDc2twUzF5U0xrdW1maUVzZnZib0FGY2VsS0ZEc3hDdUdKUnk2Zlk3OFI1UEdJbXE5NUg0X3BWbFlGdllrSVFBVmF5TG85eHdHUHVFTVF1VW5rU1lUM3otZWE1UmExRG1jWDhQTVVUdm82eDZZMnBNRU9tdUZUSV9OWFRNUnlEamx4cUdGOWxKYkxOZ1VqUndzX1lUWFJUcGg2OUJ2M2RqbUg0ZVJ2ejJZOGhBUld6UmJ1TkI5aU9tUVByVnRGQ3dsZVVIV012QURpVHc"
       ]
     },
     "et-industry": {
-      "last_fetched": "2026-12-13T10:44:05.963Z",
+      "last_fetched": "2026-12-14T02:54:34.414Z",
       "last_epoch": 1797011649000,
-      "etag": "\"09fa5049e3f7a9ed2937bd0d3aa1e9682-gzip\"",
-      "last_modified": "Sun, 13 Dec 2026 10:30:42 GMT",
+      "etag": "\"0614dbb6670fb26954892ff0ce91c7ce8-gzip\"",
+      "last_modified": "Mon, 14 Dec 2026 02:40:25 GMT",
       "seen": [
         "https://economictimes.indiatimes.com/industry/telecom/telecom-news/oneweb-is-waiting-too-bharti-airtel-chairman-sunil-bharti-mittal-responds-to-musks-allegations-of-bias-in-satellite-service-approvals/articleshow/134784086.cms",
         "https://economictimes.indiatimes.com/industry/telecom/telecom-news/pm-modi-urges-global-telecom-industry-to-build-system-to-stop-cyber-fraud-before-it-reaches-users/articleshow/134783836.cms",
@@ -631,14 +631,14 @@
       ]
     },
     "moneycontrol-business": {
-      "last_fetched": "2026-12-13T10:44:06.006Z",
+      "last_fetched": "2026-12-14T02:54:34.498Z",
       "last_epoch": 0,
       "etag": null,
       "last_modified": "Mon, 03 Jun 2024 17:36:31 GMT",
       "seen": []
     },
     "pib-releases": {
-      "last_fetched": "2026-12-12T23:32:55.493Z",
+      "last_fetched": "2026-12-14T02:54:35.125Z",
       "last_epoch": 0,
       "etag": null,
       "last_modified": null,
