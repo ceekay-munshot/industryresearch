@@ -1,13 +1,11 @@
 {
   "sources": {
     "google-news-industry": {
-      "last_fetched": "2026-12-15T17:29:01.246Z",
-      "last_epoch": 1797344780000,
+      "last_fetched": "2026-12-16T09:02:57.383Z",
+      "last_epoch": 1797394127000,
       "etag": null,
       "last_modified": null,
       "seen": [
-        "CBMiYkFVX3lxTE1XVkFIYi1rZV9QNnZkWko5NVM1WXppWE1wS2MtdlZwSjJSQUxiVFFpaFJJalNmdDRvNnFXX0FCLUE4aTlUV1B2RmkwanI2NTdPMzMyd3k1cEhIWjY3NzAybEFn",
-        "CBMikAFBVV95cUxPd2Zlemw1OV9hNGRQelNvMFdsT2p2Ymt2YUMxMHloWXo4NFBjYnBfZklsZ2FCakZpYUMyMEhiT0p1eFNXQTNsS3h4d1ctdEs3aF9HbzZjVzhxTkN6aldGVGVFUHJDM2JmX1EyV0pWN2V0MGxTTFp2bUdjZ25VSjNjTFNBcGNEeUgzdFE1LW9PVm8",
         "CBMilgFBVV95cUxNSncyT0pHUlhYbi1VNmhpOUIwank3Y1FMNHNwT0o2amdWaWpQdDZmVFNfS29sd0R3b2daNGk1VFNnMGhJZVhlY0k3Z25TWC05RFgyeUJfQ0hIZVFuVWFiSWpxWUk4RlZVSm5LUG9rQ1lDSVVZdFhNSm9hbUFVaXVaQ0RsSU9iMUJRZzFscjhDVTlXTkpXYVE",
         "CBMia0FVX3lxTE9IZlg1ZzF5R242eTl3WHlYUkdDcjE4Nkw1NnBpVkctWi1lemV6Wkp6U0pteTZESXkzQTBzUndjcC1PWkVxY1pQSVQycGZIT1pJbVZvYWlYbWEtdlRHUGpQMExlaTRtVUhJTUdr",
         "CBMixAFBVV95cUxORjRaeFkwOXhxSW1zakV5bmFWNEZiSExjTEEwSkdCeVNKREhoaTR2QU9DUS1NeDJqN25XS2JRN0JNVGVnSXVydVQ0ZVpLYjd5NWFyUngtelNWRFNJMFdKeWtYQjhGMHk1TjRDUHctRXZLT29Cam82Rl9jQ05hU1QwWWRKa0x6MUJ0U01uTjdvbzNnb1lOaUNfZnNsV3FwLXNQNFcwV0JBU0J6M1RHYzQ4ZUd1ZUNLRTdCUVNqdGo2OHJtd1Y5",
@@ -305,18 +303,20 @@
         "CBMizAFBVV95cUxNVERXUXJoWFN1T1B2cGlGU0kwR1VGSTdvRDNoTVE3bEthb2lKR19ielMyQUN6bTV0U3hYYUNNckFZSVlJcEJHUnQ2Z0hna25NdlFDSkpmeEtmbHB1cFlEMmlYQ0gwdXRVRFdoRFRRLXVCTTQ3c0ZpaWZBa1lHZU01QWJ4Vzkzd3BFNEFsZFVxUkNVOTMta1Vlb002MjRwazM2SVFud0VJX01qYmlMVmRDTEJ1YmItbkFVRndESWJwajVfSS1BZVZXdEp5YVk",
         "CBMibEFVX3lxTE5xLUdSc01xeEYtei1mY3ZsQTB3Q3l2ZHBNd3h2U2RMbDNBVnRJYXlMczd3UEY5S2Z2WWtQemoxZHctLVlseEt0S0FFZVEzWjhHa0hHVFVpU3p1Qk1od1N4RTJRVzFQSHRIVi1NZA",
         "CBMiiAFBVV95cUxQajloZW9pLV8tUzM5dGN6MC1wUEpWWUdaWTNYbGFRaDNFRTFkWW5tS2syMW1ZNVpEbkQxYkJ4NWZxWEdTS3BFSldJbFRCOTVHYkRGM1Z4QUo4Ry1JbTh6MjgwNU1ObV9XMmQ2TjRqTE5DaUJJRnA4bmdOdzlpY08wbXduRTlDMnZD",
-        "CBMic0FVX3lxTE5Ga3Rsa0xQQWxVOFUtYWN5S1BkbFA5NUtnTjE4VmpkMTVEMms2aEs0VkZUSTRTZWQwOXhVem45RW1oYS1sZ3pPQ1dJaFlFclRHazZUUlcxUGRCZi11b3BxcE94dnktTVh5WGJaWEFrZElqSTA"
+        "CBMic0FVX3lxTE5Ga3Rsa0xQQWxVOFUtYWN5S1BkbFA5NUtnTjE4VmpkMTVEMms2aEs0VkZUSTRTZWQwOXhVem45RW1oYS1sZ3pPQ1dJaFlFclRHazZUUlcxUGRCZi11b3BxcE94dnktTVh5WGJaWEFrZElqSTA",
+        "CBMiowFBVV95cUxQclFYUU5Fd3NmQlBySW50N1p1cVJvR1ZfdFFUWkhzMnZuclJYRnczclJtSFRrZGxrYWpUSFdwTFJmM3lnT0R1dl9ySjA4RHhmaFNfa0Jmb0tFUGo1UDFXVVduZ3lPLTF3TUhqaXBQbU1xcHBsTzNUSlBhclZ5T0puQU5sclo5d0VxYzc2RkdZTzBkTlF3R1FtWTNzOGpoTzdGYVlB",
+        "CBMib0FVX3lxTE8xV0lWYW9IOGh2cDd3Q0ZvR3gxRnpKcUg2SXZGQk84LWJydUxYbmNweng5a3pOa0djRnBrZXR1RFYxcnctWU5QMkNydGRHanBXOC1qcS1BZ2dxdzVaUHVkWk5OY3VPU28xU1U1LTdSTQ"
       ]
     },
     "gdelt-industry": {
-      "last_fetched": "2026-12-15T17:29:25.052Z",
+      "last_fetched": "2026-12-16T09:03:31.860Z",
       "last_epoch": 0,
       "etag": null,
       "last_modified": null,
       "seen": []
     },
     "google-news-companies": {
-      "last_fetched": "2026-12-15T17:29:25.974Z",
+      "last_fetched": "2026-12-16T09:03:32.758Z",
       "last_epoch": 1797333720000,
       "etag": null,
       "last_modified": null,
@@ -624,10 +624,10 @@
       ]
     },
     "et-industry": {
-      "last_fetched": "2026-12-15T17:29:26.056Z",
+      "last_fetched": "2026-12-16T09:03:32.836Z",
       "last_epoch": 1797141203000,
-      "etag": "\"0f5594690e6b2d447a1a288602db3fd56-gzip\"",
-      "last_modified": "Tue, 15 Dec 2026 17:03:03 GMT",
+      "etag": "\"0de4879ee8b3c70e1eb44b146e4ccaeeb-gzip\"",
+      "last_modified": "Wed, 16 Dec 2026 08:47:28 GMT",
       "seen": [
         "https://economictimes.indiatimes.com/industry/transportation/railways/railway-passengers-beware-of-what-you-buy-onboard-irctc-seizes-8000-water-bottles-ice-creams-other-food-products/articleshow/133336176.cms",
         "https://economictimes.indiatimes.com/industry/cons-products/ambanis-reliance-enters-ice-cream-market-with-launch-of-bombay-creamery/articleshow/133678139.cms",
@@ -645,7 +645,7 @@
       ]
     },
     "moneycontrol-business": {
-      "last_fetched": "2026-12-15T17:29:26.160Z",
+      "last_fetched": "2026-12-16T09:03:32.924Z",
       "last_epoch": 0,
       "etag": null,
       "last_modified": "Mon, 03 Jun 2024 17:36:31 GMT",

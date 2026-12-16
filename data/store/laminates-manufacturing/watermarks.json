@@ -1,26 +1,25 @@
 {
   "sources": {
     "google-news-industry": {
-      "last_fetched": "2026-12-15T17:34:13.369Z",
+      "last_fetched": "2026-12-16T09:08:38.280Z",
       "last_epoch": 0,
       "etag": null,
       "last_modified": null,
       "seen": []
     },
     "gdelt-industry": {
-      "last_fetched": "2026-12-15T17:34:49.058Z",
+      "last_fetched": "2026-12-16T09:09:16.643Z",
       "last_epoch": 0,
       "etag": null,
       "last_modified": null,
       "seen": []
     },
     "google-news-companies": {
-      "last_fetched": "2026-12-15T17:34:49.903Z",
-      "last_epoch": 1797336352000,
+      "last_fetched": "2026-12-16T09:09:17.516Z",
+      "last_epoch": 1797389105000,
       "etag": null,
       "last_modified": null,
       "seen": [
-        "CBMivAFBVV95cUxQQ2xZd2hCREdGWllLV3gwWXZ3R2dqVU9FeFk1U2VjMjZ4OXBZQmUzbW1tWnhPMDhMRGhHdXJNU2NuRkd0UzBndVhWalMwRVk4R1hxREM4YjBUby1uWm9INkNzbDlnRGx3UXZvVVdxSjdta2ZOUldqMFdNZVdYb1p2empieWJTZ09rS0tVZmdiOW5PcldzOXJTRThweWF4X2lxQXFZUFc4TC0yd0hQYVRIVlJQYldZSmtESlpVRA",
         "CBMilwJBVV95cUxNTXgyUG1pR1kteDNPRTNGQ2p3N2tjanh6cXpyY2UxbFNqOTRySkxjczVDRjBPTXJaQkdNNk13NkxPSVZPdjRsSHUwUy1CRnk3MFlWdnFudUtvT3lCWldNeUR4TjJaMXpWVm05UkZXQ0VsZlhrTTJ1a19iNUstUnRHSk9rMWYxN1d2U3B3UGNKYU52VmJOdVc1ZjZ6Tm03WjFaZnFEM1c4eG9SZDBnckNqa0c0WlFGZHRlaV9wa3pqNzdBMG1KU3JxckZ5RGRVUFVkOFdIUXlwVFdxMW9HTmtxdWcwaVRWX3RyRGtMd3JsSGNjOUV5a1h6SzQzVVE3NERVX1lmVEhhVTFPRXZsUFEtdGVnX01iVEHSAZwCQVVfeXFMT0FxY1pUVk5FYTBiQWY5Mjh4cUlxWFljcldRbGxWRllCZzZNVmJydVAyMXZuMzhiWGlPVlZlbnVJZGNDM0RMV1E5WV9CZ0lmMi04TUNXSkplZ3V6TkNwZkhCQTh5bHllZGVwYzdURkhLd0hHWURRWFllaVhnRlhzQm40UlFjNXFPaV9xbGI0dGtfaF9INnM1V0k4U0V2b0VtN0xRNEJob2tycUdGSVkwbUlieTJYRXhTbV9QVGpwTGpRZ3h2QU1BRjdQWi0tSllkb3NxMHdYeFIzaWNFQWNESXBna3Vnd2VfRFhtTmxtd0RNZVR2bXN3cU1PWnVEYkhtNUIwNHN3aXZOcEVnWVR3bHVWUndqVGF1eFVDMHM",
         "CBMi6gFBVV95cUxOUTgwN0wwb0paVkNtTHd2UWxQUEVqMXMzeU5RLUwyaC0wM2pVODBGVDZiSm5kQnJCcDRpRVhrS0dhcDFlaUVSWHVVMXJsNnFfTVJjNk42U1JWVHBaMTU4NHVsWGdfcDdvQ202WHQ5WE1zSXNqeXowcldFVVpaQUNoSFd1enBVYlRRaG5LTEZFYUZpVzRseHBvazRxU2NWcncyUnVuRDNlQVpicml0TWp2Ti1aYzlYUjJobFp0dnNnRnpnMUNBWGJCZXVHRkpJazZVc0hmTTJZUTJ4S3MwZktMbzN3UHhWYl9jdmfSAe8BQVVfeXFMTWItNTQyS2h2bzdFTWtOMjdiUXRjeUFsYVJqOGhteEpqTmJ1VVhpY2J5WEh4bXY3WkRsdUYxUUhaRkhIYldMVC1WM08wYWZiOW4zSlFhdzU3OE5CNHpWNXFLakxkZTFPZjB0UjFJdUJla2NUX1BqVF9GNVBEcTBkZkF6R2lUcnN2WmJjdHRXTTFUQUc5YVBVNGFxMmp2N3BtSlpRYWZjN1ZXRkNIamRjNGt2b0xDZDlvTUxrWWFBM0lGVUNkazdCQUx0cFNuREU1MGlUdUZob1ZIR09SZVY2WVJ6Zy1KQjVzRU5FOVhuWmc",
         "CBMizgFBVV95cUxQenlydko5U3lHbTJpLW1FaE4xSUtrYkNBMFJjc0l6RDl3SVJCVlRaUWpBVjkwZXNCSG9FcWZQRUpEWXZ4a1l1Z0MwOFo3Z1EyOW4yX3lvMmlCd1FrLVRkVGdZWnlWN0dVekVtMjBZRXFoYnpUWTBPSHpoS0Q2TmtuVXA1MExXMm5KczN2Ri1iTHdwd0NMUWI3aGVoU2RqQkE2c0cwQTlob1VSNld5eEt4VWNmSkZzcGFMX1IyLU9OY0pBYlVGZzFlRUM3eFdwZ9IB0wFBVV95cUxPblktU1ptU2hzY205TEMxclVla1QxaEZJRFlLWmZ1SjBaMVBHcldPNC11TmMwUmVqdG41bmp6Y0tzRHRYSlpIb3Axclg5eUh1LXNKSlFqcXVybXVhb3ExcVJGVWt4QV9weEhWTHJ2MGRFbU5aZ1dJQkptOUtJZWRIb0ZIU3hPazJBUnc4Z0VXbDM2UEJnelNNLWc3T0hfb0ZNYUJuOUpiTDktTFVGd2xaQ2ZXZnIzRFVyNHR0dTgwMzZ5ZWNsUS1GaHc0YjI3ZWlvdXdJ",
@@ -319,14 +318,15 @@
         "CBMivAFBVV95cUxPVTJSSjVvNjVJYkJVNGJLNXJ6YXppbE5yMlVmekZwd3JQQl84cEdDcElSdXhhVk9iMjJ0MEltYko3bjNITUtmVTRDTUxRakxtSGNrZm1yakhkNG9oYXgySGlydDF1VFBGOWloSGFXZk4taXpvUXl5QmZ1aElLd0FHZm9LU2JsNm9BRWVQQnE5RXBHRl9ndEJOOXhKODFHc3pERlVWQ0t4TTNtVC1MWThiZUJhLUFST0JjRWdtUw",
         "CBMitgFBVV95cUxPN3RlQklITWtvdmZHS19NTGFsdVhjOVg1UTlWQ1hNaGV3dlV3SjRtbmd5M2lCM3BFa2IxVDlsUlh0WTdidTd1SG4tSUVqQmJTMXFqUEVyVHZFWDF1QVp4RmUxZFkzOVJpa1MzZDFYZUdyTV9GSnhERV9SVWt4TzFTNEVFQ1Z6V2FUb2p0S2lfRnl6OHNMRmhnSFBGS0VhMU1FYzA3cHNzajRuVHZWR2xJMUxBWWF5QQ",
         "CBMiigJBVV95cUxPMkJlNDdaR1dQazhHNGwxcHJBNGxYd3hOMU5OZllsOGRMMkUwbmx1RUJ3SmlfWG5zQUtiUUNPX2gydnBsSTZqUko0bXZpaF91b0RxeUs3V0RfVkxlcC0taEo0N2JDSklOY1k4MUZjWjF4WjZ6bWo2N2RsMkRWU3Y4QUpBczUzeUVCQjJIdHpkNFpnVldHbktHOF9TS0RzVEFDYlpMLUMwTllfLTZScHpWRm1iUWhzWXFJTmFDblJkTjJJRTMtWEM3SkxxOVVCa0V2bUV6bU9uVVB4REVPcFVwMlJ3NURNLVA0bkdTX0dlbVdOcTBNeTRWMDhZY09NZGdKMkwxWUpZajFSdw",
-        "CBMiwgFBVV95cUxPSFJkbXlJa0dYU1VaVDFTdWVxTmFsTnRISUotZTZoSEJaNEFodm9NbUZuY1Jka2oyWTBPOVNsUUxsLUstdEZPQWtiUjhjMWxaa29kMC1RVEFnWmtwd01OQkNPT3FaVmJwQ0x3UFRfQzVTNUhyNjcxR2NJc2pkRW5pekJITURvY3ZZSHJsSzNVZ3ZBV2RGVDNQckgzWnBoZzRUUkdBckVMNkVFeDJHdTFWTjhwbnA4MEtjbElCUEJ5Q3pwdw"
+        "CBMiwgFBVV95cUxPSFJkbXlJa0dYU1VaVDFTdWVxTmFsTnRISUotZTZoSEJaNEFodm9NbUZuY1Jka2oyWTBPOVNsUUxsLUstdEZPQWtiUjhjMWxaa29kMC1RVEFnWmtwd01OQkNPT3FaVmJwQ0x3UFRfQzVTNUhyNjcxR2NJc2pkRW5pekJITURvY3ZZSHJsSzNVZ3ZBV2RGVDNQckgzWnBoZzRUUkdBckVMNkVFeDJHdTFWTjhwbnA4MEtjbElCUEJ5Q3pwdw",
+        "CBMi6gFBVV95cUxNSjBfUHhtcF9HY1JwQ3dMbFQ2LTJRWFFsUmIyTy1hZ2ZGbHhoLVlwc0RDcXNxV1Vob2d1MFBsdXpnVXVFZHZVQUZCd0YxSVVDZThTMEFHTnZocnpCeU5DNHVwMi14RnJGclRob1dlazhqbVh4ZHY4Y1N4VkF2Sjc4aDBRVXhkQkQ3dk02d3FNX3pvN0YyNzRHZTFfUlhiSGdqWlhicDJQXzJUVlR0eHA4TWdoNWtaczZiWHR1NnNjTWtsemh5aEprV0F0WFJjU3JPdGpoaFFUemZLMGNoeTFEc3VoOWMyVlUzeEE"
       ]
     },
     "et-industry": {
-      "last_fetched": "2026-12-15T17:34:49.947Z",
+      "last_fetched": "2026-12-16T09:09:17.565Z",
       "last_epoch": 1796838145000,
-      "etag": "\"0f5594690e6b2d447a1a288602db3fd56-gzip\"",
-      "last_modified": "Tue, 15 Dec 2026 17:03:03 GMT",
+      "etag": "\"0de4879ee8b3c70e1eb44b146e4ccaeeb-gzip\"",
+      "last_modified": "Wed, 16 Dec 2026 08:47:28 GMT",
       "seen": [
         "https://economictimes.indiatimes.com/industry/cons-products/durables/indias-young-consumers-are-giving-samsungs-ai-appliance-bet-a-big-boost/articleshow/134365163.cms",
         "https://economictimes.indiatimes.com/industry/cons-products/fmcg/protein-boom-chaayos-tim-hortons-starbucks-launch-protein-drinks-despite-whey-price-surge/articleshow/134374745.cms",
@@ -485,7 +485,7 @@
       ]
     },
     "moneycontrol-business": {
-      "last_fetched": "2026-12-15T17:34:50.285Z",
+      "last_fetched": "2026-12-16T09:09:17.895Z",
       "last_epoch": 0,
       "etag": null,
       "last_modified": "Mon, 03 Jun 2024 17:36:31 GMT",
