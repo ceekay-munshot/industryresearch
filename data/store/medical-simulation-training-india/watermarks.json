@@ -1,26 +1,25 @@
 {
   "sources": {
     "google-news-industry": {
-      "last_fetched": "2026-12-17T10:42:32.890Z",
+      "last_fetched": "2026-12-17T17:27:33.904Z",
       "last_epoch": 0,
       "etag": null,
       "last_modified": null,
       "seen": []
     },
     "gdelt-industry": {
-      "last_fetched": "2026-12-17T10:42:35.586Z",
+      "last_fetched": "2026-12-17T17:28:13.517Z",
       "last_epoch": 0,
       "etag": null,
       "last_modified": null,
       "seen": []
     },
     "google-news-companies": {
-      "last_fetched": "2026-12-17T10:42:36.619Z",
-      "last_epoch": 1797322760000,
+      "last_fetched": "2026-12-17T17:28:14.498Z",
+      "last_epoch": 1797446529000,
       "etag": null,
       "last_modified": null,
       "seen": [
-        "CBMipgFBVV95cUxNZGVEU1I5QUlBUUlPZDlVVWRWRk5kcjhBRnJUSmlzaWJIOWpPcmlxaWdvNHZIaU5vdTF3NWtxWkw2MzRtWWxfWUV5Nl9yS1BHZHZLaTNpQnZzVVdhbUxNVF9yM0kyRFBCLU5tNHpHSUNFR2NJM3pkYU1xUmNDelRLSDZ6OHFQSDNOeFN5VE5MNFNLY1oxYmdkZUVrbmwtbXFnd081dzln",
         "CBMioAFBVV95cUxPdmQwUW4wWXdwb2RXWF9zV3oyWmlaWWJfaTNSVXJJVGFJdkVwazAydVptNFpMQ25rSExDc1hGZU5YNEhwc2c0Q2JvZktYY1JVejR5REdvRHltbjhuc2YzUVcxZnl2WEJYc2R6eXVYUF9sTDRERzFJYXREc29ZUGp4bDIxY0RmR2R4aFdXTVdpX0I1REZGNkpyNTV3ekhBZzVr0gGmAUFVX3lxTFBBVlhoZkp4ZjZaZEEtYVRoTXpUM25Kb1ZyajBpWGVVdi1oYUtMV3dodko3MGdqblgwQTY5eERzT1Y3SjlRLUNzRVVoamI2aXRENlJrSFFiS3FmMnJPMG5XWTFwNGVfcDVwdF9faHZvWGloR2RwLUJBNklqU2FlSGtEcW1NOXFPUlJnZnFla1hIYlF0VDdncEx6RUcyTXhpektFMUpIRkE",
         "CBMiuwFBVV95cUxOZEdfR0JMdHY4YnRfcjBhbTNnckp3dGVLd2ZZYW1GV3dHYkVFU0ZUb2FsQjdZY3JWdTZrVW9jeXpnLUU0cWRZNl9BQTR3MmpEdzZxVS1zMTBLVGJKOG9vSFB5czJJbS1XeU1mQ1M3X2doMWFZU2RTbV9DRUxmUjNESG1scXk4UHhKd3hHNkNLX2RDNEx0QV9DeUc1ZUZuenl4TEdUSFZRLXNUYUNZNUpEUzhjUFVObllqeTVz",
         "CBMilAFBVV95cUxOeVdBck5jZWl2aU0yR2VxZ1V0ZnNvdWp3dDI1NGEzQjdOWTd6c20xNldPNERLeHRtNFAyV0x1WG1WZ0swTjhsNWNMSDNZeFJzOWoxX181WnMwRG8xSkhYQWpnVk1OVzZmZ0c4SVI1UlpuTlZnQjNqUTIyeW1ObURpc3dfWElrbi1STTFHZTVQQm1zTzdQ",
@@ -319,14 +318,15 @@
         "CBMixgFBVV95cUxOcDR5eDBsOEFHQXZjLWs3bzVaV21raERPTFEwd3dad3ZvY2tHZnUzZkZmS2x5MFIxby1pa3gxY3ZzOVc3a05CMDZMZ1djU0RCYmFjTm03QzlFdlVseGM5VlBfOVpRa19kNk9jTlFFSDg4TTlzaFZxS3VVZ1RMbTRvNFltY1BfRFptR2czZk0tSW5iZm9JNXl2Rkl3V2ZOeWlKOWpGeGU1UUNHYkx1Rzlid3RTWVQzclUyYnlOWVBGWDNTaXVfY3c",
         "CBMi2AFBVV95cUxPRzdnR2FtU3VlWWtXQ0FKVkNLUmZiSTFWYURsQy0ybEpRZDI5dm1OaG9SV0JuQ19LVXlCcGdQTTZhR2x1OV9vQ0hEZEw2S2tDOUF1SDduTjA4clB4c2JfREl0U1VPRDhfbEZQNk9zNVUzWWIzNkoxQ004ZHJEMDIwb3VjWmlucnk3SXFCUVhjRVduLUF2MWdHM0x1TDJBem9QM00tT2hGcE5DaUhiNzU2YnQyYXRBc1lfMVFQUnVMUEl2SUo3LUs3RXZQUXhQVEZGMjUzckxaUkg",
         "CBMiowFBVV95cUxQSkNOUlR4cVgxdDY3RkV5NHp2OW93VUlrUXNEVzU0cFpLOUhHWTJZal82cDRuRGhEWDZyeF9DaGpKdm01UFZPaThnRERTUkQxV3F2OWl0OXRiaV9CRGpqeTk1NXdNQi1PZWFtZllITDlKWkhyTHVpS3FMZ0dTaWRjZ0FVZXIwZ1NzQm1md01jVWxucENldDFxM1huQ3U1S3RuUl9r0gGoAUFVX3lxTE4xWXR5NS1KTG1DS3VONmp4bnZqVF9JeGxjbnVqMUYxNVJadnZRQTA1QzN3YjZKNEsxejFhMEJlNG1tVjZwUGtBd3dfYjJJQ3J4V05sbmZYa0tXZEpNdktDbXVPUXRGYjBxd3RqTld0dE8tVVpaQVZ1VHU1VnhqajE3TUg4ZnVranV2YkJ3RHF4Q2NJYmVTMnhhZ2hRWll6Zm4yNjc2S3I0Qw",
-        "CBMijAFBVV95cUxOUU9BbWtRNFlrM0ZlbzVVRDhMQXZJNW92RWpvSllsYWh1cnFINFlRNTMtTnowcWlJQXpmYXJlZEtGRXoyQ2o0TVA3R0ZVQ1J3dDE1RUpldVhSUllBX29WZlppM0lkaWZ2WXdxeGJNaDdKekJHWFF0RWI0VFZEeGl1M2hMYWlweUFIZDhqSg"
+        "CBMijAFBVV95cUxOUU9BbWtRNFlrM0ZlbzVVRDhMQXZJNW92RWpvSllsYWh1cnFINFlRNTMtTnowcWlJQXpmYXJlZEtGRXoyQ2o0TVA3R0ZVQ1J3dDE1RUpldVhSUllBX29WZlppM0lkaWZ2WXdxeGJNaDdKekJHWFF0RWI0VFZEeGl1M2hMYWlweUFIZDhqSg",
+        "CBMiZEFVX3lxTE9sX0FHU0VhcnV4MXc2SXV0VDdqUnNrUFBYRGpZTzhEVEswZVU4VGI1VnVIUHBMM0MycUplcVBoMWJhZE9EdUdVTEVGRmpNaGFlbm13eWxGZUhKa0lSX0htamJuN2I"
       ]
     },
     "et-industry": {
-      "last_fetched": "2026-12-17T10:42:36.660Z",
+      "last_fetched": "2026-12-17T17:28:14.573Z",
       "last_epoch": 1797499033000,
-      "etag": "\"0843f5a92c5e0b81ba8fd3b1e695a5d08-gzip\"",
-      "last_modified": "Thu, 17 Dec 2026 10:12:07 GMT",
+      "etag": "\"06223b542e923df837b20d82d49d1066e-gzip\"",
+      "last_modified": "Thu, 17 Dec 2026 17:09:21 GMT",
       "seen": [
         "https://economictimes.indiatimes.com/industry/healthcare/biotech/healthcare/tata-capital-healthcare-fund-iii-invests-30-million-in-tenet-diagnostics/articleshow/133299776.cms",
         "https://economictimes.indiatimes.com/industry/services/education/small-city-aspirations-power-education-loan-demand/articleshow/133324094.cms",
@@ -531,7 +531,7 @@
       ]
     },
     "moneycontrol-business": {
-      "last_fetched": "2026-12-17T10:42:36.683Z",
+      "last_fetched": "2026-12-17T17:28:14.714Z",
       "last_epoch": 0,
       "etag": null,
       "last_modified": "Mon, 03 Jun 2024 17:36:31 GMT",
