@@ -1,7 +1,7 @@
 {
   "sources": {
     "google-news-industry": {
-      "last_fetched": "2026-12-17T23:22:52.318Z",
+      "last_fetched": "2026-12-18T10:16:42.671Z",
       "last_epoch": 1797509982000,
       "etag": null,
       "last_modified": null,
@@ -32,20 +32,18 @@
       ]
     },
     "gdelt-industry": {
-      "last_fetched": "2026-12-17T23:23:03.418Z",
+      "last_fetched": "2026-12-18T10:17:06.602Z",
       "last_epoch": 0,
       "etag": null,
       "last_modified": null,
       "seen": []
     },
     "google-news-companies": {
-      "last_fetched": "2026-12-18T03:02:15.861Z",
-      "last_epoch": 1797535302000,
+      "last_fetched": "2026-12-18T10:17:09.256Z",
+      "last_epoch": 1797554100000,
       "etag": null,
       "last_modified": null,
       "seen": [
-        "CBMirAFBVV95cUxNaXlhR1FiWG9IS2xaLVEzZXRsZlR4dkRaNTBFdzliRTdCWld2QVIwb1RxQVM0Z0pldHFRbm9NOVE3NFRLZVdQVFVrVkhXM1diWkJrMmUxUGxGNTdPZGxGQmZEaWxCdU1OVHlzaTV0Rk9EbE9rTnk1aGRiSTcyTEE5UHdPcFY5c1ZMUk1GMkhmQk9MYWRGY2d6bW9vMjVhcDB1elhDM2lMVmpCZS1m",
-        "CBMisgFBVV95cUxOVXkwTTVBa2hqTHQwbTFQaHdyc3FxRDNpY2d6WmlGRG40M2l5WExUNjFfV1BoY19BeW1HTzF3S2hpd3NFMkFORmMxOGtKWlhzVWNTYVZlWGVxLUhaSV8yT3p6bEtERUZaV2pQa3Nmd052SHRXVmdnWWMwa0J3dThzQ055dUgtU1kxTDhuLUJoa2JGX0o1Vm5BVHd5NTdoc3VPT21LbVBmQllvcEFZVlVtMjFB",
         "CBMitgFBVV95cUxQMGNNVFREWHkwaW9lMk1ETmFMVm1iNGttVGZPOE1XbVY5SmRJNkJzaXVXMzJLazEyZGoyRjhhNU1VckFielkxQ3kzXzYwc3Mtc08zaGhTVXRnelo2R1owWGhPZHNUZ3lpZHBlNVF4R2huNWkzWEd5OENIS3JtNHdCSGZjUGluT2VvR1ZDbFFLeS14c1hfMzlsMF9FZ1lWVWRMbEFtLS1qOXhQVllkMEs3cnB5VWdwZw",
         "CBMi2gFBVV95cUxPcDc1dWtWdzZBcTZGVXBmbzhXdXFWYjVEZlV4X3B1ZHV3Y2tRQ1dHZ3NFR2NDdzRNVlF4NWU3RndpMGRiY2M1bzBSNnNEd3dwUFBSb0ROUkt1SlRmaERHcDJoLUJPWkRIN3JzekdVQ1pnajFxMEZjMlpKQjBESlo5SUFVNnE1QnVQUjUwUERtaDBvd0dleThOLW8tZ0dpWmJ0UFVUNHczc0JKNUJCY2N2aGtvOVdXbmdZZzl6YVJOOTVmUUl4SWx2dVYxVnR3OWx0VTRvZGRPODRMUQ",
         "CBMipAFBVV95cUxPdF9Rd1l3c2NrdmdRc1NuRTAtaHRQUzREZldodEF2NzdpcFZjQ2Vybl9vU0xqWkppd0dTRWc1cUJmaUkzU1lLRURlVjBGYXJIc0ZmaDcwRGdfcUlPdDRZbHpvSUItYVhYb1dVZlN3QW8yZFA1bllGQjlZQ3VPYVNXUEs5Y0JBUWZtR01sR3ZMWW1ZWUtYREdxZHRmTEd4WHlDbDVtbg",
@@ -343,14 +341,16 @@
         "CBMi3AFBVV95cUxQSU13SndNVnZpV1RYaVdaSXZRdE9hbkJmSXhjWjlFcWNQdnF5cVhWbWVhTGpiSWhzZ0M2WFdCZDZpTjJVSWJpOVZMTGhCYldiTXBUcmxFQUd0Zk12aHJ0eVNDVndyUGhhU2VlN2lCRmlYdlZxLVUxcnk1SlNWZWlJdm1KaXctYVVEN3JTUnpDckJLNmRGNWJpMFptNHBFU0Jxc09jWkNRYndUeFNQU2FIZkhVUTNuWWlYMF9HWWFJeUhhZkpOZVB5b3lndG1lMHg4bWtVN2lZTnczTElt",
         "CBMilAFBVV95cUxQZ3ZQZllqb0RXNF9ZRmlrZ0tOVFNNQ3BEa1dBWXJ6aGhSVm1UNjlXVmVjR1haXzc0STRSN29rSVladFkzQWVxSTlaamJVTHlNTFJNaEVoclh5Tkh0Ql9MZmJ5aXNHc0lPYVNzNjgyLUJBbGJmRE5lb282RXZVMXJ5WXBuak10Vm5CMHhoY3pfTV91UURG",
         "CBMikgFBVV95cUxPTDd0a2JiOEQ2SGtOU1FYRXhfYUpWdkhhQ2tmbWtQeTlGSW9BdU1yaFcyV3hfNnRVNW9DSnBIZk9mZGdlTDRRUlJyZmNKMEdGd0lrdXJUcFotUjQtV1JqOTlzaDJsTnZCVmMzQUE5UDhrMHhiM2dzMURoTmtxdF9yeW5pUFdTX0k1Y0ZzZXI1dGw0UQ",
-        "CBMilwFBVV95cUxNaUpVTWRMdElRY0tCVDVGWVVldDAtenhQVXJ3bGtHZlFXTWpQblk0VkZobUN0SkZWSEJxM0Z6TV9MbE9QQURJYUtSUkgtU3R4WXNMaDc4WldraWVXaFBzZjFxNWlXenItU0xiY0pNRmdSWjVGSXlPQnl2eE1oUWlGTVllaUU0OHdYaFpYQXAyWDZIbFVTUVE4"
+        "CBMilwFBVV95cUxNaUpVTWRMdElRY0tCVDVGWVVldDAtenhQVXJ3bGtHZlFXTWpQblk0VkZobUN0SkZWSEJxM0Z6TV9MbE9QQURJYUtSUkgtU3R4WXNMaDc4WldraWVXaFBzZjFxNWlXenItU0xiY0pNRmdSWjVGSXlPQnl2eE1oUWlGTVllaUU0OHdYaFpYQXAyWDZIbFVTUVE4",
+        "CBMijwFBVV95cUxQdU9BeVJBUXI2MWxvVTBNMnJMVjU1VS0zV2NkTTIxc3U5OVBmdjc4NWIzZGlIXzFrOUtHVEVBTjhTNmNTVlA2M3UxV01BYzVSYmxCNjBEdG4xTTRZOXZ1c3R5NzlFeGttVl9BT1lURGlMSWtyci1vTGJXWmh5VFpHU1lIaWxMYkRMUjRjWWNqTQ",
+        "CBMiqgFBVV95cUxOckNrZkRtcFdJOG5USExrMU9jVnRGSnFDN3lUcFhSeXZUQnp5S1NhdlJfbjlCbzkwQTdoQVR5bjB0V3pob0ZVMEpmRWpEcV82d1J0OHA1YUphTmtTWURZT2FmMGpqNDlGUENkTFNpcVBWOWw4WndQaWtOLTl6b1lIOUlNb0J1WFhVc1RHNmpjeDcybU5SWUIxSGlRbjRrb2JETDBJeFF3b0xBUQ"
       ]
     },
     "et-industry": {
-      "last_fetched": "2026-12-18T03:02:15.932Z",
-      "last_epoch": 1797331527000,
-      "etag": "\"05de6f82430682b35e1eb613d5ab53eef-gzip\"",
-      "last_modified": "Fri, 18 Dec 2026 02:50:08 GMT",
+      "last_fetched": "2026-12-18T10:17:09.317Z",
+      "last_epoch": 1797580337000,
+      "etag": "\"0182397b216daa99efb6c336a3aaa407c-gzip\"",
+      "last_modified": "Fri, 18 Dec 2026 10:06:47 GMT",
       "seen": [
         "https://economictimes.indiatimes.com/industry/banking/finance/insure/jobs-in-line-as-irdai-commission-caps-force-insurance-brokers-to-rethink-models/articleshow/134573767.cms",
         "https://economictimes.indiatimes.com/industry/healthcare/biotech/pharmaceuticals/maharashtra-fda-cancels-cipla-warehouse-licences-over-drug-violations/articleshow/134641214.cms",
@@ -374,11 +374,12 @@
         "https://economictimes.indiatimes.com/industry/transportation/airlines-/-aviation/delegates-dont-just-arrive-they-are-flown-in-why-airlines-now-shape-the-success-of-global-events-/articleshow/136563859.cms",
         "https://economictimes.indiatimes.com/industry/csr/policy/flipkart-sustainability-action-summit-making-sustainable-choices-easier/articleshow/136614365.cms",
         "https://economictimes.indiatimes.com/industry/indl-goods/svs/cement/a-solution-for-india-to-get-rid-of-plastic-and-sewage-the-cement-industry/articleshow/136723010.cms",
-        "https://economictimes.indiatimes.com/industry/indl-goods/svs/packaging/trefoil-packaging-raises-rs-300-crore-from-healthkois-and-edelweiss-alternatives-to-drive-capacity-expansion-and-global-growth/articleshow/136755237.cms"
+        "https://economictimes.indiatimes.com/industry/indl-goods/svs/packaging/trefoil-packaging-raises-rs-300-crore-from-healthkois-and-edelweiss-alternatives-to-drive-capacity-expansion-and-global-growth/articleshow/136755237.cms",
+        "https://economictimes.indiatimes.com/industry/energy/oil-gas/indian-chinese-refiners-seek-to-loosen-terms-in-gulf-oil-contracts/articleshow/136843824.cms"
       ]
     },
     "moneycontrol-business": {
-      "last_fetched": "2026-12-18T03:02:16.038Z",
+      "last_fetched": "2026-12-18T10:17:09.367Z",
       "last_epoch": 0,
       "etag": null,
       "last_modified": "Mon, 03 Jun 2024 17:36:31 GMT",
