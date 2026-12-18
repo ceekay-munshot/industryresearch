@@ -1,26 +1,25 @@
 {
   "sources": {
     "google-news-industry": {
-      "last_fetched": "2026-12-18T10:17:09.531Z",
+      "last_fetched": "2026-12-18T17:09:05.898Z",
       "last_epoch": 0,
       "etag": null,
       "last_modified": null,
       "seen": []
     },
     "gdelt-industry": {
-      "last_fetched": "2026-12-18T10:17:46.397Z",
+      "last_fetched": "2026-12-18T17:09:44.464Z",
       "last_epoch": 0,
       "etag": null,
       "last_modified": null,
       "seen": []
     },
     "google-news-companies": {
-      "last_fetched": "2026-12-18T10:17:47.565Z",
-      "last_epoch": 1797580234000,
+      "last_fetched": "2026-12-18T17:09:46.358Z",
+      "last_epoch": 1797580238000,
       "etag": null,
       "last_modified": null,
       "seen": [
-        "CBMikAFBVV95cUxPcU1HMHkyRzZMdks3blpUaDBDWkxDZ2p0dU1pSDZZbzVBOXNhY3dtTmpJRU0zRVM3enRKaUpfdDRQbzdqSEhyNlRPcjVxUGJmenVkdnZteFl0RlBXdlJFXzZ4NUo2M0hvZ051SHY3VzRKQzYxakZfNkh3T0tINlVKVENidzJnQy0xZ3pMTE9XTHk",
         "CBMijwJBVV95cUxNWUdMYjZfSnlSV1RFMFhGc3RaajJlNHlKTjA2a0VSQmtZTkVGbFNaX05mOUNBQXQ2MkdwczU1ZVhvdlhqLUhJc2ZKSjdyODBwdUhuRUZYdV9RSnBVTEV0Qmw0Mzd2aVotMFNGQnNTWjllbmlMN0ZYWndwNUhsZFd0bHVmdTJNbllEbFUxUkUyWGh6ZVVDS2dBRk81SWtiS1NfaUJqREZWRlNnS3B0Uml0WW8tRmN2a1pnWTZVeXlqc3h3RDJxZHZGbTc5cGxPY2ZFbTh0eEFmM0tFbTRYWWNTOGMwaUVzaG5kbExCY3l4NjllRkFZY3NvcTFncWs4WFlXdDhubTNNTEZJQy1sSmQ4",
         "CBMirwFBVV95cUxOLWxqX0U5UWRZeFEzZ0ozX0dBWGdmdkFZVnJqSFJvMEhqdlNFSkNjb2xhWXB0Y2t1VEMwb1RORmpodGhhQ19tNkVCTGhUOGVyVzMxWERjZ29WVkFrTGRVdmdjX2RYNEMwRjlGZnFZS1g4eGlXampxelFBd21zdXpVZzJyQ1h0U2wySEdXZEw4eDJLYzRfdk5yazFtQ0llWENMX1NObW54TnYxT3NjTlUw",
         "CBMi3wFBVV95cUxNdVp3WkRBRXlTb0tqakdod0diYlZkVDZackR2dkpOVVA1V0lCU2cyeXh2Sm53OHI3dW4xVkhUeHRvUjZBdjFXTDJGZndEbjhJU0hzNE1MM0ZKSnYwczhQNTZRU25OeGxZTDBueUR3SnUxeU0xQ1lEV3d5dGZuRTJ5bUltal9GYlB0bGZtY3pGeWFSak1PQjdUY0h2U1NocnFaT2QyZ2JuRlNSWF9tOXNIcE9GXzBoVWtZa3VtSEtJdFpCeGY2S3dBTVdLUUJ0eGhhYkFVMHhPQlFpaVpESHFN",
@@ -319,14 +318,15 @@
         "CBMikgFBVV95cUxPTDd0a2JiOEQ2SGtOU1FYRXhfYUpWdkhhQ2tmbWtQeTlGSW9BdU1yaFcyV3hfNnRVNW9DSnBIZk9mZGdlTDRRUlJyZmNKMEdGd0lrdXJUcFotUjQtV1JqOTlzaDJsTnZCVmMzQUE5UDhrMHhiM2dzMURoTmtxdF9yeW5pUFdTX0k1Y0ZzZXI1dGw0UQ",
         "CBMijwFBVV95cUxQdU9BeVJBUXI2MWxvVTBNMnJMVjU1VS0zV2NkTTIxc3U5OVBmdjc4NWIzZGlIXzFrOUtHVEVBTjhTNmNTVlA2M3UxV01BYzVSYmxCNjBEdG4xTTRZOXZ1c3R5NzlFeGttVl9BT1lURGlMSWtyci1vTGJXWmh5VFpHU1lIaWxMYkRMUjRjWWNqTQ",
         "CBMinAFBVV95cUxOYmxtR2l6OUlLOUxUbWdvdWJlcEg3TXUwX2swUkJvZUwxS0FlR19xRXpObVNudDlUS1dYYl9feVlURWRONFUtSmxEekd1WGNqRWdZRFRYTFR6WHVpV0VKN1VycUdOZEI1WTNDWm9QS2pGc0wxZzlWNjlBZWpScVVuUHpNbm54T25BR2plNFBBcFoyNU9IWGxvclNZMS0",
-        "CBMihwFBVV95cUxOekVnaHQ3RU1XZ1liT0FnQXJBb0thbUh5T0xfSUI1YmpCcDlEb2dVYXZrZFg4NzVaa1lKZGJxbFkwemlxNnE4ekVoMHBHampSMXM5RlFUeFhEOE5XQ1pWUkVUUWQ2WDk4OEpOM3E3VDBueXhvYUhYems1YjhUMVVseUxfYjJnelE"
+        "CBMihwFBVV95cUxOekVnaHQ3RU1XZ1liT0FnQXJBb0thbUh5T0xfSUI1YmpCcDlEb2dVYXZrZFg4NzVaa1lKZGJxbFkwemlxNnE4ekVoMHBHampSMXM5RlFUeFhEOE5XQ1pWUkVUUWQ2WDk4OEpOM3E3VDBueXhvYUhYems1YjhUMVVseUxfYjJnelE",
+        "CBMihgFBVV95cUxQWjlQcVg3UkdiYVcwSHgzRE50R2ZKbkVFVTRycE1PTmRxVWtkQVR6STJmWlVfZndBTFZ1anQyTU1rXzBkYXRjQ3J4clBmVG5rWnpiVnR4NWpnYjJrZmNVb0xSaHgtYkIyUkFBQ3pJQnF3bkpTNEpjQ0V0SGpkS2RPNFdZbGFVQQ"
       ]
     },
     "et-industry": {
-      "last_fetched": "2026-12-18T10:17:47.614Z",
+      "last_fetched": "2026-12-18T17:09:46.457Z",
       "last_epoch": 1797587305000,
-      "etag": "\"0182397b216daa99efb6c336a3aaa407c-gzip\"",
-      "last_modified": "Fri, 18 Dec 2026 10:06:47 GMT",
+      "etag": "\"07aab5dd00d29300ef3b4620e6c4c8578-gzip\"",
+      "last_modified": "Fri, 18 Dec 2026 16:43:48 GMT",
       "seen": [
         "https://economictimes.indiatimes.com/industry/healthcare/biotech/pharmaceuticals/rs-78400-vs-rs-7750-medicine-novartis-eli-lilly-oppose-bid-to-cut-breast-cancer-drug-prices-in-india/articleshow/134500531.cms",
         "https://economictimes.indiatimes.com/industry/renewables/easemytrips-emtev-rolls-out-electric-buses-in-bhopal-targets-5000-units-annually-in-5-years/articleshow/134487054.cms",
@@ -493,7 +493,7 @@
       ]
     },
     "moneycontrol-business": {
-      "last_fetched": "2026-12-18T10:17:48.019Z",
+      "last_fetched": "2026-12-18T17:09:46.537Z",
       "last_epoch": 0,
       "etag": null,
       "last_modified": "Mon, 03 Jun 2024 17:36:31 GMT",
