@@ -1,26 +1,25 @@
 {
   "sources": {
     "google-news-industry": {
-      "last_fetched": "2026-12-18T17:03:52.441Z",
+      "last_fetched": "2026-12-18T23:16:21.844Z",
       "last_epoch": 0,
       "etag": null,
       "last_modified": null,
       "seen": []
     },
     "gdelt-industry": {
-      "last_fetched": "2026-12-18T17:04:26.541Z",
+      "last_fetched": "2026-12-18T23:16:33.300Z",
       "last_epoch": 0,
       "etag": null,
       "last_modified": null,
       "seen": []
     },
     "google-news-companies": {
-      "last_fetched": "2026-12-18T17:04:27.575Z",
-      "last_epoch": 1797544222000,
+      "last_fetched": "2026-12-18T23:16:35.638Z",
+      "last_epoch": 1797630733000,
       "etag": null,
       "last_modified": null,
       "seen": [
-        "CBMiuwFBVV95cUxOZEdfR0JMdHY4YnRfcjBhbTNnckp3dGVLd2ZZYW1GV3dHYkVFU0ZUb2FsQjdZY3JWdTZrVW9jeXpnLUU0cWRZNl9BQTR3MmpEdzZxVS1zMTBLVGJKOG9vSFB5czJJbS1XeU1mQ1M3X2doMWFZU2RTbV9DRUxmUjNESG1scXk4UHhKd3hHNkNLX2RDNEx0QV9DeUc1ZUZuenl4TEdUSFZRLXNUYUNZNUpEUzhjUFVObllqeTVz",
         "CBMilAFBVV95cUxOeVdBck5jZWl2aU0yR2VxZ1V0ZnNvdWp3dDI1NGEzQjdOWTd6c20xNldPNERLeHRtNFAyV0x1WG1WZ0swTjhsNWNMSDNZeFJzOWoxX181WnMwRG8xSkhYQWpnVk1OVzZmZ0c4SVI1UlpuTlZnQjNqUTIyeW1ObURpc3dfWElrbi1STTFHZTVQQm1zTzdQ",
         "CBMibEFVX3lxTE1kRTV4bzJwZ01pVkROaEpiOUNhQmZIMlJpUFkzWlBhVXg4U1RZbTN6RTNsM2UxTm92VTZtZFllNzlCNVZIaHlsTGYzOEpnc2NXaGEyWDJyTFUwMlAzMU5hcHhXMXc5clJvaGxuZdIBckFVX3lxTE9yU1k3TGVuTFNIaE5rSVlTdFBocFFtaUZpYTQ4Z3RhUlVpNDNqaU9pc091VE85Rzl1TlVlNUpGU1ZnZDFaSFBMN0ZoT2YzMGZuejB2Z01fY01xTkJnZzdLRDdFVmF6QU8yYU5rVTVOY0NRUQ",
         "CBMisAFBVV95cUxOMnQzUHdyQkNqOG5JWk9GVWp3MzI2dnd6ZW1CQlhzcHVPZHFod1ZhX1NxYjNoOThGd194NE1BMXJZUGZobHV2T3Y3VmpyMm9JaXNJNEpzbWNEWlhhTXI0bTYtTDU5ekc0Ym5yZWh6OGR5NGFfaXlPYm9NMU9lMERTRjBqRUV2QmRHVXZwcjZkSld5cjJBc1lqa252LXlxcmJIWXM4bGpWS3h5T1g5OW5OeA",
@@ -319,14 +318,15 @@
         "CBMiowFBVV95cUxQSkNOUlR4cVgxdDY3RkV5NHp2OW93VUlrUXNEVzU0cFpLOUhHWTJZal82cDRuRGhEWDZyeF9DaGpKdm01UFZPaThnRERTUkQxV3F2OWl0OXRiaV9CRGpqeTk1NXdNQi1PZWFtZllITDlKWkhyTHVpS3FMZ0dTaWRjZ0FVZXIwZ1NzQm1md01jVWxucENldDFxM1huQ3U1S3RuUl9r0gGoAUFVX3lxTE4xWXR5NS1KTG1DS3VONmp4bnZqVF9JeGxjbnVqMUYxNVJadnZRQTA1QzN3YjZKNEsxejFhMEJlNG1tVjZwUGtBd3dfYjJJQ3J4V05sbmZYa0tXZEpNdktDbXVPUXRGYjBxd3RqTld0dE8tVVpaQVZ1VHU1VnhqajE3TUg4ZnVranV2YkJ3RHF4Q2NJYmVTMnhhZ2hRWll6Zm4yNjc2S3I0Qw",
         "CBMijAFBVV95cUxOUU9BbWtRNFlrM0ZlbzVVRDhMQXZJNW92RWpvSllsYWh1cnFINFlRNTMtTnowcWlJQXpmYXJlZEtGRXoyQ2o0TVA3R0ZVQ1J3dDE1RUpldVhSUllBX29WZlppM0lkaWZ2WXdxeGJNaDdKekJHWFF0RWI0VFZEeGl1M2hMYWlweUFIZDhqSg",
         "CBMiZEFVX3lxTE9sX0FHU0VhcnV4MXc2SXV0VDdqUnNrUFBYRGpZTzhEVEswZVU4VGI1VnVIUHBMM0MycUplcVBoMWJhZE9EdUdVTEVGRmpNaGFlbm13eWxGZUhKa0lSX0htamJuN2I",
-        "CBMisgFBVV95cUxQSkVZdjlSSnk3R0wzcXg1Rnl6OE50dkxpZzdSS29ib280QnF4N0lqa2xxLXBTdk9fZzJ4NXhDeWhMU0Z3ZlR0enFPdUpUUTBOdFFmeUxBcWk0WHRQS1hVbUNfUjhiVVdmay04RmJGRDBSVEtnSU5UcnVwSGg2U1huMUozY3FiWkYwYUp0c2M2T3RMcTQybFRSWU1xbWdZS2VmelJBVG1ndXhuRjY4RnFBLURB"
+        "CBMisgFBVV95cUxQSkVZdjlSSnk3R0wzcXg1Rnl6OE50dkxpZzdSS29ib280QnF4N0lqa2xxLXBTdk9fZzJ4NXhDeWhMU0Z3ZlR0enFPdUpUUTBOdFFmeUxBcWk0WHRQS1hVbUNfUjhiVVdmay04RmJGRDBSVEtnSU5UcnVwSGg2U1huMUozY3FiWkYwYUp0c2M2T3RMcTQybFRSWU1xbWdZS2VmelJBVG1ndXhuRjY4RnFBLURB",
+        "CBMimgFBVV95cUxOV2NCRG1VVDl4YXVqMFV5Ujd1ZTVpSnRvblVpdnozUmhfYlgxaTJsZHFWWnFrRE1ab2xCOE84dUU3MW4xRVZEMDlUUWhmQjBKd2VGeUJWeExZX3M5R1NIVWUwWDljRWg3clpIYzluN0R2M3ctb3dFb0NaRDdCX1JYR0ZwWFBBQkRzVk9MeWtjUk1iQlJJcTBkNW9B"
       ]
     },
     "et-industry": {
-      "last_fetched": "2026-12-18T17:04:27.664Z",
+      "last_fetched": "2026-12-18T23:16:35.677Z",
       "last_epoch": 1797499033000,
-      "etag": "\"07aab5dd00d29300ef3b4620e6c4c8578-gzip\"",
-      "last_modified": "Fri, 18 Dec 2026 16:43:48 GMT",
+      "etag": "\"0844b3eab7c905d19da0e0903526efef6-gzip\"",
+      "last_modified": "Fri, 18 Dec 2026 23:08:40 GMT",
       "seen": [
         "https://economictimes.indiatimes.com/industry/healthcare/biotech/healthcare/tata-capital-healthcare-fund-iii-invests-30-million-in-tenet-diagnostics/articleshow/133299776.cms",
         "https://economictimes.indiatimes.com/industry/services/education/small-city-aspirations-power-education-loan-demand/articleshow/133324094.cms",
@@ -531,7 +531,7 @@
       ]
     },
     "moneycontrol-business": {
-      "last_fetched": "2026-12-18T17:04:27.768Z",
+      "last_fetched": "2026-12-18T23:16:35.735Z",
       "last_epoch": 0,
       "etag": null,
       "last_modified": "Mon, 03 Jun 2024 17:36:31 GMT",

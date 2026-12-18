@@ -1,27 +1,25 @@
 {
   "sources": {
     "google-news-industry": {
-      "last_fetched": "2026-12-18T17:05:46.438Z",
+      "last_fetched": "2026-12-18T23:17:52.039Z",
       "last_epoch": 0,
       "etag": null,
       "last_modified": null,
       "seen": []
     },
     "gdelt-industry": {
-      "last_fetched": "2026-12-18T17:06:21.695Z",
+      "last_fetched": "2026-12-18T23:18:28.346Z",
       "last_epoch": 0,
       "etag": null,
       "last_modified": null,
       "seen": []
     },
     "google-news-companies": {
-      "last_fetched": "2026-12-18T17:06:23.517Z",
-      "last_epoch": 1797598148000,
+      "last_fetched": "2026-12-18T23:18:30.025Z",
+      "last_epoch": 1797620206000,
       "etag": null,
       "last_modified": null,
       "seen": [
-        "CBMikAFBVV95cUxOTmlmaWNIN3k2Z0RVc0ptTHhfYzE1YzJoRUlyc2t1WGoxcFBXbnJFSDJ1ZHJBUlBoanpVUTd0d2J3U0JmeXFvSDN0ZTYyTktMblM5cmZPWEJFdjVkSUlid085NTFmUUYyMGhsTS1rNkk2cU1ZVW1fRUlXajFVcUpiM1lhZ3ZpN3JodVRuaDAyMDI",
-        "CBMiigFBVV95cUxPWGRDVFNNQjIwQUF6NHp1MEY1QUVGaXBiQjVmeE9zNVhmNWxkWUVodDBvTXQyVXAzVG9aTmFBRkc2cnQzM3dGWmZ6WV9nbmx0VkZsaEE4WG1IcnVUWGNuSThxS01FTXVIcm9OTVpKMEo4cWY3eDY2MFNoa21qZ2FGc1ZKRTduU1lmX1E",
         "CBMivgFBVV95cUxOck5JZGEwcGp6Mm9ReEVjLUlib0FLdUwzRkxwOGoxTThYMGtsUldTaU5GRENBdDdUaGZ0RmlJdExhbFQzR3R3U09vRm9zUmYwdEw5MFZlNTlKcmYyV3l3TnNqeGhWaWJkcUxkR1ZKelBDd0RkcmNkaDdWWFVPZVlyVnZxYm9vN1R2QjNQZFdKOHVMaWdNUF9yazZJdWxSY2V4cE5KZUhfOXNFS0FCSGlOSmU3QjNKYjQtYkNuOTBB",
         "CBMiywFBVV95cUxNSk5mak00bV94M0JoY1VEVk1KY2V5TlFmaTFhYWFfVEJNZzJwckN1WF9tQWc0YTNvNzVyQWRGT1gtNDhJcVBXYzlpay1CZlpJVWZ0MW5RSDBXWTdVSTE4UXRRUHl3U2FUTG5Eb3pGYnl4SWt4TVlLMS1OTnB1WC1ndmVEbWZvNVlTejB5WVZoOHIway1hcGhGdEJWdVZPWWwtWlBTRzhBdVByWGV5N0xsMm5kemUyR2xzcmJVcVlJLVJGMlV3OFU3dnlvWdIB0gFBVV95cUxPUDdhaVZrZFptNTIxbEdHR0pEZU1YT2ozanJFNXYwNmhXOXM2WE5mLXN0V0I1MVB3QUN4M25GX3hlM2ROT0VBT2RVYjl4N1h1RXE3SlUyNzlValAxR05OU3ZtUFNzU0tOQ2NQamR6azJrc1NLdEY2WUZ1QnY2Q0RTdkZLRldlRXpSdGM1dEN3bk1Fak11bzB1WWQ3VERfdi1jQ1FoSjJDS3llZW5XWkEybnFsRVlLYjZrTDh4YjVFR1NGd2d3MVlrQ0Z2ZUdWS3A4VEE",
         "CBMidEFVX3lxTE5yTUctRHhNOGpZaFVGbTI0RkZ1YUQ3ZER1WXQxN0U4Ql91Uzd1V2I5UGN2RzJmMnQxWHQtRjV2XzZYY3VGY1NkbWdtZDVrZnRsRDRIM2NHMVVJQWpkMUNkVU1NN3JNMDlMZENicWk0aGIxNnNy",
@@ -319,14 +317,16 @@
         "CBMi9AFBVV95cUxPMUw2WUNOSV9GaFUwLXZldzNJQzBFbnJlckhUYkhCODIzazU1SDJNcDVLUk1CdnNTYnJjQ1hpOXJ5MXctclFJOXh2a3BpendaYWVQdGhnengwbmR3U0NVRHNibUE5bGZYdVRpMDljVWx0TndLR01YWUJDMHRPU0drMW1rUVRNWTluaE5CUTg2elU3SHZHem5vTEZweWRfOUNPZ2hYSnNRNVM0V2x1VzRfd0VMSmR0UUxjMldrdkF4QV9QZVk5blJZZ2IzUDBURXZQeTVTblhHME9KbnByZFVGQjVXUmFXZV9KMmdxdktKb3NvTUVG",
         "CBMi7wFBVV95cUxQVnpoUlhYQ2lxTy1IcVozLThhSFRIVHN4eVNRRklvSFpOTFgwMmtKVjIxSkNWdUlpdWJBeFN4SnR5N0ZtNF9QdjZTR1pad29JeVQ1TE9Tc2RQMFVMVDRUNHhJa0pVaWRvVnlGYnJjZ2dSVTRISlB1bDNBTVQzSUR4akZpXzcyOFZxZWtXNWRTSHM5bFgzb3ZzRGlFZFRMSUxFQTFKQm83M25qcHNlelhVV01DWDc2N3RWQWRnb3VDMmY5STdqY1ZjQ3lFZnBwa3k5RWFvdFFDTmVBeGg2WnNCdzV1N3VwR3hNUVlQTVZzSQ",
         "CBMiZ0FVX3lxTE9HaE1UUHlOZnljYlA4RGtmQURzNUxhSmhBYjJlNUNqb2I5b0pNUDQ4X09WeFg1ZHZmOURXT1JhV3BUZlp4azRqcGVlQl9uSVd6VEFta0RtSGdGVzE4Rmt6TTRxdTZ3aTQ",
-        "CBMitgFBVV95cUxQZEN6UW8tdlJKU1RLT0lxamNXeWgzbWR5NzNZSVZBeXVPUDJpejhaa1VqSFdMUzk5dzVvUTJQX0wtQVAwZTdla0FvLW5DUVBBTkV5aHBUZVRTZC1qY0g2N1NfUlJBbFNhMTdkX1o3alB6Y1pHaVNadnd1R2hhbDBGSUpxMHo0cEJzZ0xGYkxja3pteUZJZkxuOWVCN0hhT18wdlVlNTNKVVBHeUI0bmc2QXlfNmE5dw"
+        "CBMitgFBVV95cUxQZEN6UW8tdlJKU1RLT0lxamNXeWgzbWR5NzNZSVZBeXVPUDJpejhaa1VqSFdMUzk5dzVvUTJQX0wtQVAwZTdla0FvLW5DUVBBTkV5aHBUZVRTZC1qY0g2N1NfUlJBbFNhMTdkX1o3alB6Y1pHaVNadnd1R2hhbDBGSUpxMHo0cEJzZ0xGYkxja3pteUZJZkxuOWVCN0hhT18wdlVlNTNKVVBHeUI0bmc2QXlfNmE5dw",
+        "CBMiwgFBVV95cUxNM1JKWld4RVdLLXBDN3hGUUNobDZvSWpBbjNuMHI2MFJFdk13VEsyeTZGSkVsSTEwRVpXZzYzd2xXQm5EWEZTdlVZYWlEMUttblpyNUhvQ1pQaEIzUHBrTFNFWkV0RXhnOHRNalpPQUNYc2szQ0FmQVpnaTdranhJSWJJcnNJQm01UUxGTV9NdFBDTTlhZElFRktoT0hOOUxOQzYyVHFXOHBVME9BWVY0WnEyLWhkbEJndkE5VVVjbDNUdw",
+        "CBMi1AFBVV95cUxQYWp5bjF4M09kLUt4UkNlSDFhVjBLWkt3WjFlejcza2F5V1JnZmVyTnh1d0l0dWVxUVhuaWpicmVrRlFXYWt4a0hqR1FPWWtjb0xUdFg1SEk4ekU3c1F3YVQ2bF8tNWNfSjJMWTR0bHlUdm5mVWxtUGZ6SUo5Wm5DX01RVWN4enFHN1RHMHhjazlaRnp1aTUxV1IwZDE5QUxUZkhyaGhiUEJOTGNuRzcxeVdmLTM4YUl2NEd4NFNEcHNCR2I4THRWYlZuZVBSNGdiM0ZlU9IB2gFBVV95cUxNZzlhcjRkNDd5SjF6b1A4MmxfR01PQUNESy16Vm1CUThsajdONWk4MUJyc1BjX0h5bmZoZXFLNGxkRy1zY2UwaVRRYjZuaXBpSVZHMTRDdlRjeldLTmVVQU1GZTZoZk9YcW9YeUhGZkJuQmYzOEVCOHV2dDBMTy13QmRUN2V3OU9uT0dQbi01YWg1cThURHZtNFpUZDZHR2lMMlp2NTFTd1N6VDhBcDZwTGZ2dURSYnRueDlDemU2aTU0QkxWaWVPc2pZZDh3N2c0cGlFemN6U0oxUQ"
       ]
     },
     "et-industry": {
-      "last_fetched": "2026-12-18T17:06:23.652Z",
+      "last_fetched": "2026-12-18T23:18:30.218Z",
       "last_epoch": 1797587305000,
-      "etag": "\"07aab5dd00d29300ef3b4620e6c4c8578-gzip\"",
-      "last_modified": "Fri, 18 Dec 2026 16:43:48 GMT",
+      "etag": "\"0844b3eab7c905d19da0e0903526efef6-gzip\"",
+      "last_modified": "Fri, 18 Dec 2026 23:08:40 GMT",
       "seen": [
         "https://economictimes.indiatimes.com/industry/banking/finance/insure/irdai-proposes-ban-on-insurance-website-dark-patterns-seeks-lower-distribution-costs/articleshow/134442298.cms",
         "https://economictimes.indiatimes.com/industry/indl-goods/svs/metals-mining/copper-producers-seek-gst-cut-to-5-per-cent-as-record-prices-lock-up-cash-vedanta-hindalco/articleshow/134449857.cms",
@@ -631,7 +631,7 @@
       ]
     },
     "moneycontrol-business": {
-      "last_fetched": "2026-12-18T17:06:23.783Z",
+      "last_fetched": "2026-12-18T23:18:30.317Z",
       "last_epoch": 0,
       "etag": null,
       "last_modified": "Mon, 03 Jun 2024 17:36:31 GMT",
