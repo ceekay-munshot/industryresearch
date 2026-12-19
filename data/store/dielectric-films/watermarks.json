@@ -1,7 +1,7 @@
 {
   "sources": {
     "google-news-industry": {
-      "last_fetched": "2026-12-19T09:51:58.911Z",
+      "last_fetched": "2026-12-19T16:20:11.067Z",
       "last_epoch": 1797591979000,
       "etag": null,
       "last_modified": null,
@@ -77,19 +77,18 @@
       ]
     },
     "gdelt-industry": {
-      "last_fetched": "2026-12-19T09:52:34.919Z",
+      "last_fetched": "2026-12-19T16:20:47.367Z",
       "last_epoch": 0,
       "etag": null,
       "last_modified": null,
       "seen": []
     },
     "google-news-companies": {
-      "last_fetched": "2026-12-19T09:52:35.460Z",
-      "last_epoch": 1797569868000,
+      "last_fetched": "2026-12-19T16:20:50.623Z",
+      "last_epoch": 1797580234000,
       "etag": null,
       "last_modified": null,
       "seen": [
-        "CBMidkFVX3lxTE5FaG5VQWJ4SHJQbXRBRGc0R2I3TEtrUVhqdTg0TjhwekxnOHR1WnhLQ1ZlUFAxemZtZTJ1Rk43MnN6TmR5UUJHUFZMZXpiTEpOb1JHS3QwMHZsbWM1RmFzVkZDNFJDbi1sZkt1bERTYWp1djBCSWc",
         "CBMid0FVX3lxTE1VSGZhVTlJWDNhQzVsZ0k0WTZsdUhfMXRmd2FBSkItN25LUGJ5NnRrblhUWm1HdTluOFVZajdXb3VQV3Fac0I2ZFdDTUpsOUR3eUE1S3RJNFFtWDFWTnRrTG9wMzN3U01vNnFuNHNHdjM2dGNQbk9N",
         "CBMijwFBVV95cUxNTUl2NW1CSHBWQmhHZHJDczlMSEdiN3ZTcXpDSG9zUkdIVFpNLUZaaHVwWUdlUEQ0X0pWQU93a1c4QlFPWWszSktNWlcxODFfQU9nWHFqNkZCVXE5QnFzSHg5UVBTMTJMcmdsWkpGSkE5aVhjTkJHQ3VFM0ZwcHBiSW5FMlMyUUNWNWlmSmhOYw",
         "CBMiswFBVV95cUxPaVYzMXVCYVl5UWVEWDdnUHY0TEc4MWR6THNHeFJFZ0RSNS0wbEF1YVE3Q2R1N1FnRWJNM2tBZkxYbFRnWkdaWllvc3c4TzM2aHRTV29JbGZBanJ5WU0tUmxiZ3JkV2RTUTlYQkNuam5Xa2Q5aE9FTnVPVExHb0pDNEx5VjN3RFIyN0RGLThBdVR5TEgtSjRFNnc5YW0tV3cxQ3NoT2F1a0hOam05ajZSUm1pbw",
@@ -388,14 +387,15 @@
         "CBMiygFBVV95cUxPWlZPTDBMYzRnREJWNGxQWDNyV2JoaG5xZHdIdjNzNU9EUWhfOXRxbUpySjRIbl9IcWZGWjJqRzJNMDJlUE5NVjJ1OWs1Vm5KaTlveGRJczk0cHc1OGNIQWpWMWpUZElxRDBHVG50a2twTnB2dEhCQU1QWlQtMGZkTkd3U3hOTXVsQTZnLWRaZ3ZUZ2NWTDlnU1FJTzk1cEM0VjM5ekdEX25VUWlENHdHaG82NzZaWTNwWWlIY3ladGMxbjZNRldURnJR",
         "CBMie0FVX3lxTFBoc1NuUVdTcnBYME52RWZaa3RmZTBJSnJNM0h2dVVrRWc0dlBTOGVfeElVMEloazNfNjNQb3Y5VHlJZUNUYWgzYXlHanlDRmNBMjYzdnlzM1JGV3I0TUJ1U3h4dktTdXduM25NWElCazRjMHRNWVAxM1lHWQ",
         "CBMitwFBVV95cUxQQkg4c1BGTzJXcEl6U3VCUGlOZFYwTDJHVzdmY01IZDVWV0RkaTByMnp4bGVVUENWMENhWkNDaGk2WXZHdzdJMDQtVWdIZTBKU2dhVjZtdFRXRDBOOTBTZUdPc0F5SDBBNjRQRTBNQ1JqSjI3QS1HRHFpSDB6SDFkQTQycHRUdkJWSGRiOWY2NFU4ME04OG53UTh3eUI1SVh6d19QV2w1ODEwRGlwVzNYRFlLeGVOZjA",
-        "CBMiogFBVV95cUxPTVIwdjVlWkdGZjA1dHJNU2oyaFJrZ3dhUE05bVBZQ0xHbnkyUHBhazZWWVNicU82SlFMd0wwNlk2R1NybTFGQ0lFbFFxaTN6Wm5UbEdfYTAxcTZyalUzWnNsYkQ0WGk3WnNqUWhJd1J5ckw2dXhYNEZiU0pIVEV5X0J3ZVlGR3NkdzhqOEJIcjM2WkR0dlpqZi02SmtvOVhhNGc"
+        "CBMiogFBVV95cUxPTVIwdjVlWkdGZjA1dHJNU2oyaFJrZ3dhUE05bVBZQ0xHbnkyUHBhazZWWVNicU82SlFMd0wwNlk2R1NybTFGQ0lFbFFxaTN6Wm5UbEdfYTAxcTZyalUzWnNsYkQ0WGk3WnNqUWhJd1J5ckw2dXhYNEZiU0pIVEV5X0J3ZVlGR3NkdzhqOEJIcjM2WkR0dlpqZi02SmtvOVhhNGc",
+        "CBMinAFBVV95cUxOYmxtR2l6OUlLOUxUbWdvdWJlcEg3TXUwX2swUkJvZUwxS0FlR19xRXpObVNudDlUS1dYYl9feVlURWRONFUtSmxEekd1WGNqRWdZRFRYTFR6WHVpV0VKN1VycUdOZEI1WTNDWm9QS2pGc0wxZzlWNjlBZWpScVVuUHpNbm54T25BR2plNFBBcFoyNU9IWGxvclNZMS0"
       ]
     },
     "et-industry": {
-      "last_fetched": "2026-12-19T09:52:35.511Z",
+      "last_fetched": "2026-12-19T16:20:50.679Z",
       "last_epoch": 1797241760000,
-      "etag": "\"052ee924058c71232bc01d7b9bbf116a8-gzip\"",
-      "last_modified": "Sat, 19 Dec 2026 09:41:01 GMT",
+      "etag": "\"06429c2f77406c9bb8af93bd5e08594e7-gzip\"",
+      "last_modified": "Sat, 19 Dec 2026 15:53:06 GMT",
       "seen": [
         "https://economictimes.indiatimes.com/industry/transportation/railways/started-turning-waste-plastic-into-railway-sleepers-in-2015-australia-now-has-sleepers-that-could-last-up-to-50-years-amp-keep-tonnes-of-plastic-out-of-landfills/slideshow/134673600.cms",
         "https://economictimes.indiatimes.com/industry/indl-goods/svs/chem-/-fertilisers/srf-ltd-announces-600-crore-aluminium-foil-manufacturing-plant-in-madhya-pradesh-for-battery-applications/articleshow/135090288.cms",
@@ -404,7 +404,7 @@
       ]
     },
     "moneycontrol-business": {
-      "last_fetched": "2026-12-19T09:52:35.566Z",
+      "last_fetched": "2026-12-19T16:20:50.759Z",
       "last_epoch": 0,
       "etag": null,
       "last_modified": "Mon, 03 Jun 2024 17:36:31 GMT",

@@ -1,12 +1,11 @@
 {
   "sources": {
     "google-news-industry": {
-      "last_fetched": "2026-12-19T09:50:44.410Z",
-      "last_epoch": 1797656418000,
+      "last_fetched": "2026-12-19T16:19:09.266Z",
+      "last_epoch": 1797662070000,
       "etag": null,
       "last_modified": null,
       "seen": [
-        "CBMipwFBVV95cUxNd0thcVg5eDQxWWNva2QtazNyUTlkLVNaUmVJalItWHNzWUFUVnU1d2wyWGhnUzUyMDRVQmxqbWZvZzNxbF9fMDV1LU5WTnRfakZFODVsSjRXMXZvczEydTlCLXVRT1YyVy1qLTMwSDNSdDJBNzVkOHNZN296ZmREOVIybEwxdGxRNlZXZUxVdzdJaVBscTBlT1lSOWlRYzVnbWlFN2d5OA",
         "CBMiwwFBVV95cUxObFY0aDMycTZYREhFQWdRSDFrWVp0eGV3RWgtbU16cDR1UTJJLXVJQUhLLVRKNktTLXF6VWw2NmctSUxRWHlJM1hjS0xMeVEwcVhGMThnck50OHhNQmpzdXVITU9iMDFjcjJHLWYtOXpDYlVrVzE3WlBnV0NSUjk0ZkpFTmtSa1djam9RZ1VTS3NrUk50Q1Fla1B6NzlJWWRnZUF2MU1jVlQxYUNtUEpwR2hIZ2diUjUzSWNyYVBZbGdPVW8",
         "CBMiigFBVV95cUxNSUI5TWExSWQ1d0dnc05TQURoS2FtU2p6c09maWdSekE4VXllSzRQOS1iRUh5a2lsODF6a3BsYTVKdDJpN0R0d3JIeG5jS1o0aUlxVWtMVjc5V1hLVTloa2VBb204cE1XWWdoNlpEUGV5NWE3X2ZzSEc0MlZOczlVWk9XNXRvNjdqWHc",
         "CBMi3gFBVV95cUxQUXFRRUp3VkNnZWg4YWlQZzd0UktYRWdwUldfYXlyS0RHWkEyNXlJeklyOVJrZEN0aWJxZk5fWlRMV3p1MjNESUF5M2RpUzRDRG1TSF9fMFh1MDEzTFZET0pCZXZ0cTlqaTcwdE5aZ3ZWRURrS09jUkQxaHg2OG15RGd1ZWtadFlXdk1iRkhmWUNXek1KLVBPWEtxX1RBN29lcFBqRndqOWxpcDBnZnlXekpvR1ZsUGc4TjBfaEs4TWI5ZDAtUXBjbWJvcUloX092aGVucmpULXlHQ2dLZkHSAeMBQVVfeXFMUE5ZanREaTY5VEZDcGFrdDRDX1JPdEpuVzBtdUF0N0FvbmR5ZU0wR01rNXR5dVBnREcxNUxXNUp1cHFLMl9RaldleHJlNkIwS2F6TktRWlN6c1pxMUxEeFZsaEdOV1lnYmxoUWozaE1UMzU2N3NlQUtMLXY2SHpvdnhueEV0NTJFWnRDY01PSWtyNnpBY2M2MHU4bkM2VUFYUlhNVXpId0lyblIwZnZLSlo2TnhmOF9ZSExjSXoybjE2T3pCVGdyZVIwdEw3SHpjS05lUTNIUEMyb19zWjlHQ1gxSUk",
@@ -305,18 +304,19 @@
         "CBMiU0FVX3lxTE51U2hvNE1EbUZDMVNua2JHY0V1Z0Z0b0prQ19fZElZbkU4YzJ1NkU5U2xlUGF0dEV4UEZNQjA1UWVXTEp3OHVMdUsxaXZQOTVNQUxn",
         "CBMiwwFBVV95cUxQVmxlVDg3VXk1eHFtVnlMWV9zSy13ZDlieTJKZDZ5bVgtWWRhLUJDMzI2STZqanQ1RWltQXhBa1hlakEzRkVfdmtYRVp3S29Dc08tcS1QMUlaTUUwb2Z4NGVMQXNOY0JMSk01dEZNNllpYWhlcVlySGt1NGcxbllBY2xycXRtSTRMeGpBaEtJUWxHYU1vZUsyOEZtUlJaQ29aMF9lRDctSkdacy1SbUU0V29HM3dYa3Q0eU9mVmN5ZGFMS3M",
         "CBMiwgFBVV95cUxOYlMzbTZKaGxXSW1EVWdTbUtFTDh0SjZ0ZFBvMjlkc3pSUHZSTTNEYUQyYTFxdXFXS0xiamQxeXFEZjNmeTEza3VqdXgzZGdiTWp6cU9hTzBJLV9WV0RmR2EzQXA5YjVKaVQ1Q3lSME1XOGRCaS1XYzhLS1NEOGF4ZkZ6VXVpZWFhSDRZR2Q3TkUtaTRDT2J6bjBNWktxb21OUzREMnRjZHg3YmtxSjg1OUdkSlU1aW9wbkFIbnQ0TVVXZ9IByAFBVV95cUxOSjlScm4zR3lUZmVHWmJZSFFjRVM2WjBqeWlZTk1wbFFIY2FJT1BIRV9STjNHd2t5T0JMaW1RR1RjaWlHeUdKUUMxeDJVeTExejlSYUxTZkxjdWlRbVhnZ0J4ZjVTQzRuOTl2QkJVVUNKZ0xCa2J6ejRDdkc1bnhVS2pMVmZVVFkzTV9LMUFrQ3N3d04wMi1TRTZlSXNtRWVnLTZBRE83UzhtTnpjdFhkNnBRanBkZGMzRDY0dHhpV2dWQ0xNMUd6ag",
-        "CBMi0AFBVV95cUxQMTF3UG9SU3NBdDVTUXIxVVQ3ODVXQ2lIRDJ4bDdENkZaYl9VOGFpY0J4ekYwWUZQY2NLamF4NUVJZldxaHBEV19qckQwUnR2Ni0wN21OZ1JqZy1mN0ZyODMzdEI0dGxqSVJVWmlrcS0wZC1DU1pYSDM5aDk0RlVGdlFPem84X1lNWVhDVkhObnVhQWp3cjE5YlR2aFpTU2lBUElqRjNqYU1kbFNBRmJzTzJFMmlGbjFvbl9LRmtpYVVXbjN1M1YzWDMyaGtvV2Ja"
+        "CBMi0AFBVV95cUxQMTF3UG9SU3NBdDVTUXIxVVQ3ODVXQ2lIRDJ4bDdENkZaYl9VOGFpY0J4ekYwWUZQY2NLamF4NUVJZldxaHBEV19qckQwUnR2Ni0wN21OZ1JqZy1mN0ZyODMzdEI0dGxqSVJVWmlrcS0wZC1DU1pYSDM5aDk0RlVGdlFPem84X1lNWVhDVkhObnVhQWp3cjE5YlR2aFpTU2lBUElqRjNqYU1kbFNBRmJzTzJFMmlGbjFvbl9LRmtpYVVXbjN1M1YzWDMyaGtvV2Ja",
+        "CBMiywFBVV95cUxNWnRCSUZSanN0djBLQld2aHVEWF9fc0dIelR3RVN4anhJd0t5WkVrNDZLUEpEblM5UVRoYnhyQklTR2x1eHhsaGxVeXFZeEdxaHMwM2Nxd29MYmFHdmx2V19fbmhkN2UwUy1DN1BaN2FOTmVoaXphYmU1NGcwRVh2ald2Tk5xamZNMFltNkFuR292NUhxZmFpZGg3MXVMeHk4S2pyLUpKaFJWVktuODhKMFZLQnBpNkVhc1VQZjRMTHV4RlNTR2hrVU1yWQ"
       ]
     },
     "gdelt-industry": {
-      "last_fetched": "2026-12-19T09:50:56.229Z",
+      "last_fetched": "2026-12-19T16:19:21.113Z",
       "last_epoch": 0,
       "etag": null,
       "last_modified": null,
       "seen": []
     },
     "google-news-companies": {
-      "last_fetched": "2026-12-19T09:50:59.286Z",
+      "last_fetched": "2026-12-19T16:19:22.709Z",
       "last_epoch": 1797670560000,
       "etag": null,
       "last_modified": null,
@@ -624,10 +624,10 @@
       ]
     },
     "et-industry": {
-      "last_fetched": "2026-12-19T09:50:59.324Z",
+      "last_fetched": "2026-12-19T16:19:22.734Z",
       "last_epoch": 1797485741000,
-      "etag": "\"052ee924058c71232bc01d7b9bbf116a8-gzip\"",
-      "last_modified": "Sat, 19 Dec 2026 09:41:01 GMT",
+      "etag": "\"06242deed700aed31734b64166fe8ef4e-gzip\"",
+      "last_modified": "Sat, 19 Dec 2026 16:09:08 GMT",
       "seen": [
         "https://economictimes.indiatimes.com/industry/media/entertainment/anymind-group-launches-anycreator-stream-in-india-to-help-creators-monetise-live-audiences/articleshow/134408355.cms",
         "https://economictimes.indiatimes.com/industry/cons-products/fmcg/reliance-consumer-products-quadruples-authorised-capital-to-40000-crore-as-fmcg-business-scales-up/articleshow/134445016.cms",
@@ -737,7 +737,7 @@
       ]
     },
     "moneycontrol-business": {
-      "last_fetched": "2026-12-19T09:50:59.353Z",
+      "last_fetched": "2026-12-19T16:19:22.788Z",
       "last_epoch": 0,
       "etag": null,
       "last_modified": "Mon, 03 Jun 2024 17:36:31 GMT",

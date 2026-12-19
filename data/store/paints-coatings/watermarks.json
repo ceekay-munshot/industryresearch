@@ -1,7 +1,7 @@
 {
   "sources": {
     "google-news-industry": {
-      "last_fetched": "2026-12-19T09:43:55.761Z",
+      "last_fetched": "2026-12-19T16:12:39.373Z",
       "last_epoch": 1797559879000,
       "etag": null,
       "last_modified": null,
@@ -212,20 +212,18 @@
       ]
     },
     "gdelt-industry": {
-      "last_fetched": "2026-12-19T09:44:28.730Z",
+      "last_fetched": "2026-12-19T16:13:14.139Z",
       "last_epoch": 0,
       "etag": null,
       "last_modified": null,
       "seen": []
     },
     "google-news-companies": {
-      "last_fetched": "2026-12-19T09:44:29.867Z",
-      "last_epoch": 1797663095000,
+      "last_fetched": "2026-12-19T16:13:15.438Z",
+      "last_epoch": 1797684339000,
       "etag": null,
       "last_modified": null,
       "seen": [
-        "CBMioAFBVV95cUxNbS14WmRtVTE3bXVZaVFHX19KMjlsZGRINjlLdEJDQVFsTnNFS0RnazY4dEJPb3ZzMUlOT2RmVEN5aGN5eGtjMmk1S3BMQnctS1J2ak1nTlE1SjFQREtnd3pZT09SWkNxNG1zMUQyWlRLZ0dteEVnVnQtMWNnZC1SVmdxenlxZ0U2a1JLM0FBWU50eHduUlhxYjVmTEdsMWpi",
-        "CBMivgFBVV95cUxNNWhYaVpOcFRvcmxyYjZKNFBYaGNLdGFQemNmckVUcVhvY25LOWxGNDZqWUN2NUlncmdYSHVidDBod1hfeUtBZW5BbmFVNDJwR25mVmRRQl92eGJVM0p2ZlFvcEN0ODV2dmlNRXJuSzZuS1o1NzZUMXF6a3E4TjZ6eFN0Rm5JdGtzSVFuM0stZnFzN2FHaENnMmhCRVlHcWpYMFppZzNiSmNqWDdrc2MyekVfekJDZnNoQUwyTTd3",
         "CBMidEFVX3lxTE10WjJfVHc5cTJWU0hWWTg0bFhUNUNzbkxPd3RxekQtVHBKbGZydjhnWjllWWR2UkVsT2Y3V0djVUJFcVpweURIVVJqdTlTdXp0QUVidHhLeHNISmdqbDlvc2Z3aGZuSEh4UWQzbm80VFJ1ZnBJ",
         "CBMixwFBVV95cUxQcnRUNHZMSGFVUWgxemlaQ0dDc1d1QlhuZWZuOF9NZE5JdmpLMjlTOXpmZDBiZS02R2tWbmZQOFNCOW1yOExpa2JMVGlhUWY4dk9BaVZKN1M0c1pxMXZ5ZTN0QXVwQW9BX25xN0dsczJVY3ZnMG9MLUk0RUwwbEduUXlBMkw0Q1ZSdXN4Y0NkUmgyMHQydnNVdXV0WUtWeHFjcDRyUU1jOUlkQV9GU0N6OWhkMDJqdWh1Z2R0R3FMMmtmcjg0VV9n",
         "CBMimgFBVV95cUxORlJoVjNmX2RxT1BDeHc2Q2F0U2tyaFBqenJUbWtMdzBHandZTVY0RVN2WjFvRURPc3NjSTEtNjFPZ2VwY3p5dS12X1NWSFRiMWl2MDNEVWNUcnNKOVI3TlZkQlY0aUY5MVFVRGttSlJka05qNjlGUzg0alBOSFNsazc2MW11YXJYRmt3d2I1S3BIWnZna0lTQkVR",
@@ -523,14 +521,16 @@
         "CBMi1wFBVV95cUxQNExsTlI0RW9ERWw0WDJKaVlod0hrVVp6WXo4bG5SREpMMFhJR0xQRXhrZUh0S1c2RWtYZXRYSmxnZ2NucEc5RDVmUTd4ZlVGQTR3eTN5bmxnYmVHbnZjeGRvb040SG8yemVuSGg3d3JuRzJUUzdnaUMyYmlXUE94anE4WVUxVGh4NnR4M0ZlNjFTaXoycVp4VWNXQWdNYjI5eW0tSmw5UVpsZDd0cmZTNC1nRDlrNHd4clNVdDVVdGVJaGU2WHV6UG14X28zSThQTnc4cVpPaw",
         "CBMijAFBVV95cUxQNG1GZHFwZ2lKcmdqRmhzUVh2S1VlM3BaOXJVS2gyOHkweF92RTY5alpWTVdLdU1jTEJjbW9nU3BCejFWemZfbzJTZkpKZEJZUzREV2FmRk5WcGdCb29BbmVMc2JtX0Z4Vk1BSndCSkVpRF91T0R4dFRVV1RDR3B4cTBKbUhCcmxvWk05Qw",
         "CBMi0gFBVV95cUxPWWhLcFhSTzlpZmZBQkgxOU5BbG9fdzBrVFBGZ2g1MGlGYUREb21lU1hsdTEwaTFCOWJ1WE16TlREUEpwQURwZGYzdUtCNDdHRGlWMnFfVVozUlJKOGpVUjhSNEstOER1U1hUQlAzM3JaQXpCQWUwTDlXV3d5TXdwQ0dXTXZaQ0wyXzNxZFY3a0RzVFJmajIyWGxwRFA1REk2SnVHN2lwaC0wc1N4YVUtTHVlVW9oTldnNlpSR2xLX2Y5NUo1d0h4RkIycDVjZGptNmfSAdcBQVVfeXFMTkhEdWVQMi1udVpMaXpsWEVaekdjZFM2cTV5QjJnWnV0S1JVNzM3WFpvMWFCdkJYXzFPQ21HdXR0aF80TWM1YUZoMHAwMzRBR1pwOHEyRUdHZ1ZTR2EwNnlKbFdqeE1qN1M0RDlSZlpaeWw0QklZWVlrajdWMTh2MXVTSjVaRVA4WnpKazRDN1BMc2tpOVM4LW1oMTJnX1AxVDZ0cWhLNmZFT0MyNmFGaWQyN1NwUUNqdm56WUN0OHcxcDdfaVhheERFQkVKN0U0M0hrSnV6SHc",
-        "CBMiuAFBVV95cUxOa19lTDRSSlBMY0kzOUhFc2JXTGxaaE9FWld6VlNwMVZ6N3BENjZRa1FZdFFJbjdDQ1MwMHZ5eHFheS1abWJBZGRJMFJZM3h5OVNxYW04eE1WUjhLN0VBT0ktMDA1c21NMUc2TkJIb3ZpTUFXOFdYWUlWWDd5QlJtalRacl91WlVDOGgzUkxtUXNzUEd6WVB1NVZsZEtJZnpxZjBKbjBHN1F1ajZ1Sk9EZlpEX0JYYWNi"
+        "CBMiuAFBVV95cUxOa19lTDRSSlBMY0kzOUhFc2JXTGxaaE9FWld6VlNwMVZ6N3BENjZRa1FZdFFJbjdDQ1MwMHZ5eHFheS1abWJBZGRJMFJZM3h5OVNxYW04eE1WUjhLN0VBT0ktMDA1c21NMUc2TkJIb3ZpTUFXOFdYWUlWWDd5QlJtalRacl91WlVDOGgzUkxtUXNzUEd6WVB1NVZsZEtJZnpxZjBKbjBHN1F1ajZ1Sk9EZlpEX0JYYWNi",
+        "CBMieEFVX3lxTE1VWElVbktuMERydDB0aWVWR3NwZVppWkdMQVlkSHJMdnpTV1lVN1ZrMzNrbmhjZjl5a05Nbk9WOHUybUpHM3B3WlU1Ymg2LWczZC0xWG04NlFTNzZYbDlxU3dNbUpLVWhkNEs0RDhQVEZTZnJyaGNocw",
+        "CBMikgFBVV95cUxQZ01yYmVLSEpBVTVvbFo3TUhDbVVaejJMSER3djNLNTdBTlNQQmdwa2JkajBjSXhjQzJoZ29pYVA2RlpmbERsc0phMzg3ZkY4Y2VEOG0tdDVwMnpIei05TXJBcmw4Z0dmUWhBT19PZXp0RzVEM3FnLVNCSFZpT2xqQjFlSnQ2RERvRGpxRUpjRzlJQQ"
       ]
     },
     "et-industry": {
-      "last_fetched": "2026-12-19T09:44:29.904Z",
-      "last_epoch": 1796224563000,
-      "etag": "\"0dcfcd97f508e55f959fd57b5a1e4b270-gzip\"",
-      "last_modified": "Sat, 19 Dec 2026 09:24:59 GMT",
+      "last_fetched": "2026-12-19T16:13:15.601Z",
+      "last_epoch": 1797691412000,
+      "etag": "\"06429c2f77406c9bb8af93bd5e08594e7-gzip\"",
+      "last_modified": "Sat, 19 Dec 2026 15:53:06 GMT",
       "seen": [
         "https://economictimes.indiatimes.com/industry/indl-goods/svs/steel/jindal-stainless-investing-rs-900-crore-to-increase-cold-rolling-capacity-to-2-67-mt-by-fy28-md/articleshow/133270494.cms",
         "https://economictimes.indiatimes.com/industry/services/property-/-cstruction/maharashtra-govt-forms-panel-to-tackle-chakan-industrial-belts-infrastructure-crisis/articleshow/133285550.cms",
@@ -612,11 +612,12 @@
         "https://economictimes.indiatimes.com/industry/auto/auto-news/maruti-suzuki-inks-pact-with-gujarat-govt-to-set-up-advanced-manufacturing-labs-at-itis/articleshow/136286631.cms",
         "https://economictimes.indiatimes.com/industry/energy/power/indias-coal-fired-power-generation-rises-for-eighth-month-in-november/articleshow/136321111.cms",
         "https://economictimes.indiatimes.com/industry/energy/power/indias-energy-demand-projected-to-nearly-double-by-2050-bcg-report/articleshow/136319685.cms",
-        "https://economictimes.indiatimes.com/industry/energy/power/steamhouse-india-wins-rs-409-32-cr-gidc-contract-for-steam-plant-at-jambusar-bulk-drug-park/articleshow/136381278.cms"
+        "https://economictimes.indiatimes.com/industry/energy/power/steamhouse-india-wins-rs-409-32-cr-gidc-contract-for-steam-plant-at-jambusar-bulk-drug-park/articleshow/136381278.cms",
+        "https://economictimes.indiatimes.com/industry/cons-products/paints/shalimar-paints-acquires-control-of-infra-market-through-a-rs-4054-cr-share-swap/articleshow/136879416.cms"
       ]
     },
     "moneycontrol-business": {
-      "last_fetched": "2026-12-19T09:44:29.942Z",
+      "last_fetched": "2026-12-19T16:13:16.253Z",
       "last_epoch": 0,
       "etag": null,
       "last_modified": "Mon, 03 Jun 2024 17:36:31 GMT",
