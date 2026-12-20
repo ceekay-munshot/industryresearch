@@ -1,26 +1,25 @@
 {
   "sources": {
     "google-news-industry": {
-      "last_fetched": "2026-12-20T16:29:56.882Z",
+      "last_fetched": "2026-12-20T22:59:19.419Z",
       "last_epoch": 0,
       "etag": null,
       "last_modified": null,
       "seen": []
     },
     "gdelt-industry": {
-      "last_fetched": "2026-12-20T16:30:30.148Z",
+      "last_fetched": "2026-12-20T22:59:28.419Z",
       "last_epoch": 0,
       "etag": null,
       "last_modified": null,
       "seen": []
     },
     "google-news-companies": {
-      "last_fetched": "2026-12-20T16:30:31.490Z",
-      "last_epoch": 1797734801000,
+      "last_fetched": "2026-12-20T22:59:30.030Z",
+      "last_epoch": 1797763164000,
       "etag": null,
       "last_modified": null,
       "seen": [
-        "CBMilAFBVV95cUxQV0NVekZkV0dQQl80SmZPLTloLXljeDk1WVJxeFZRSU9SMlNpUm9yWHRud0RIMTdfZXY1Q2Eyc3RCM1J1U3l4OVNXdmZpenlNMDNkbk4wOFplckFCVXZCX2l4RDZ3dGVoUkhGTHNtelJMYTl1U1d2dzBtMWJsSFIxd2JJN281WGF1YV9JU0tQeTUtcnFm",
         "CBMi7AFBVV95cUxQUXFMMHVVaXVsUEVzM21KY0tNV3pEaWZSYlk0VVVQMDAwQUZKcWtvbXYwYzk0VU5EUGh6UktVWXc2cmJDclRqejMzUjNQaFR3S3RnSFExemRybDh4Z1pYazZqYnNsWDk4RnZ0Y3lyRFVWemVfWUZPMUE1WkNQZFdlTTVFQ1FwUVhtT3ZWbkNaSEo3N0U0bGN6NVBjNGI0MVZPTEozQWRnMEVnZGNLdVBYdDJVVEhoWkJrVXAxd3QwUnFHcHhyNEFON2M2VDNlMnFkOWVTRTZ0UE04SVpsTlZFMGVQNlhpekp0TVRVSw",
         "CBMiyAFBVV95cUxPOW04S0paZWc2Mlk2VHVxaUdwM2lSNEQ4YnNyaDFZV21TWDBDTmsxRzBsbmkydlRtWlZkMFhYYVhubzFfYTdDeUFQYjVVdUJrZHdQTDdWUmlXNHktX0RHeG9fVTA2aDJ2bjBnTGdpMXFKc2JrWVZMNTNkWWhpS0pCWGVMYW5zWFRlWjhtRk5RUW0zWE5FemdfdHVtcnVXZWIzMFdFblU5M1FxR0czSTA3V1RqVXR6UEdRcnFoSndxdDVnaV9TM3M5dQ",
         "CBMie0FVX3lxTE9ZdVhSOWdNa2VZeTFqSkY3aEVaWnF0N1lMcEZSRE5MTm5oTjlKUkRKUFFaRDNLWVBwYzBWUmw4Zno4NHZqM0diWmV1NXZXLW96SXVMY01nZE9BNjZuSkhMR1h5ZGdtc1ZIMjZzMTJBVW5PTVVVSnVNVkw1RQ",
@@ -319,14 +318,15 @@
         "CBMikwJBVV95cUxQTmxRT2UxeGRNTXR1bHU2TTNDWFVzOUxndF9odW8xMHhUU1ZHODUzdHFTOERDYWtpRHFXNDVpX1k1SEFGRmFBMFF5bnpWMUt6X1h2cXFDalBBUmtDa19WdXVGX3h2UUU4NTdFdkQwT3pERXMzZXBySU1SWERSUktTeFRqdy1LM1VGS1ZNbndWRnZwNkZjbUJBeE1XVkd6WUs1ck1UUVd5b0VETjkzMjFFdGZSV2NiRmdtMV9PSDlSUmZYd2NnXzFNd2FvVm1yWW5pN1ZraFNrSTJKZTVjU1Bhc281QW8xQW9NVk1BdXg2c1BrVFlqSnozaENEY1U2dzBpdU9EOU9rZDFCQWtVRmhMNnBXaw",
         "CBMioAFBVV95cUxPaF9pc2h2MDA5RzZ0VXl0dW1IbERqS2c2eThfc0hQNnRYY3F2LWZ6OE53aXF5QTBUR0xOMVJpR0lmYlN2NFVPOG80STMtazlnU2s2ZzFOZDhKTFNBcmRwUWVFNXRlZG4yODBqOERIV3YzSTRlUHJ3RVEtZHVWVGxTT1N0V29KLTh6UUl4TDlUVGdvYTFUbVM5TGxsRWNLcGZp",
         "CBMigwFBVV95cUxOUE5QMzBudzhlbWZScjg4Z2RTNEdpc3FkWktaRmFCbUNtdElqc0lFbVk4djlXazRlZ0p4bVo3QkdweXJ2d2M5blEtSFExZkNZdFI0OG15WldNYmtDemQ0UzdzRnlWLUl4TndvUDBsY3lPbUk4aVZaZExtRnc4bnRmMEtRYw",
-        "CBMi-gFBVV95cUxQdGVKTlpqUk85dkFVdjhQUTZhdlRXdTk3Wkw4YmxveTNNc0ZuRkdMbVpyazJCcTVGVEZJMUs5Q3EwaHBYY3IxRzZrVlBBbURhdlhkYnE5cG5UU1JfeFAtNjg4ODdQRDFTdExpTVpmdERXSUtJQzdiZDhZWDFjQ3dpSkVIRm5CaS05ZkhrOG90bktPUngzNlZ4ZVZPLVA2U3B2dnJVRnFxanh6ME4zeTExRjg1enZkRGNPZ19FX2Jtb213ek9xZTd4dDdqbHc5UzVHWkdndUlPMmhWbzNfSjRDeFlvUDNHRmYzTjc4cTdQc0FuS0pIUjNJYnNn0gH_AUFVX3lxTFBXZDBsRlpHLV8xRGhWZDE1d1FPYW1TOGljbFh2T2E2WFZmb1IzazF6aU1CX2t5N09vbjFGQktwV1prR0JhUkY3SjhWSmhVTEdkMlhKcUxLNVNqUXR4aXdoQkdPemNVME4tcVRYaTljLUNpU256cGhWVEFQTnUtWHU5VWE5eW9WMi1nZXVSU3BMN3NwaVFqMXNCWk9URkd1QUE2SEZPOGJEakhfQzBIMktiMUMyb3RIVlpNT09FWlczTzhiS1ljZDBMTWNUbWJYcHV0WDVDOGliWkYydVpTakdIMG5sNktFT1JkOTg3dmVrTFo4VklTMk1SY3JYUVRXRQ"
+        "CBMi-gFBVV95cUxQdGVKTlpqUk85dkFVdjhQUTZhdlRXdTk3Wkw4YmxveTNNc0ZuRkdMbVpyazJCcTVGVEZJMUs5Q3EwaHBYY3IxRzZrVlBBbURhdlhkYnE5cG5UU1JfeFAtNjg4ODdQRDFTdExpTVpmdERXSUtJQzdiZDhZWDFjQ3dpSkVIRm5CaS05ZkhrOG90bktPUngzNlZ4ZVZPLVA2U3B2dnJVRnFxanh6ME4zeTExRjg1enZkRGNPZ19FX2Jtb213ek9xZTd4dDdqbHc5UzVHWkdndUlPMmhWbzNfSjRDeFlvUDNHRmYzTjc4cTdQc0FuS0pIUjNJYnNn0gH_AUFVX3lxTFBXZDBsRlpHLV8xRGhWZDE1d1FPYW1TOGljbFh2T2E2WFZmb1IzazF6aU1CX2t5N09vbjFGQktwV1prR0JhUkY3SjhWSmhVTEdkMlhKcUxLNVNqUXR4aXdoQkdPemNVME4tcVRYaTljLUNpU256cGhWVEFQTnUtWHU5VWE5eW9WMi1nZXVSU3BMN3NwaVFqMXNCWk9URkd1QUE2SEZPOGJEakhfQzBIMktiMUMyb3RIVlpNT09FWlczTzhiS1ljZDBMTWNUbWJYcHV0WDVDOGliWkYydVpTakdIMG5sNktFT1JkOTg3dmVrTFo4VklTMk1SY3JYUVRXRQ",
+        "CBMiwwFBVV95cUxORmZ1WUtzM0JLSG1yeGVnSzdxa29LdzdwUzlIOE9Jb3hxS1hwTGFaaUEzRmhmV1hFcm9qUEtMejlNdW9fb1NkMDZJandveC1vRkNJeTlxd3pyY080Z2p4Wi1MOEtxQ0ZEYkdSVzFDUy1DOG5hUUV3YTVuZTRsZ3gtZkhBMFFhYXZLQk8yWkg0eG9Nai1QdU1DZkxIYTVyRV9vLWpKZzh4VlJ4amNoLUNVTlVQMUNiRTBlcU00eDc2ZXY3REE"
       ]
     },
     "et-industry": {
-      "last_fetched": "2026-12-20T16:30:31.527Z",
+      "last_fetched": "2026-12-20T22:59:30.055Z",
       "last_epoch": 1797759259000,
-      "etag": "\"0f343345e71ffcba8af7e0a52f5df5a2c-gzip\"",
-      "last_modified": "Sun, 20 Dec 2026 16:11:19 GMT",
+      "etag": "\"0604ecca301fd040a7bcd39ea6713ff8f-gzip\"",
+      "last_modified": "Sun, 20 Dec 2026 22:39:31 GMT",
       "seen": [
         "https://economictimes.indiatimes.com/industry/telecom/telecom-news/oligarchs-india-responds-after-musks-allegations-of-bias-in-satellite-service-approvals/articleshow/134779423.cms",
         "https://economictimes.indiatimes.com/industry/telecom/telecom-news/ai-native-networks-6g-to-shape-next-phase-of-telecom-global-leaders-say-at-imc-2026/articleshow/134797217.cms",
@@ -631,7 +631,7 @@
       ]
     },
     "moneycontrol-business": {
-      "last_fetched": "2026-12-20T16:30:32.016Z",
+      "last_fetched": "2026-12-20T22:59:30.102Z",
       "last_epoch": 0,
       "etag": null,
       "last_modified": "Mon, 03 Jun 2024 17:36:31 GMT",
