@@ -1,7 +1,7 @@
 {
   "sources": {
     "google-news-industry": {
-      "last_fetched": "2026-12-20T09:55:06.836Z",
+      "last_fetched": "2026-12-20T16:33:37.115Z",
       "last_epoch": 1797705000000,
       "etag": null,
       "last_modified": null,
@@ -309,20 +309,18 @@
       ]
     },
     "gdelt-industry": {
-      "last_fetched": "2026-12-20T09:55:42.628Z",
+      "last_fetched": "2026-12-20T16:34:13.591Z",
       "last_epoch": 0,
       "etag": null,
       "last_modified": null,
       "seen": []
     },
     "google-news-companies": {
-      "last_fetched": "2026-12-20T09:55:44.247Z",
-      "last_epoch": 1797753555000,
+      "last_fetched": "2026-12-20T16:34:15.196Z",
+      "last_epoch": 1797775200000,
       "etag": null,
       "last_modified": null,
       "seen": [
-        "CBMigwJBVV95cUxPZVcxWWZKdlRkMlo4cVVYUFVFTHVaVlFNdHBXcWtMYzBJV1ZVRjhYZWxDS25aNlFMdldhNDVERW10WlBoaFV6TEtKVGlDemJRcUVJMXFON1B2M1hmMF9xRVFpcDFPQjVubjVIV0xjQWxZU2Vzcks0UF9SM1Y1akIyNHRvdWd6d3lkX0FKanUxb3p3Ui1QX0h6YWN1aW9ldFhfcTRJNE1YSkNnSm9DeHU3ZkFidzZJX3FvRXBURERmZWpsMHZPOUNSMGpSalloTm1keXRDYXN6dkR2UG1YN0dUcnM2b1RLNHNDeXdhSnJPXzBsbFlXR29vWUNaZmRuZE9wRUtz0gGIAkFVX3lxTFBoWWZ2QTZ6aXFPdjQ2aWd6a0JlSGQwcDY2YUZzRUNJWDRUV1VIWnA1NDdLeVo3OVVGU3JRZV85MF9FSnlCX24zR0hNUTBTOE5XeWdwUWpLTXR3MWpyVkJ3cjdvYlZMS2t6RHhaaHdlaEFuN2xXUmFxczNpRkhETENoU3dkekRMMkNFQmFWRFNRR1NlTlZrTlYxSGhSNHVzOE82QWNBSXEwT0piQlptcHRteDBsOV8wdmEwZXB4YkU0dUw5bG14X3J5dUpDSDRXbFNzaDNCa3Zld1JIMDAxaWRkS2xjT3BzRkN3V1hPVjFDbXZQaUtPTl80ejlnVHVYMmtNNDRBQWgzQQ",
-        "CBMiQkFVX3lxTFBaaC1jOWFMRTd2Yno1Y0pydDNIVFhPcVJ6UmpxbEVnZUtCTEdYS0ZSNTBhVl9XOGU1YXdmS0cxaU5uQQ",
         "CBMiggFBVV95cUxQMDZWbTBwNWkyWVhQZ2ZpakZZS3UzR2k4MGNtNVBhUm5QSTg3T2t5VXdhZnBUMDV5ZlJSY25DN0RKTUwzcVdta01BZjVEb2x6Wnd5MC12ZGRzQXBpbWZyem5UR2Q4NHA2eFJrNy1LbUtRRWM3OVlpbTBZLWVhT0RQQy13",
         "CBMingJBVV95cUxQZnZtUjBQaU91OXg1MUl4ZDFYdVJQZ0M1UVk2TUhZVGVDeUFieDAyN3dtN1RhVXJoZUJTdWxxNU5KQUNzb2RxMWwxYTF6WXB3eGpuRXJKV19fY1A5MHE3bzBralliLWJnZG5qeFA1RnU1VnRHajFwSmgtbGZkb0JTMkNHUDZvRWtwMi1LUktxUEV0VmlmX1Yzb05YYWNwU1JZc0tRMzUyNzNMdVVvZjhBUDFhYzU5UU1COWxmRnI4dC14cjFQY0ZNaVRNd0RnQW5Va3AwSUdXRFBoUDE4UWNJam41dnZ1YUp5Z0M3ZkI1WXNkdmNGcVZEdzhUS0l1RWVRRk9sdjYzRFFPTDd6bnpaLWUxSkFFMmduU0JhdURR",
         "CBMiswFBVV95cUxNcWc2YlBCaHpSSXZYbGwwTjBTUVNCUExkQVhyNV8xUldQU3g3QXR2dnZlVkFmY00zWnV0bldFY3Ewb3F2VXpwcGJPc1ExOHNqOWY0MWZxYkxoWHBtU19udXk2dEtYVnpGZE5UMmRuZVB4Q1ByQkJKbTRkMDdfUkdQMWlWVi1sTFRSZFg2cTFYUERxd1lhTldXU1Y5STRTZ1hPYldvZ25pZUl6bkFIaGlUY1pXVQ",
@@ -620,14 +618,16 @@
         "CBMi1AFBVV95cUxNa0dlbFl1XzQ3S3hzR2hZblp0WXB1TVYxUVhuNFMwdi1VWmJDOW9fTGJmZ2g2aUt1ejRaZkhZSUpuUERHZ283UmhmMnRaYmktMkRPVjhneGdoRG9vWmpxX2YzbnRrS1VGNVMxRkZmeHl1ai1qellzbHV0M1l0Z2J0VVFxNWFaUHBkWmNJVU05b05TbktGYUdaSzk2cjRvbG1oaFg0YVFaNG1jZkZZcGtfc2Y0czZBVmZLdU1xNkVoMXRSaElmQ3FBSUt2MWdSbHJHSldNWQ",
         "CBMizAFBVV95cUxPMmRqY2thcVRobW5tTXF0T3hsV1pMS2M3RDR6MUU0SmtpYzZMR1NnSkpRaEpPZ01fZGNIX2JHOUVTTmVoQlY3dFdJQmp1MXhsZ2s3Q2I2bzRXWEFVQmRxLTFwVTc4MWZYbUtycTRLUVJ2NklRUVZCSVBxVkJCY3RfVW11WVR0clpRNlM0MXgwZTU1VUVlcjhQTmVtU1hKYThSTFNValkwVGo5WnhuMGdZMmdjWWpCNVNlbzBhWVhZcy02REZDVWd4amhWZ0U",
         "CBMi0wFBVV95cUxNNmF0T3hYTk9DVmRSTDJ4bzNzX3ZIOFI1aHd3aWs5RVBLZGluU3J6WloxcUVGN0ptR3pkTUxOaGFSOThqUlNPenlwckxCXzRzUFptbmFGT2ZXU0Vib0hTZmVkSlB6T0NiT2hEdUlhdjNuSVlWamhXZVBNOXdjMmZ6VkJOdnpHRnFESHVFSzNqUDFKUGZfeVRhenJGSGhrbmp4TU9FbTNrSGFvOTVjcl9CQk51SG0ySHlzVWRsOGVhNGFsZWtGOXZZenpKbFJqWDBCQ0FN0gHgAUFVX3lxTE9pdWZTSFlpWDJvVnVnM05tTHRON2stWHhVQVBLVXc0cjYzRF82THNZNktlNGc2NTZBMjk5RVNjcjNtQkFHNGRQdHo1c05oWXFPQTFTVzBreHVWWGJ4Y291b2U2VXp0NkZ6Z05GbXJIeW9nd3c0REZUTEdrdzc0YjZuVjEzOWQ4MGlWR3BzeWVCSzh5WEY1elFoTE1WR1pWOHRCbjhENThCdVBYcTkyN0pwMmJSQ29WdDc3NV9fS1g5RTd1ZTJuaVNMN09RYkhHOU9OWTFYWU5TNGhmbE54OEZQ",
-        "CBMiuAFBVV95cUxQWDcwbG0zdzhzS21HMG1DQVpfZ1Z2b3VhTzVFT2Q3eTFuOE5HOGxuYm1xdHZZV05JaDJvc0dEYmlfQmQzM1ZBdVJsRE4wYTM5RXlVVzBYcmo2QmVRb3NiM1lUcEJlRUtrR3Z3Q2pnUGxuZXlfNTFzcWRZcWFtTEo5NDFhbHk2T05xOEstTGVKemNGZ21wQXU4OW1hQkFWSFNOTXFkVllaLThUaWtBVW44M2JiaHBncWcx"
+        "CBMiuAFBVV95cUxQWDcwbG0zdzhzS21HMG1DQVpfZ1Z2b3VhTzVFT2Q3eTFuOE5HOGxuYm1xdHZZV05JaDJvc0dEYmlfQmQzM1ZBdVJsRE4wYTM5RXlVVzBYcmo2QmVRb3NiM1lUcEJlRUtrR3Z3Q2pnUGxuZXlfNTFzcWRZcWFtTEo5NDFhbHk2T05xOEstTGVKemNGZ21wQXU4OW1hQkFWSFNOTXFkVllaLThUaWtBVW44M2JiaHBncWcx",
+        "CBMikwFBVV95cUxQX2NyYUxqMEo5aVlfNEN1dHRqQWROMEpKSUJWUjdQaDBvUk9GOW1na18xdU0tSVVYVC16NHVrMTJuaWgyejFiV2lZWXJwa2JvekN1ZU5veXhSbFF4OFhlNHYySDVuaEFVc3p6aFdkWlRvTERKWU95SE9ZQ3dXNkFmUWFWYlM3dDBPNDlocS04bFZ0ekk",
+        "CBMijgFBVV95cUxNS21NbllZSDA2UlZLQVdUVjE0dG5HQXh3ckF0WUZSakNhVThwTkpkdTF2em1Dd0FFcTZlUVA1S2NvUVZxNzBLRjRoSXRaWWhmTkJBQnlVd2lOdVNyYlJwTHZMb252cF9Mdzc3MEUxdzlWQjBPVlZrdGtaYUxmbVE3WWhESUI1R2JGRWN5UVF3"
       ]
     },
     "et-industry": {
-      "last_fetched": "2026-12-20T09:55:44.387Z",
-      "last_epoch": 1797485741000,
-      "etag": "\"09dfd372060ed43036c9c1391deec2313-gzip\"",
-      "last_modified": "Sun, 20 Dec 2026 09:37:14 GMT",
+      "last_fetched": "2026-12-20T16:34:15.239Z",
+      "last_epoch": 1797766862000,
+      "etag": "\"0f343345e71ffcba8af7e0a52f5df5a2c-gzip\"",
+      "last_modified": "Sun, 20 Dec 2026 16:11:19 GMT",
       "seen": [
         "https://economictimes.indiatimes.com/industry/media/entertainment/anymind-group-launches-anycreator-stream-in-india-to-help-creators-monetise-live-audiences/articleshow/134408355.cms",
         "https://economictimes.indiatimes.com/industry/cons-products/fmcg/reliance-consumer-products-quadruples-authorised-capital-to-40000-crore-as-fmcg-business-scales-up/articleshow/134445016.cms",
@@ -733,11 +733,12 @@
         "https://economictimes.indiatimes.com/industry/healthcare/biotech/healthcare/lords-mark-industries-ventures-beyond-human-healthcare-with-lords-vetcare/articleshow/136521292.cms",
         "https://economictimes.indiatimes.com/industry/banking/finance/insure/indias-life-insurance-industry-seen-growing-9-10-in-fy27-as-november-slowdown-weighs-on-outlook-report/articleshow/136582027.cms",
         "https://economictimes.indiatimes.com/industry/media/entertainment/instagram-is-all-about-views-now-what-does-that-mean-for-you-and-how-to-get-more-views/articleshow/136622288.cms",
-        "https://economictimes.indiatimes.com/industry/services/education/the-ceos-toughest-decisions-rarely-come-with-clear-answers-are-you-prepared-to-make-them/articleshow/136810488.cms"
+        "https://economictimes.indiatimes.com/industry/services/education/the-ceos-toughest-decisions-rarely-come-with-clear-answers-are-you-prepared-to-make-them/articleshow/136810488.cms",
+        "https://economictimes.indiatimes.com/industry/indl-goods/svs/chem-/-fertilisers/sadhana-nitro-chem-bags-usd-6-million-contract-from-us-company/articleshow/136895105.cms"
       ]
     },
     "moneycontrol-business": {
-      "last_fetched": "2026-12-20T09:55:44.753Z",
+      "last_fetched": "2026-12-20T16:34:15.334Z",
       "last_epoch": 0,
       "etag": null,
       "last_modified": "Mon, 03 Jun 2024 17:36:31 GMT",
