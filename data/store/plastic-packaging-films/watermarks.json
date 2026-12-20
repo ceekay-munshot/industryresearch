@@ -1,7 +1,7 @@
 {
   "sources": {
     "google-news-industry": {
-      "last_fetched": "2026-12-20T02:50:18.423Z",
+      "last_fetched": "2026-12-20T09:55:45.530Z",
       "last_epoch": 1797509982000,
       "etag": null,
       "last_modified": null,
@@ -32,20 +32,18 @@
       ]
     },
     "gdelt-industry": {
-      "last_fetched": "2026-12-20T02:50:43.113Z",
+      "last_fetched": "2026-12-20T09:56:21.701Z",
       "last_epoch": 0,
       "etag": null,
       "last_modified": null,
       "seen": []
     },
     "google-news-companies": {
-      "last_fetched": "2026-12-19T22:46:45.634Z",
-      "last_epoch": 1797690862000,
+      "last_fetched": "2026-12-20T09:56:22.750Z",
+      "last_epoch": 1797738291000,
       "etag": null,
       "last_modified": null,
       "seen": [
-        "CBMie0FVX3lxTE9aNDZ3Y00yaDlseXliMjMtTzBzU0pSOEZfaFB0SkpoSFJXR3JVWUZRNENrQjh6Y0VWcG5GREYwVHJLOXVrZmFINE1EWEdTMlJmWjc4d1AzMjk4ako2VW0zYVNFZHRtMkF3bW5kNm5hVmNRemlUcXFmVm9fVQ",
-        "CBMiWkFVX3lxTFBINmlpTWVvYldCYS1UZExsWEVYVDZ5bE1fYWNXTjIzSjFValBOT0c0MkhyVE1uekg0cVNIaXgwUFd4VFJLRG1wUkZHNXR0N0EzRUNNMzhvRWszZw",
         "CBMikwFBVV95cUxPVThIN3JMaW9sc1hQMmU1bXh3S2lLMTZ0Umd3TzhWYTdBUWtUd2JBdmxBaTVsdFZLSmN2VDAtNnQzMGRJb2FRdnpsRVpuQXVGemhKdXFYMlg0eE1Zd09USmF3ckFPR05jUlpUSE40alMzY25BdU1INW50S2dpR2k4eFhXMFNJMWgwdU0tTDkzdndfMlE",
         "CBMiYkFVX3lxTE0zV2hnSUpnSUZoRzhQOGNVUkt3ckNCVDhycGdPbHJlLUZud2RSSC1VcndJbWpxaU9GYWZJckttRUZvQUJsa3h4VjJ4My1nYXVOdWRqZ19CbmdLYVRXMXZBdGdn",
         "CBMiZEFVX3lxTE03c040TmU0WGN6SWpFZ2d3THVVRlZ3eUtfZXRjaUJTUDQ5ZEdyd1hfSTUzLTJFV2hJYmhpc2U4NE1VN1J1TjVjRUJEb2hJeW9CaDN0TERoSElVcjJlZExyTl9IamE",
@@ -343,14 +341,16 @@
         "CBMiogFBVV95cUxPTVIwdjVlWkdGZjA1dHJNU2oyaFJrZ3dhUE05bVBZQ0xHbnkyUHBhazZWWVNicU82SlFMd0wwNlk2R1NybTFGQ0lFbFFxaTN6Wm5UbEdfYTAxcTZyalUzWnNsYkQ0WGk3WnNqUWhJd1J5ckw2dXhYNEZiU0pIVEV5X0J3ZVlGR3NkdzhqOEJIcjM2WkR0dlpqZi02SmtvOVhhNGc",
         "CBMitgFBVV95cUxQdlFQeHNsMU1sbzZUNUVmNlQyZ2k1SjlJS3k4YjZRMEszOWtISGI2MDdpQWxmY1ZEMVRYb1ZuUWF4OXR1LW9GS2dmZXZpU3VLTVJKTFVpX1FnNUtaV21ESjBRQWZWRGpqVTlWWFZwYW4tN1Roc0VYdlJNdXloN2NMVnRGVVkzXy1UbmlHd09VQUlEQ3U2Q3d3WW52dHBHTHBfdGx0THRKWW91aXY2UU8zbDBvalR0dw",
         "CBMirgFBVV95cUxNRldLOEpObkJubnF1Q2xyRDVuY2JrdzJqdU44VzJKaTVJZVJmWDVkWnlRcDBCOGk0YTdGa0N2UncyUFZHNFNSZWhsRHVSczhDc0swSTdyMG8yVmw2WWxici1yOTF2X1I1RlY4bEMzVW5wSExxcHZFbm5zMnNXak5JNkNvYTBrVUFET0lOLVh1MEJZenFENFB0Ukw3VlRXd3NJeUl0SWtURDdiZzVWaEE",
-        "CBMiwgFBVV95cUxNVjdKclI2eTQ4OVh0U3lvNFZCSFJnaXhqN0JxQ1dvUjlUSERldUs5ZVpxSERNZWN5YTlqVmV3NG5vLWluenVfdjdTZ1F2dDhGblhUMm4yM0JXWDM5SnFLWGVZVTN1U19MS1lYcWZ1STBJNzd1bkpwU3lCckhIMlNfWi1UTnBCWGdVREZIV19FSnFlc2RJc2EyYnV3eUszOTZFa1JObDhWX2ppWHBodjRVTmRBUGE4QlJWM2FqckhEbUdHQQ"
+        "CBMiwgFBVV95cUxNVjdKclI2eTQ4OVh0U3lvNFZCSFJnaXhqN0JxQ1dvUjlUSERldUs5ZVpxSERNZWN5YTlqVmV3NG5vLWluenVfdjdTZ1F2dDhGblhUMm4yM0JXWDM5SnFLWGVZVTN1U19MS1lYcWZ1STBJNzd1bkpwU3lCckhIMlNfWi1UTnBCWGdVREZIV19FSnFlc2RJc2EyYnV3eUszOTZFa1JObDhWX2ppWHBodjRVTmRBUGE4QlJWM2FqckhEbUdHQQ",
+        "CBMiZkFVX3lxTE9nUlFrV0RzVC1nenB4Zk1td2RUR2lKSVp3aUJic0JITzFUVkxzQXd1by1ITXoza1RvbnJyX3hMZlQ5M250dzFsN0VOTi0yVjM2VWIxS21xcWpaQ1FEWS1QNGZsSExoUQ",
+        "CBMipAFBVV95cUxOQTI3cFpIUldVcW9Mb3lIeDFBRElubnJ4X25BMHVBMFB3VklLM1Jkd0ZvaHdFZ3NVYlRJeF9PUjRCeUhjY0Y0XzlRbVJaNTBlNVVCdXBPVnJCQ3hnbjRKS0dCTEptR3dVRGxHQUI2US1yaUppNlFsX2o4NUhlQV9hSEpNTVk4R1pGVUdCSGJ5ZkhfU1NBZVZfaW5qbEIxSkVtX3JDRA"
       ]
     },
     "et-industry": {
-      "last_fetched": "2026-12-19T22:46:45.665Z",
+      "last_fetched": "2026-12-20T09:56:22.884Z",
       "last_epoch": 1797619533000,
-      "etag": "\"022e3da686b3bc52ebc9bd93fb6af1247-gzip\"",
-      "last_modified": "Sat, 19 Dec 2026 22:34:16 GMT",
+      "etag": "\"09dfd372060ed43036c9c1391deec2313-gzip\"",
+      "last_modified": "Sun, 20 Dec 2026 09:37:14 GMT",
       "seen": [
         "https://economictimes.indiatimes.com/industry/banking/finance/insure/jobs-in-line-as-irdai-commission-caps-force-insurance-brokers-to-rethink-models/articleshow/134573767.cms",
         "https://economictimes.indiatimes.com/industry/healthcare/biotech/pharmaceuticals/maharashtra-fda-cancels-cipla-warehouse-licences-over-drug-violations/articleshow/134641214.cms",
@@ -380,14 +380,14 @@
       ]
     },
     "moneycontrol-business": {
-      "last_fetched": "2026-12-19T22:46:45.691Z",
+      "last_fetched": "2026-12-20T09:56:22.988Z",
       "last_epoch": 0,
       "etag": null,
       "last_modified": "Mon, 03 Jun 2024 17:36:31 GMT",
       "seen": []
     },
     "pib-releases": {
-      "last_fetched": "2026-12-19T02:57:53.703Z",
+      "last_fetched": "2026-12-20T09:56:23.627Z",
       "last_epoch": 0,
       "etag": null,
       "last_modified": null,

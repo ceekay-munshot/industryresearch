@@ -1,26 +1,25 @@
 {
   "sources": {
     "google-news-industry": {
-      "last_fetched": "2026-12-20T02:50:43.332Z",
+      "last_fetched": "2026-12-20T09:56:23.766Z",
       "last_epoch": 0,
       "etag": null,
       "last_modified": null,
       "seen": []
     },
     "gdelt-industry": {
-      "last_fetched": "2026-12-20T02:51:08.831Z",
+      "last_fetched": "2026-12-20T09:56:56.736Z",
       "last_epoch": 0,
       "etag": null,
       "last_modified": null,
       "seen": []
     },
     "google-news-companies": {
-      "last_fetched": "2026-12-19T22:46:47.665Z",
-      "last_epoch": 1797690862000,
+      "last_fetched": "2026-12-20T09:56:57.045Z",
+      "last_epoch": 1797753555000,
       "etag": null,
       "last_modified": null,
       "seen": [
-        "CBMisAFBVV95cUxOaURzcC1GeTItZHZ6bGk2NEQySWNNRmVPd3Z5NXJPZTNvR2tlUFhlOGl5M0dLMzdJR0lCak54aEoxWUZRcnJ4c21nMjdQbFBoVlE4Nm9VdXY1cWFUWXVFR25MX3lxQjc3c1RQWkpnQlNsRjBwU3hWeVRaQlo3VUlPcTZkeUd4SVhrSnoyTHRVMXdDNzk5a1E2UGpoWVNuSTlMQ2t2bkRFdkN2WnNBME0yUg",
         "CBMiuAFBVV95cUxNYldzSjJwbS0tenc5eVkxZmplQ2tFeWVQczEwQjlSRExxOG5MV2lJTkhmdGJUVTRmTUZlNFFiaFZBbUg3Q0lIX3VnZ3ZEU2xqMzJDTDlkdmV3V1FubW5YRDhZQkZKc1VTOUF3QzNBeTh5M3dwRlI4T3NVVFRXN2YyUWVEd3VHcHlzbkFKMER5ZjEtNW5hVl8xSm5LNDBGNE5PWGlTYUEyV2diQW5ILXduZnZMRmZoQTlz",
         "CBMiwwFBVV95cUxQdjQ4Q21DcVBsSThJSE8xc1pOS3RaeXpUWnM0eHQ5ZGZYVU1kNERYdjNmOVhxckNjX3EwdjFocnpFeEtJSlU2WDZmLWJ3WkZHUTVOQzlBUkZqQ2VpNnNLdDZTd3p3UERQLXhqTk9xTVVKY3dQcmNPMzNuQjRNYjd0bVdvUEdkT0pXMnFxd2c5MWxoeXRPU1BWZ1Fnd3l6ckJiQjJHSk1BWGdPT1FxTzk4aW5pT1RtRHRoTUw3UlVxMzlibVHSAcgBQVVfeXFMTmdHVTJDRVdJOFZzWmZqNnNHVWx5RmdOeDVMRDB1M010MHJoYWlBTjUybndVR09WeTgyc2lSS3NHTk0yUktpLUY5M1d1V2VEM0hvNU5mOHctNldNOVY1TVhodHctNjkxR0ZoN2tsMUdrNkJJZ1U0RzZodkk0ZlUxbDFRY0pUWmhSSXQxTlo5RnB5bDdtN0hjT0w1UTVDNld2VUo3RHRRQnZjTU1TRHpfUXhPaW8xZDdUY0ctakJmWVJfUWpvR25PTC0",
         "CBMiZ0FVX3lxTE5HOXpCb3hMQ1FndGVGQThjYWVzZExra2x3S0NHRm5zWkx3YWVUNEdvQllaNlk4VTREUU5BVmNEMjQyV1JJYUZndDJTanpleU1wLTVkMGw2aEk1X1Y0dlNRYjVERklLdEE",
@@ -319,14 +318,15 @@
         "CBMihgFBVV95cUxQWjlQcVg3UkdiYVcwSHgzRE50R2ZKbkVFVTRycE1PTmRxVWtkQVR6STJmWlVfZndBTFZ1anQyTU1rXzBkYXRjQ3J4clBmVG5rWnpiVnR4NWpnYjJrZmNVb0xSaHgtYkIyUkFBQ3pJQnF3bkpTNEpjQ0V0SGpkS2RPNFdZbGFVQQ",
         "CBMifkFVX3lxTE9JdTZOYy1FR3RUc3IwamxiSktYbGtnY01oX0l6QnBFLU45RG5PQ3JOTGt2YnQ0R19uOXUyQkY4cnJ2VnBkVFk3ZEhMcGNZS1huR3FvVXZYSmtkM1N4SXYybzZnSnQ4SS1ZLVpCME1hOXNXTkdKdGliMUpxM2NmUQ",
         "CBMirgFBVV95cUxNRldLOEpObkJubnF1Q2xyRDVuY2JrdzJqdU44VzJKaTVJZVJmWDVkWnlRcDBCOGk0YTdGa0N2UncyUFZHNFNSZWhsRHVSczhDc0swSTdyMG8yVmw2WWxici1yOTF2X1I1RlY4bEMzVW5wSExxcHZFbm5zMnNXak5JNkNvYTBrVUFET0lOLVh1MEJZenFENFB0Ukw3VlRXd3NJeUl0SWtURDdiZzVWaEE",
-        "CBMiwgFBVV95cUxNVjdKclI2eTQ4OVh0U3lvNFZCSFJnaXhqN0JxQ1dvUjlUSERldUs5ZVpxSERNZWN5YTlqVmV3NG5vLWluenVfdjdTZ1F2dDhGblhUMm4yM0JXWDM5SnFLWGVZVTN1U19MS1lYcWZ1STBJNzd1bkpwU3lCckhIMlNfWi1UTnBCWGdVREZIV19FSnFlc2RJc2EyYnV3eUszOTZFa1JObDhWX2ppWHBodjRVTmRBUGE4QlJWM2FqckhEbUdHQQ"
+        "CBMiwgFBVV95cUxNVjdKclI2eTQ4OVh0U3lvNFZCSFJnaXhqN0JxQ1dvUjlUSERldUs5ZVpxSERNZWN5YTlqVmV3NG5vLWluenVfdjdTZ1F2dDhGblhUMm4yM0JXWDM5SnFLWGVZVTN1U19MS1lYcWZ1STBJNzd1bkpwU3lCckhIMlNfWi1UTnBCWGdVREZIV19FSnFlc2RJc2EyYnV3eUszOTZFa1JObDhWX2ppWHBodjRVTmRBUGE4QlJWM2FqckhEbUdHQQ",
+        "CBMiuAFBVV95cUxQWDcwbG0zdzhzS21HMG1DQVpfZ1Z2b3VhTzVFT2Q3eTFuOE5HOGxuYm1xdHZZV05JaDJvc0dEYmlfQmQzM1ZBdVJsRE4wYTM5RXlVVzBYcmo2QmVRb3NiM1lUcEJlRUtrR3Z3Q2pnUGxuZXlfNTFzcWRZcWFtTEo5NDFhbHk2T05xOEstTGVKemNGZ21wQXU4OW1hQkFWSFNOTXFkVllaLThUaWtBVW44M2JiaHBncWcx"
       ]
     },
     "et-industry": {
-      "last_fetched": "2026-12-19T22:46:47.681Z",
+      "last_fetched": "2026-12-20T09:56:57.178Z",
       "last_epoch": 1797619533000,
-      "etag": "\"022e3da686b3bc52ebc9bd93fb6af1247-gzip\"",
-      "last_modified": "Sat, 19 Dec 2026 22:34:16 GMT",
+      "etag": "\"09dfd372060ed43036c9c1391deec2313-gzip\"",
+      "last_modified": "Sun, 20 Dec 2026 09:37:14 GMT",
       "seen": [
         "https://economictimes.indiatimes.com/industry/healthcare/biotech/pharmaceuticals/rs-78400-vs-rs-7750-medicine-novartis-eli-lilly-oppose-bid-to-cut-breast-cancer-drug-prices-in-india/articleshow/134500531.cms",
         "https://economictimes.indiatimes.com/industry/renewables/easemytrips-emtev-rolls-out-electric-buses-in-bhopal-targets-5000-units-annually-in-5-years/articleshow/134487054.cms",
@@ -494,14 +494,14 @@
       ]
     },
     "moneycontrol-business": {
-      "last_fetched": "2026-12-19T22:46:47.698Z",
+      "last_fetched": "2026-12-20T09:56:57.323Z",
       "last_epoch": 0,
       "etag": null,
       "last_modified": "Mon, 03 Jun 2024 17:36:31 GMT",
       "seen": []
     },
     "pib-releases": {
-      "last_fetched": "2026-12-19T02:57:53.725Z",
+      "last_fetched": "2026-12-20T09:56:57.943Z",
       "last_epoch": 0,
       "etag": null,
       "last_modified": null,

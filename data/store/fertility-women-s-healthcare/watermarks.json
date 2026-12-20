@@ -1,26 +1,25 @@
 {
   "sources": {
     "google-news-industry": {
-      "last_fetched": "2026-12-20T02:46:42.670Z",
+      "last_fetched": "2026-12-20T09:52:05.450Z",
       "last_epoch": 0,
       "etag": null,
       "last_modified": null,
       "seen": []
     },
     "gdelt-industry": {
-      "last_fetched": "2026-12-20T02:47:11.980Z",
+      "last_fetched": "2026-12-20T09:52:30.317Z",
       "last_epoch": 0,
       "etag": null,
       "last_modified": null,
       "seen": []
     },
     "google-news-companies": {
-      "last_fetched": "2026-12-19T22:42:50.190Z",
-      "last_epoch": 1797703235000,
+      "last_fetched": "2026-12-20T09:52:31.668Z",
+      "last_epoch": 1797734801000,
       "etag": null,
       "last_modified": null,
       "seen": [
-        "CBMiggFBVV95cUxNbHZpTVJHYkJCRmlQbFlFaWx4d0pscENoVldyZVBZa0hOcXJZOHd0b1RtTi1xUm1kem92aS1SNWpkSnlLb19KUEM0QnIwZ2R0eV9oOWhxQk5vM080LTVnN2N6M3ZrNFhTZ2pJeDRYNHdqOXBCNmR2UV9IWnB0SklHckJB",
         "CBMilAFBVV95cUxQV0NVekZkV0dQQl80SmZPLTloLXljeDk1WVJxeFZRSU9SMlNpUm9yWHRud0RIMTdfZXY1Q2Eyc3RCM1J1U3l4OVNXdmZpenlNMDNkbk4wOFplckFCVXZCX2l4RDZ3dGVoUkhGTHNtelJMYTl1U1d2dzBtMWJsSFIxd2JJN281WGF1YV9JU0tQeTUtcnFm",
         "CBMi7AFBVV95cUxQUXFMMHVVaXVsUEVzM21KY0tNV3pEaWZSYlk0VVVQMDAwQUZKcWtvbXYwYzk0VU5EUGh6UktVWXc2cmJDclRqejMzUjNQaFR3S3RnSFExemRybDh4Z1pYazZqYnNsWDk4RnZ0Y3lyRFVWemVfWUZPMUE1WkNQZFdlTTVFQ1FwUVhtT3ZWbkNaSEo3N0U0bGN6NVBjNGI0MVZPTEozQWRnMEVnZGNLdVBYdDJVVEhoWkJrVXAxd3QwUnFHcHhyNEFON2M2VDNlMnFkOWVTRTZ0UE04SVpsTlZFMGVQNlhpekp0TVRVSw",
         "CBMiyAFBVV95cUxPOW04S0paZWc2Mlk2VHVxaUdwM2lSNEQ4YnNyaDFZV21TWDBDTmsxRzBsbmkydlRtWlZkMFhYYVhubzFfYTdDeUFQYjVVdUJrZHdQTDdWUmlXNHktX0RHeG9fVTA2aDJ2bjBnTGdpMXFKc2JrWVZMNTNkWWhpS0pCWGVMYW5zWFRlWjhtRk5RUW0zWE5FemdfdHVtcnVXZWIzMFdFblU5M1FxR0czSTA3V1RqVXR6UEdRcnFoSndxdDVnaV9TM3M5dQ",
@@ -319,16 +318,16 @@
         "CBMid0FVX3lxTE5KTmRyYk1jd3NuZUhPZWx2bzNORURxM2R4c2w3dC1DYWdLYVlIaDd4N0NKSHJwSy1pQ3N2ODVwNXRmWWxkQXNTR2VnM2lTcDlRY3otLVhhMlVMNnVsYlRPaVc3bWswZnZWanEyOTdpS056MEZucVA0",
         "CBMikwJBVV95cUxQTmxRT2UxeGRNTXR1bHU2TTNDWFVzOUxndF9odW8xMHhUU1ZHODUzdHFTOERDYWtpRHFXNDVpX1k1SEFGRmFBMFF5bnpWMUt6X1h2cXFDalBBUmtDa19WdXVGX3h2UUU4NTdFdkQwT3pERXMzZXBySU1SWERSUktTeFRqdy1LM1VGS1ZNbndWRnZwNkZjbUJBeE1XVkd6WUs1ck1UUVd5b0VETjkzMjFFdGZSV2NiRmdtMV9PSDlSUmZYd2NnXzFNd2FvVm1yWW5pN1ZraFNrSTJKZTVjU1Bhc281QW8xQW9NVk1BdXg2c1BrVFlqSnozaENEY1U2dzBpdU9EOU9rZDFCQWtVRmhMNnBXaw",
         "CBMioAFBVV95cUxPaF9pc2h2MDA5RzZ0VXl0dW1IbERqS2c2eThfc0hQNnRYY3F2LWZ6OE53aXF5QTBUR0xOMVJpR0lmYlN2NFVPOG80STMtazlnU2s2ZzFOZDhKTFNBcmRwUWVFNXRlZG4yODBqOERIV3YzSTRlUHJ3RVEtZHVWVGxTT1N0V29KLTh6UUl4TDlUVGdvYTFUbVM5TGxsRWNLcGZp",
-        "CBMigwFBVV95cUxOUE5QMzBudzhlbWZScjg4Z2RTNEdpc3FkWktaRmFCbUNtdElqc0lFbVk4djlXazRlZ0p4bVo3QkdweXJ2d2M5blEtSFExZkNZdFI0OG15WldNYmtDemQ0UzdzRnlWLUl4TndvUDBsY3lPbUk4aVZaZExtRnc4bnRmMEtRYw"
+        "CBMigwFBVV95cUxOUE5QMzBudzhlbWZScjg4Z2RTNEdpc3FkWktaRmFCbUNtdElqc0lFbVk4djlXazRlZ0p4bVo3QkdweXJ2d2M5blEtSFExZkNZdFI0OG15WldNYmtDemQ0UzdzRnlWLUl4TndvUDBsY3lPbUk4aVZaZExtRnc4bnRmMEtRYw",
+        "CBMi-gFBVV95cUxQdGVKTlpqUk85dkFVdjhQUTZhdlRXdTk3Wkw4YmxveTNNc0ZuRkdMbVpyazJCcTVGVEZJMUs5Q3EwaHBYY3IxRzZrVlBBbURhdlhkYnE5cG5UU1JfeFAtNjg4ODdQRDFTdExpTVpmdERXSUtJQzdiZDhZWDFjQ3dpSkVIRm5CaS05ZkhrOG90bktPUngzNlZ4ZVZPLVA2U3B2dnJVRnFxanh6ME4zeTExRjg1enZkRGNPZ19FX2Jtb213ek9xZTd4dDdqbHc5UzVHWkdndUlPMmhWbzNfSjRDeFlvUDNHRmYzTjc4cTdQc0FuS0pIUjNJYnNn0gH_AUFVX3lxTFBXZDBsRlpHLV8xRGhWZDE1d1FPYW1TOGljbFh2T2E2WFZmb1IzazF6aU1CX2t5N09vbjFGQktwV1prR0JhUkY3SjhWSmhVTEdkMlhKcUxLNVNqUXR4aXdoQkdPemNVME4tcVRYaTljLUNpU256cGhWVEFQTnUtWHU5VWE5eW9WMi1nZXVSU3BMN3NwaVFqMXNCWk9URkd1QUE2SEZPOGJEakhfQzBIMktiMUMyb3RIVlpNT09FWlczTzhiS1ljZDBMTWNUbWJYcHV0WDVDOGliWkYydVpTakdIMG5sNktFT1JkOTg3dmVrTFo4VklTMk1SY3JYUVRXRQ"
       ]
     },
     "et-industry": {
-      "last_fetched": "2026-12-19T22:42:50.230Z",
-      "last_epoch": 1797493709000,
-      "etag": "\"022e3da686b3bc52ebc9bd93fb6af1247-gzip\"",
-      "last_modified": "Sat, 19 Dec 2026 22:34:16 GMT",
+      "last_fetched": "2026-12-20T09:52:31.768Z",
+      "last_epoch": 1797759259000,
+      "etag": "\"09dfd372060ed43036c9c1391deec2313-gzip\"",
+      "last_modified": "Sun, 20 Dec 2026 09:37:14 GMT",
       "seen": [
-        "https://economictimes.indiatimes.com/industry/transportation/railways/railways-targets-11-trains-with-40-hour-journeys-passengers-may-soon-see-a-big-change-in-how-coaches-are-cleaned-en-route/articleshow/134781222.cms",
         "https://economictimes.indiatimes.com/industry/telecom/telecom-news/oligarchs-india-responds-after-musks-allegations-of-bias-in-satellite-service-approvals/articleshow/134779423.cms",
         "https://economictimes.indiatimes.com/industry/telecom/telecom-news/ai-native-networks-6g-to-shape-next-phase-of-telecom-global-leaders-say-at-imc-2026/articleshow/134797217.cms",
         "https://economictimes.indiatimes.com/industry/telecom/telecom-news/ai-native-networks-6g-to-shape-next-phase-of-telecom-global-leaders-say-at-imc-2026/articleshow/134796979.cms",
@@ -627,18 +626,19 @@
         "https://economictimes.indiatimes.com/industry/services/property-/-cstruction/gcc-boom-and-disciplined-supply-power-bengalurus-next-real-estate-wave-say-industry-leaders/articleshow/136780435.cms",
         "https://economictimes.indiatimes.com/industry/indl-goods/svs/metals-mining/india-will-buy-most-of-their-coal-from-us-trump/articleshow/136774685.cms",
         "https://economictimes.indiatimes.com/industry/healthcare/biotech/pharmaceuticals/zydus-lifesciences-receives-usfda-eir-for-ahmedabad-plant/articleshow/136813546.cms",
-        "https://economictimes.indiatimes.com/industry/transportation/railways/new-vande-bharat-to-the-crown-of-india-jammu-srinagar-gets-a-third-train-today-as-railways-adds-more-options-for-kashmir-bound-passengers/slideshow/136812441.cms"
+        "https://economictimes.indiatimes.com/industry/transportation/railways/new-vande-bharat-to-the-crown-of-india-jammu-srinagar-gets-a-third-train-today-as-railways-adds-more-options-for-kashmir-bound-passengers/slideshow/136812441.cms",
+        "https://economictimes.indiatimes.com/industry/renewables/ownership-concerns-major-hurdle-for-faster-ev-adoption-honda-cars-india/articleshow/136893093.cms"
       ]
     },
     "moneycontrol-business": {
-      "last_fetched": "2026-12-19T22:42:50.263Z",
+      "last_fetched": "2026-12-20T09:52:31.863Z",
       "last_epoch": 0,
       "etag": null,
       "last_modified": "Mon, 03 Jun 2024 17:36:31 GMT",
       "seen": []
     },
     "pib-releases": {
-      "last_fetched": "2026-12-19T02:57:53.423Z",
+      "last_fetched": "2026-12-20T09:52:32.503Z",
       "last_epoch": 0,
       "etag": null,
       "last_modified": null,

@@ -1,7 +1,7 @@
 {
   "sources": {
     "google-news-industry": {
-      "last_fetched": "2026-12-20T02:52:21.490Z",
+      "last_fetched": "2026-12-20T09:57:55.482Z",
       "last_epoch": 1797731384000,
       "etag": null,
       "last_modified": null,
@@ -309,20 +309,18 @@
       ]
     },
     "gdelt-industry": {
-      "last_fetched": "2026-12-20T02:52:45.084Z",
+      "last_fetched": "2026-12-20T09:58:28.582Z",
       "last_epoch": 0,
       "etag": null,
       "last_modified": null,
       "seen": []
     },
     "google-news-companies": {
-      "last_fetched": "2026-12-19T22:46:58.720Z",
-      "last_epoch": 1797675703000,
+      "last_fetched": "2026-12-20T09:58:29.588Z",
+      "last_epoch": 1797749940000,
       "etag": null,
       "last_modified": null,
       "seen": [
-        "CBMilAFBVV95cUxQUGlGeHAtTGYyZldMdVFzWWJtX2Q3d2g4YWMzTGlnWTF3Y094UlpRa0hvMUswU3QyTmhkN0pGYXl0TFdkQmVEeVVGZndUWXpHM1N4MHllaTF2V29lVzZaZ0ROQ0ZzTzViYzkxQllQVXlXZ3E1eEJrSG9ZTGk3QVVPb2xXSkphX1dybTN0am9uWF8tVHRC",
-        "CBMi8gFBVV95cUxNbnB1aHJfWFNoT2RmeW1qeU9qSk83S0Y1ZDhNQm1CZk9iNlpwZDRRY0RsYnBMOG5VeFRmRWtXTVpTR2FlR2phbll3dHNaRk9oSHJPcTFXSGI5dS1RTlQ2VEdPNGJ0R0NuaGlKMFpvcnYzUk9lSmRmNzItUUNoLVRwUVRzaEdwVUhWenJNQUVmTm52b3lKcEJ6NksxTzZlOUN1Y21SVnd4MnRuc2VPS0VobURFandIVFpiSlFrSVdxUVVzNEluT3ItVFhXX0gxSWtIR1N4YWlQOXlQWTVQOHp4VVItS0tKT3R4WUhEcUVRdjF6dw",
         "CBMijAFBVV95cUxOTnFKQWg2bkpxZ2VPWlNTa0lhaEQ4SmxXMUVMNUd0SUVUSG9hdW11dWFGczZIQWpiY2ZmZlQ5SEo3blRtWnFBMGFyUW9CVTU2UmhSbFIwXy1sT29fQ2hWZXF2Q3Y4WmlTRDZGTXBoLUZnOFR0TnJodUtKMnJWMlhqbEk3TVVwM0VDOFZxUA",
         "CBMilgFBVV95cUxNeDcxRkRNZldmbG93RUFwazdqM05LMzdGQ3JSdU5OM2lCZGdwc194TUJkSlc3OEJWNDNmUmFFcmxYWmpfQVJaYWZ1dUFBOGVkczdQQ1JPdEtVU3YyYllWVG40YThSdWMtWU9GTFZDR2dIRnA3dk0wZUJUbG9OZ1NXR2NiTHBKQkZGZXBxc0o3ZlN2TVBrQUE",
         "CBMiswFBVV95cUxNcC12NWVSQTFHODNaM3FGRjlucXAwaEgwbURDRmNPSGxkc0pSSVU1YjZYVzQxcDhEcWdjRUV1MHNEczAxdkVhZXlUVFR2Ym5DeDl1UndGU09sVmhUbjN6YVZndWFLU1N5R2U2bjk2dEs3UDNiZjNSOFN4azdBc01pT3dfVzFSa2c0d0EzdUpKV1pObHhjaDZ6c2JLb3JnMUtXRzE5ckpjMHZobFNkRlJHN3R6OA",
@@ -620,14 +618,16 @@
         "CBMijAFBVV95cUxQbUZGdEJjaGg1STR2WDdnSUhhOURUZG5mTXRienNrM0wxUzIxVm9tNWI4UEVhaFZiakFseXlIR21mY21IOFplZ1A2eTMyUWFvOHA3dlVTam5jRlNtR3dJTVJJUzI5NE1yaEV6MjdaRmlobUF0bGttLVF3Rk5aT0E0NmNKNVNqZDVyTE1lQg",
         "CBMiqAFBVV95cUxNYWhzc2ZxaS1hNnl4ZU40aFZHLUlzek1sbXdUcy1VUzB2UldKLXBRdjNhWXdnaGEzMG9TYTYtOGc3bmJvN1R1dnZZWkQyRUIxS1NIZFR0bTB0M1ZtdXNseDM2c1RUNHJobDl4S2JTRDJkVkQ0VGZQMFNZTzQ1alFrOFIzUU45UlpVOGFFVUkxczMzWU4xVHI1dUpyQlQyQUtwNFZOTUh4RknSAa4BQVVfeXFMUDNIVDlmMzAzZmo0WHNISWRXeEpmcVdmbGhabVFSTjA4eFlEeTEwVEd0UkFIRzRPMFptcEZCdFg2bzloRzJtQ01nT2pwZWowc2FrbFdZUjZJTkZ5YWpTZnoyWUJ2ejFGVm8xWmNkeTktWjRFXzBBYmlNQllkcHdoQTFwdmt4RndvUG5uSklOMHhLSm9ZYVFFQ2pDTUw2eHlQU0FpNjExWTJnSUpOSkJn",
         "CBMi3gFBVV95cUxNRXg4Y1BrLThkVmpLbTFoamNHTFNfVXZtb1pNNDg4MWVuNnVUbHZFM1hMWDFLTnNHMmhUSGNhaVkzaTFmS2d6aUd3WFV1dEJTc3dLb09uaXlvLUp5alBiOHNDTUF2SkJFT21FbEZST1pQV1pvbFY2c01mTXV1Ynl6VmM1Ml9XWU5KeTE3SW9XZ3RJRWhMc3hoSjgxU3FsNWxjWE45WHVxZ0Jwb1IzR25uR2kzTVRXYV9mMkdiMFZFQjRyQlhEVURxYmdtTWU3ZTA3QkJxWm43TVZiRkdnaVE",
-        "CBMibEFVX3lxTFA5eDJBRk5VdnBza1dJS2VDVWlXNkh5Z0JIY0ZWQ0ZjRHpSWG9QQmJHd2loc1B6Z2dTVTJnbDFGdENZMXBlRGhSWVk4b2VieHFILW5aY3NQNUZMOFRNbXYxWjdKS2wzcm05cXY5cA"
+        "CBMibEFVX3lxTFA5eDJBRk5VdnBza1dJS2VDVWlXNkh5Z0JIY0ZWQ0ZjRHpSWG9QQmJHd2loc1B6Z2dTVTJnbDFGdENZMXBlRGhSWVk4b2VieHFILW5aY3NQNUZMOFRNbXYxWjdKS2wzcm05cXY5cA",
+        "CBMic0FVX3lxTFBqS1ppOTVHT0tKTjZmX3c4S0RNTWtHdm1vT0hubHBNUlUxV1U2T2lFNjlYcWUtb0RmelNSMjRIanBMaWl6RE1tX3hyZXV1N1lDX3BqcHkwWUxjZWFMcEEwSDR2SDhXZjZQZ1prMnVnVHozTzA",
+        "CBMizwFBVV95cUxQUHRyTzVoZmF4XzF4LUZOMlNiVFBCQi1mUmhveFdOVGREZGhUTTdXaW9FQVlTMEtxZnZGX0wtMk4xVVREN2Y4NDVaTFMzNHhsbERvMlN3UHFUTlExbU1tbVM1YXpfbkItczBNTEdGakMtNk00S3ZaZkRDOThRVXNpWWRHTXRNeUE2c3IwUXAwck5wb3hCVXhDWmdkc2xtdGFQcVpSNGdsaGNsVEdDd3JBRW5aLVBhRkU3VXpXcUM1cEdiNWVydjFmd2YtTjREUjA"
       ]
     },
     "et-industry": {
-      "last_fetched": "2026-12-19T22:46:58.741Z",
+      "last_fetched": "2026-12-20T09:58:29.658Z",
       "last_epoch": 1797587305000,
-      "etag": "\"022e3da686b3bc52ebc9bd93fb6af1247-gzip\"",
-      "last_modified": "Sat, 19 Dec 2026 22:34:16 GMT",
+      "etag": "\"09dfd372060ed43036c9c1391deec2313-gzip\"",
+      "last_modified": "Sun, 20 Dec 2026 09:37:14 GMT",
       "seen": [
         "https://economictimes.indiatimes.com/industry/renewables/audi-india-mulling-local-production-of-electric-car-aims-to-double-market-share-in-3-5-years/articleshow/134869142.cms",
         "https://economictimes.indiatimes.com/industry/cons-products/food/andhra-factory-makes-3-million-tea-bags-daily-for-global-giants-walmart-aldi-and-carrefour/articleshow/134859981.cms",
@@ -764,7 +764,7 @@
       ]
     },
     "moneycontrol-business": {
-      "last_fetched": "2026-12-19T22:46:58.779Z",
+      "last_fetched": "2026-12-20T09:58:30.034Z",
       "last_epoch": 1713863838000,
       "etag": null,
       "last_modified": "Mon, 03 Jun 2024 17:36:31 GMT",
@@ -773,7 +773,7 @@
       ]
     },
     "pib-releases": {
-      "last_fetched": "2026-12-19T02:57:53.800Z",
+      "last_fetched": "2026-12-20T09:58:30.376Z",
       "last_epoch": 0,
       "etag": null,
       "last_modified": null,
