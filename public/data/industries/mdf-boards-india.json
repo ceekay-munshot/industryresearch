@@ -1,32 +1,33 @@
 {
   "meta": {
     "slug": "mdf-boards-india",
-    "name": "MDF Boards",
+    "name": "MDF Boards (Medium Density Fibreboard)",
     "aliases": [
+      "MDF",
+      "Medium Density Fiberboard",
       "Medium Density Fibreboard",
-      "MDF Panels",
-      "Engineered Wood Panels - MDF"
+      "Wood Panel Industry (MDF segment)"
     ],
-    "definition": "Medium Density Fibreboard (MDF) is an engineered wood panel made by breaking down wood fibres (plantation timber, agro-residues) and combining them with resin binders under heat and pressure, used mainly in furniture, modular kitchens/wardrobes, interior paneling and construction applications as a substitute for plywood and solid wood.",
+    "definition": "Medium Density Fibreboard (MDF) is an engineered wood panel made by breaking down hardwood or softwood residuals into fine wood fibres, combining them with wax and urea/melamine-formaldehyde resin binders, and pressing the mat under heat and pressure into a dense, smooth, homogeneous board. In India, MDF is used mainly in modular furniture, kitchens and wardrobes, interior doors, wall panelling and flooring, and is increasingly substituting for low and mid-grade plywood.",
     "is_manufacturing": true,
-    "generated_at": "2026-12-14",
+    "generated_at": "2026-12-21",
     "mock": false,
     "query": "MDF boards, India",
-    "updated_at": "2026-12-20",
+    "updated_at": "2026-12-21",
     "coverage": {
       "sections": {
         "size": {
-          "sources": 51,
+          "sources": 55,
           "confidence": 1,
           "as_of": "2026-01-01"
         },
         "segments": {
-          "sources": 60,
+          "sources": 65,
           "confidence": 1,
           "as_of": "2026-01-01"
         },
         "growth_drivers": {
-          "sources": 57,
+          "sources": 62,
           "confidence": 1,
           "as_of": "2026-01-01"
         },
@@ -46,84 +47,107 @@
           "as_of": "2026-01-01"
         },
         "channels": {
-          "sources": 25,
+          "sources": 27,
           "confidence": 1,
           "as_of": "2026-01-01"
         },
         "players": {
-          "sources": 65,
+          "sources": 69,
           "confidence": 1,
           "as_of": "2026-01-01"
         },
         "margins": {
-          "sources": 33,
+          "sources": 34,
           "confidence": 1,
           "as_of": "2026-01-01"
         },
         "quant": {
-          "sources": 51,
+          "sources": 55,
           "confidence": 1,
-          "as_of": "2026-01-01"
+          "as_of": "2025-01-01"
         },
         "other": {
-          "sources": 66,
+          "sources": 71,
           "confidence": 1,
           "as_of": null
-        },
-        "news": {
-          "sources": 9,
-          "confidence": 0.9997,
-          "as_of": "2026-12-20"
         }
       }
     }
   },
   "summary": {
-    "headline": "India's MDF market is worth roughly Rs 3,000-6,000 crore (~USD 1.4-1.5 billion) and is one of the fastest-growing wood-panel segments, expanding at a 15-20% volume CAGR even as industry-wide capacity additions have pushed utilisation down to around 63-66% and compressed margins to roughly 9-10% in FY25/FY26",
+    "headline": "India's MDF market is worth roughly Rs 4,000-5,000 crore (~USD 1.4-1.5 billion) in 2025/26 and is still the fastest-growing segment of India's ~Rs 430-530bn wood-panel industry, but a wave of new capacity has pushed utilisation down to ~63-66% and compressed margins to ~10%, even as mandatory BIS quality-control rules sharply curb cheap imports.",
     "key_takeaways": [
-      "India's MDF industry size is estimated at roughly Rs 3,000-6,000 crore (~USD 1.4-1.5 billion), still a fraction of the ~Rs 430-530 billion overall Indian wood-panel industry dominated by plywood",
-      "MDF is India's fastest-growing wood-panel segment (15-20% volume CAGR) because it is highly under-penetrated versus the global market -- India's MDF:plywood consumption ratio is skewed 20:80 in favour of plywood versus a near 70:30 global split in favour of MDF, leaving large room to catch up",
-      "A massive capacity expansion wave (installed capacity roughly 0.6-0.8mn CBM in FY21 to 1.7-3.2mn CBM range by FY25/26) has outpaced demand growth, pushing industry utilisation down from ~80% in FY22 to ~63-66% in FY25/9MFY26 and compressing PBILDT margins from over 25-30% in FY22 to roughly 9-10% now",
-      "Greenpanel Industries is India's largest organised MDF player (~21-26% market share, ~891,000 CBM capacity); Century Plyboards, Action TESA/Balaji Action and Rushil Décor round out the top four, who together control ~70% of India's existing MDF capacity",
-      "Mandatory BIS Quality Control Order (QCO) certification effective February 2025 sharply curbed low-cost MDF imports from Thailand, Vietnam and China (import value fell from ~INR 88 crore/month to ~INR 19-22 crore/month), giving domestic organised players more pricing room despite the demand-supply mismatch"
+      "India's MDF market was about Rs 4,000 crore (~USD 1.4bn) in 2025, projected to grow at roughly 7-13% CAGR depending on source, with IMARC pegging it at USD 1.5bn in 2026 and Rs 6,000 crore by 2026 per other estimates.",
+      "MDF remains hugely under-penetrated in India: the MDF-to-plywood consumption ratio is about 20:80 domestically versus roughly 70:30 (MDF-favoured) globally, leaving a large structural runway as the ratio is expected to converge toward 50:50 by 2030.",
+      "A capex super-cycle (installed capacity up from ~0.83m CBM in FY21 to ~2.15m CBM by 9MFY26 among top listed players) has outpaced demand growth, pushing industry utilisation down from ~80% in FY22 to ~63-66% in FY25/26 and squeezing PBILDT margins from ~27.5% (FY22) to ~9-10% (9MFY26).",
+      "Mandatory BIS certification under the Wood Based Boards (Quality Control) Order, effective February 2025, has cut MDF imports by over 80% YoY in 9MFY26, materially strengthening the position of organised domestic producers like Greenpanel, Century Plyboards, Action TESA and Rushil Décor.",
+      "The top four organised players (Greenpanel, Action TESA/Balaji Action, Century Plyboards, Rushil Décor) control roughly 65-70% of India's MDF capacity, with Greenpanel the largest at an estimated ~21-28% market share."
     ],
-    "report_markdown": "## Market size and trajectory\nIndia's MDF market is sized inconsistently across sources but most recent estimates place it at roughly **Rs 3,000-6,000 crore** (various reports cite Rs 1,600 crore to Rs 6,000 crore depending on vintage and definition), equivalent to roughly **USD 1.4-1.5 billion** in 2025-26. Within the broader Indian wood-panel industry (~Rs 430-530 billion, growing ~7% CAGR to FY26), MDF is the smallest but fastest-growing segment, alongside plywood (~Rs 265 billion, the largest segment) and laminates (~Rs 65-90 billion).\n\n- India's MDF production capacity grew more than 12-15x, from ~0.15 million CBM in 2010 to ~1.8-2.3 million CBM by 2021-22, and further to an estimated 1.7-3.2 million CBM range by FY25/26 depending on the source.\n- Capacity utilisation has swung sharply: from ~90%+ in FY17, down to ~55% in FY19 on oversupply, recovering to ~78-80% in FY22 on low imports, then falling again to **~63-66% in FY25/9MFY26** as a new capacity wave outpaced demand.\n- PBILDT margins for the industry peaked above 25-30% in FY22 but have since compressed to roughly **9-10% in FY25/9MFY26**, with CareEdge expecting margins to stay benign near that level through FY27.\n\n## Growth drivers\n- **Structural under-penetration vs global norms**: Globally the MDF:plywood consumption ratio is close to 65-70:30-35 in favour of MDF; in India it is reversed at roughly 20:80 in favour of plywood. Industry participants expect this to converge toward 50:50 by 2030, implying a multi-year volume growth runway.\n- **Housing and modular furniture demand**: Rising urbanisation, shrinking home-refurbishment cycles (down from 15-20 years to 7-8 years), growth of ready-to-assemble/modular furniture (IKEA, Pepperfry, Urban Ladder), and India's Pradhan Mantri Awas Yojana (targeting ~20 million urban homes by 2030, each requiring ~0.22 m3 of MDF) all support demand.\n- **Cost advantage over plywood**: MDF is priced roughly 25-50% cheaper than plywood (mid-range to premium grades) while offering a smoother, more consistent surface, driving substitution especially in the low-cost plywood segment (~Rs 80 billion) and economy segment affected by rising Poplar timber prices.\n- **BIS Quality Control Order (QCO)**, effective 11 February 2025, mandated certification for MDF and curbed cheap, non-compliant imports, materially reducing import competition for organised domestic players.\n\n## Margin and capacity headwinds\nThe period FY24-FY26 has been marked by a sharp capacity glut: the top four listed players' installed capacity rose from ~830,000 CBM (FY21) to over 2.15 million CBM (9MFY26), while demand growth has not kept pace, pushing industry utilisation down to the low-60s%. Rising timber costs (timber accounts for ~75% of MDF raw-material cost) have added further pressure, with the West Asia conflict and freight disruptions cited as contributing factors. CareEdge expects profitability to stay benign (~9-10%) through FY27 as new capacity continues to be absorbed.\n\n## Trade and policy context\nIndia has historically been a net importer of MDF (from Thailand, Vietnam, China, Malaysia), but imports fell sharply after BIS QCO implementation -- from ~INR 88 crore/month in February 2025 to ~INR 19-22 crore/month by April-May 2025, and down over 80% YoY in 9MFY26. Anti-dumping duties on thick plain MDF boards (6mm+) from Vietnam, Malaysia, Thailand, Indonesia and Sri Lanka have also supported the domestic industry. On the export side, India's MDF exports (chiefly to UAE, Sri Lanka, Malaysia) remain small in absolute terms but have grown rapidly off a low base, aided by competitive production costs relative to Western markets.",
+    "report_markdown": "## Market size and growth\nIndia's MDF market is estimated at roughly **Rs 4,000-5,000 crore (~USD 1.4-1.5 billion)** as of 2025/26, based on multiple industry sources (IMARC, CareEdge, niveshaay). IMARC pegs the India MDF market at **USD 1.4bn in 2025 rising to USD 1.5bn in 2026**, with a forecast of **USD 2.6bn by 2034** (7.24% CAGR, 2026-2034). Older industry reports (Prabhudas Lilladher, niveshaay) cited the market at **Rs 3,000 crore in 2021**, projected to reach **Rs 6,000 crore by 2026** (15-20% CAGR) or **Rs 60bn by FY25** (19% CAGR over FY21-25E). CareEdge's 2026 update estimates installed capacity among the top four listed players rose from **830 thousand CBM in FY21 to 2,150 thousand CBM in 9MFY26**.\n\nMDF sits within India's broader wood-panel industry, sized at roughly **Rs 430bn in FY23**, projected to reach **Rs 530bn by FY26** (7.2% CAGR, FY23-26), of which plywood is the largest segment (~Rs 265bn) and MDF the fastest-growing (~Rs 50bn in FY23, growing 15-20% annually in volume versus plywood's 6-8%).\n\n## Under-penetration versus global markets — the core investment thesis\nGlobally, the MDF-to-plywood consumption ratio is roughly **70:30 in favour of MDF**, while in India it remains skewed **20:80 in favour of plywood** — though some sources cite it as extreme as 6:94. China alone consumes an estimated **30-50 million CBM** of MDF versus India's **0.7-2.8 million CBM**. Industry experts expect India's MDF:plywood ratio to converge toward **50:50 by 2030**, implying a multi-year structural tailwind. MDF's share within India's own wood-panel industry has already risen from **~10% five-six years ago to ~20% currently**.\n\n## Segments\n**By application** (dimension: application): Furniture manufacturing is the dominant end-use in India, cited as the single largest segment; modular kitchens, wardrobes and cabinetry account for the bulk of demand, followed by construction/interior fit-out (wall panelling, false ceilings, door skins) and a smaller retail/packaging segment.\n\n**By product type** (dimension: product): Laminated MDF is the largest and fastest-growing product segment in India, holding a **27.6% revenue share in 2025** (Grand View Research), ahead of standard, moisture-resistant (MR) and fire-retardant (FR) grades.\n\n**By region** (dimension: region): Regional demand within India is concentrated in **South India (45%)**, followed by **North (30%)**, **West (15%)** and others (10%), per niveshaay/Scribd industry data (circa 2021). South and West India historically relied more heavily on imports due to high domestic-MDF freight costs, while North India was largely served domestically.\n\n## Value chain and cost structure\nTimber (plantation eucalyptus, poplar, subabul) accounts for roughly **75% of raw-material cost**, with chemicals/resins (urea-formaldehyde) making up the remaining **25%**. A typical MDF plant in India costs **INR 100-800 crore** depending on capacity and press technology (multi-daylight vs continuous press), with plant & machinery alone comprising **55-65% of capex**. Gross margins for MDF manufacturing typically run **25-35%**, with net margins of **10-15%** at healthy utilisation — though CareEdge's 2026 note flags that actual industry PBILDT margins have compressed from **~27.5% in FY22 to ~9-10% by 9MFY26** due to oversupply and rising timber costs (timber prices rose **>25% in FY24 and ~20% in FY25**).\n\n## Margins under pressure from capacity glut\nIndustry capacity utilisation among the top four listed MDF players fell from **~78% in FY22 to ~63% in 9MFY26** as a wave of new capacity (FY24-FY25) outpaced demand growth. CareEdge expects margins to remain \"benign at ~10% in FY27.\" Company-level data shows Greenpanel's MDF EBITDA margin swinging from 14.5% (FY19) up to 30.5% (FY22) and back down to ~26% (FY23), before a sharper 1QFY26 contraction to just 4.4% (adjusted).\n\n## India-specific trade dynamics: imports, duties and BIS QCO\nIndia has historically been a **net importer** of MDF, particularly thick/laminated/specialty boards, with roughly **20-33% of domestic MDF demand historically met via imports** from China, Malaysia, Thailand, Vietnam and Sri Lanka. India has previously imposed **anti-dumping duties (e.g., ~$64/CBM on thick MDF from Vietnam/Indonesia in FY17, and a 24.42% duty on 6mm+ boards)** to protect domestic producers.\n\nThe most significant recent development is the **mandatory BIS certification under the Wood Based Boards (Quality Control) Order**, effective **11 February 2025**, which requires all MDF sold in India (domestic and imported) to conform to IS 12406. This has had a dramatic effect: MDF imports fell from **~INR 88 crore in February 2025 to ~INR 19-22 crore/month by April-May 2025**, and CareEdge reports a **>80% YoY decline in imports in 9MFY26**. This QCO is expected to materially benefit organised domestic manufacturers by curbing low-cost, non-compliant imports and strengthening pricing power once the current capacity glut is absorbed.\n\nOn the export side, India's MDF exports are growing from a low base — export volumes rose from **25,000 CBM (FY20) to 173,000 CBM (FY23)** for Greenpanel alone, and national export value reached **$35.3 million in 2022** (up from $17.2m in 2019, +27.1% CAGR), with the **UAE as the dominant destination (~71% of export value)**, followed by Sri Lanka and Malaysia.\n\n## Key players and market structure\nMDF in India is an almost entirely **organised** segment (unlike fragmented plywood), with the **top four players controlling ~65-70% of capacity**:\n- **Greenpanel Industries** — India's largest MDF maker, ~26-28% domestic MDF market share, 891,000 CBM capacity (Uttarakhand + Andhra Pradesh after Feb-2025 expansion), also the largest exporter of MDF from India.\n- **Century Plyboards (India)** — third-largest in MDF, doubled capacity at its new Andhra Pradesh facility (Century Panels) to ~950 CBM/day in 2024; the only fully integrated player across plywood, laminates, MDF and particleboard.\n- **Action TESA (Balaji Action Buildwell)** — ~24-26% share in some estimates, 750,000 CBM capacity, positions itself as India's largest engineered wood panel manufacturer.\n- **Rushil Décor (VIR MDF)** — ~11% MDF market share, 330,000 CBM capacity, exports to 40+ countries.\n- **Greenply Industries** — a newer entrant (MDF plant from 2023 in Vadodara, Gujarat), targeting 20-25% MDF revenue growth in FY27; currently estimated at ~7-8% of the India MDF market.\n\n## Growth drivers and outlook\nStructural drivers include continued urbanisation, under-penetration versus China/global peers, PMAY-linked affordable-housing demand (each PMAY unit budgeted ~0.22 m3 of MDF), rising organised/modular furniture retail (IKEA, Pepperfry, Urban Ladder), a shortening home-refurbishment cycle (15-20 years a generation ago to 7-8 years now), and BIS QCO-driven import substitution. Headwinds include the current capacity glut depressing utilisation and margins, rising timber/resin costs (timber +25% FY24, +20% FY25), and ongoing competitive intensity from both organised peers and residual low-cost imports.",
     "report": {
       "kind": "llm",
-      "generated_at": "2026-12-14",
-      "hash": "6ee4cb0db50c7189c7f824de04adaeed",
+      "generated_at": "2026-12-21",
+      "hash": "c4f1881cccace2d3901d02a32d8e203b",
       "sections": [
         {
           "heading": "Executive summary",
           "prose": [
-            "India's MDF (Medium Density Fibreboard) market is worth roughly Rs 3,000-6,000 crore (about USD 1.4-1.5 billion) and is one of the fastest-growing segments of the wood-panel industry. Volumes are expanding at a 15-20% CAGR, well ahead of the broader wood-panel market, as MDF gains share from plywood on the back of cost advantages and rising demand from furniture and housing.",
-            "The growth story has a flip side. A wave of new capacity has outpaced demand, pushing industry utilisation down to around 63-66% and compressing margins to roughly 9-10% in FY25/FY26, down sharply from over 25-30% just a few years ago. At the same time, a new mandatory quality standard (BIS QCO, effective February 2025) has sharply cut cheap imports, giving domestic organised players more pricing room even as oversupply persists."
+            "India's MDF (medium density fibreboard) market is worth roughly Rs 4,000-5,000 crore (about USD 1.4-1.5 billion) in 2025/26. It remains the fastest-growing part of India's wood-panel industry, even though MDF is still a small slice of that industry today.",
+            "The bigger story right now is oversupply. A wave of new capacity has pushed industry capacity utilisation down to around 63-66%, and margins have been squeezed hard, from about 27.5% PBILDT in FY22 to roughly 9-10% by 9MFY26. At the same time, new mandatory BIS quality rules have sharply cut cheap imports, which is helping organised domestic producers hold their ground.",
+            "MDF is still hugely under-used in India compared to the rest of the world. Domestically, the MDF-to-plywood consumption ratio is about 20:80, versus roughly 70:30 in MDF's favour globally. That gap is expected to narrow toward 50:50 by 2030, which is the main reason the industry is seen as having a long runway despite today's oversupply problems."
           ],
-          "key_numbers": [],
-          "source_refs": []
+          "key_numbers": [
+            {
+              "label": "India MDF market size",
+              "value": "USD 1.5 Billion (2026)"
+            },
+            {
+              "label": "India MDF market size",
+              "value": "USD 1.4 Billion (2025)"
+            },
+            {
+              "label": "Capacity utilisation",
+              "value": "about 63% (2025)"
+            },
+            {
+              "label": "PBILDT margin",
+              "value": "9-10% (9MFY26)"
+            }
+          ],
+          "source_refs": [
+            {
+              "label": "IMARC Group",
+              "url": "https://www.imarcgroup.com/india-medium-density-fiberboard-market"
+            },
+            {
+              "label": "IMARC Group / CareEdge Ratings",
+              "url": "https://www.careratings.com/uploads/newsfiles/1776236339_Indian%20MDF%20sector.pdf"
+            }
+          ]
         },
         {
           "heading": "Market size & growth",
           "prose": [
-            "India's MDF market reached USD 1.5 billion in 2026, up from USD 1.4 billion in 2025 and USD 1.28 billion in 2024, according to IMARC Group. This continues a steep rise from USD 0.54 billion in 2021, reflecting the segment's rapid expansion over the past five years.",
-            "Separately, industry estimates put the market at roughly Rs 3,000-6,000 crore (~USD 1.4-1.5 billion). Volume growth is normalised at 15-20% CAGR according to Prabhudas Lilladher, although value CAGR estimates vary widely (7-20%) depending on the source and timing. MDF remains a small but fast-growing slice of India's overall wood-panel industry, which is dominated by plywood and estimated at roughly Rs 430-530 billion."
+            "India's MDF market reached USD 1.4 billion in 2025 and is projected to hit USD 1.5 billion in 2026, up from USD 1.28 billion in 2024. In rupee terms, other Indian sources put the market at roughly Rs 4,000-5,000 crore, with some estimates pointing to Rs 6,000 crore by 2026.",
+            "Growth forecasts vary by source. IMARC projects a CAGR of about 7.24% for 2026-2034, while other Indian-market estimates range from 10-20% CAGR in rupee terms over similar periods. Either way, MDF is expanding faster than the overall wood-panel industry, which is itself worth roughly Rs 430-530 billion.",
+            "The structural growth case rests on India's low MDF penetration. The domestic MDF-to-plywood consumption ratio is about 20:80, compared with roughly 70:30 in MDF's favour in global markets. This ratio is expected to converge toward 50:50 by 2030, implying a long runway for MDF to keep taking share from plywood."
           ],
           "key_numbers": [
             {
-              "label": "India MDF market size (2026)",
-              "value": "USD 1.5 Billion"
+              "label": "Market size",
+              "value": "USD 1.5 Billion (2026)"
             },
             {
-              "label": "India MDF market size (2024)",
-              "value": "USD 1.28 Billion"
+              "label": "Market size",
+              "value": "USD 1.4 Billion (2025)"
             },
             {
-              "label": "India MDF market size (2021)",
-              "value": "USD 0.54 Billion"
+              "label": "Market size",
+              "value": "USD 1.28 Billion (2024)"
             },
             {
-              "label": "Volume growth (normalised CAGR)",
-              "value": "15-20%"
+              "label": "IMARC forecast CAGR",
+              "value": "~7.24% (2026-2034)"
             }
           ],
           "source_refs": [
@@ -136,9 +160,10 @@
         {
           "heading": "Segments",
           "prose": [
-            "By value, India's wood-panel industry is still dominated by plywood (62% share), with MDF at just 12%, laminates at 15% and particle board at 12%. This is the reverse of the global pattern, where MDF dominates and plywood is the minority product -- India's MDF-to-plywood consumption ratio is about 20:80 versus a near 70:30 global split in favour of MDF, underlining how much room MDF has to grow.",
-            "Within MDF, laminated MDF is the largest and fastest-growing product type, with a 27.6% revenue share in 2025. Regionally, South India accounts for the largest share of MDF demand (45%), followed by North (30%), West (15%) and other regions (10%) -- South India has historically relied heavily on imports to meet this demand.",
-            "The organised MDF market is concentrated among a handful of players. Greenpanel leads with roughly 26% share, followed by Balaji Action/Action TESA (24%), Century Plyboards (13%) and Rushil Décor (11%), with the remaining 26% split among smaller players. Together, the top four companies control about 70% of India's existing MDF capacity."
+            "By value, India's wood-panel industry is still dominated by plywood (62% share), with MDF at just 12%, laminates at 15% and particle board at 12%. This is the reverse of the global pattern, where MDF is the dominant panel type — underscoring how early-stage MDF adoption still is in India.",
+            "Within MDF itself, laminated MDF is the largest and fastest-growing product segment, holding a 27.6% revenue share in 2025. This reflects demand for ready-to-use, finished boards for furniture and interiors rather than plain, unfinished panels.",
+            "Regionally, South India accounts for 45% of MDF demand, by far the largest region, followed by North India (30%), West India (15%) and other regions (10%). South India has historically relied heavily on imports to meet this demand, which is part of why BIS import curbs matter most there.",
+            "Among organised MDF producers, Greenpanel leads with 26% market share, followed by Balaji Action/Action TESA (24%), Century Plyboards (13%) and Rushil Décor (11%), with the remaining 26% split among others."
           ],
           "key_numbers": [
             {
@@ -154,8 +179,8 @@
               "value": "27.6% (2025)"
             },
             {
-              "label": "Greenpanel organised MDF share",
-              "value": "26%"
+              "label": "South India share of MDF demand",
+              "value": "45%"
             }
           ],
           "source_refs": [
@@ -176,44 +201,50 @@
         {
           "heading": "Value chain",
           "prose": [
-            "MDF production starts with plantation timber such as eucalyptus, poplar, subabul, casuarina and rubberwood, along with agricultural residues and recycled wood waste. Plantation timber is the single biggest cost item, accounting for 28-35% of operating expenditure; timber costs rose over 25% in FY24 and about 20% in FY25.",
-            "The fibre is bound with urea or melamine formaldehyde resin, which makes up 15-20% of operating costs and is exposed to crude oil price swings. The fibre-resin mix is then compressed under heat and pressure into panels using continuous press lines (such as Siempelkamp or Dieffenbacher) or multi-daylight presses. At this manufacturing stage, gross profit margins typically run 25-35%, with net margins of 10-15% at healthy utilisation.",
-            "Many panels are further finished through lamination, coating or veneering to create moisture-resistant, fire-retardant or decorative MDF variants. These value-added products command a more substantial and stable price premium than standard MDF. From the factory, panels move through authorised distributors (8-15% markup, minimum 50-100 sheets) and retail dealers (15-25% markup, from 1 sheet) to reach furniture makers, carpenters and consumers."
+            "The value chain starts with raw material supply: plantation timber (eucalyptus, poplar, subabul, casuarina, rubberwood) sourced domestically, supplemented by agricultural residues and recycled wood waste, plus urea/melamine-formaldehyde resin and wax. Timber makes up about 75% of total raw-material cost, with chemicals and resins the remaining 25%. These input costs are sensitive to crude oil prices; resin costs rose 70-80% during a period when Brent crude rose roughly 70% in six months.",
+            "Manufacturing involves refining wood fibre, blending it with resin, and pressing it under heat and pressure into panels with densities of 600-900 kg/m3. Large plants use efficient continuous-press technology, while smaller regional plants rely on multi-daylight presses. Gross margins typically run 25-35% and net margins 10-15% at healthy utilisation, though actual industry margins have compressed to around 9-10% amid the current oversupply.",
+            "Many producers add further value by converting standard boards into laminated, pre-laminated, moisture-resistant, fire-retardant or veneered MDF. These value-added grades command a more substantial and stable price premium than plain MDF, helping producers that diversify beyond commodity-grade boards.",
+            "From there, product moves through wholesalers and authorised distributors to retail dealers, who sell to furniture makers, carpenters and consumers. Because MDF is bulky and low-value-to-weight, plants typically sell most of their output within a few hundred kilometres. The furniture industry is the single largest end-use segment, followed by construction interiors such as doors, wall panelling and flooring."
           ],
           "key_numbers": [
             {
-              "label": "Plantation timber cost share",
-              "value": "28-35% of OpEx"
+              "label": "Timber share of raw-material cost",
+              "value": "~75%"
             },
             {
-              "label": "Resin/chemicals cost share",
-              "value": "15-20% of OpEx"
+              "label": "Chemicals/resin share of raw-material c…",
+              "value": "~25%"
             },
             {
-              "label": "Manufacturing gross margin",
+              "label": "Gross profit margin (manufacturing)",
               "value": "25-35%"
             }
           ],
           "source_refs": [
             {
-              "label": "IMARC Group (plant setup cost)",
-              "url": "https://www.imarcgroup.com/insight/mdf-board-manufacturing-plant-setup-cost-india"
+              "label": "HDHMR.in",
+              "url": "https://www.hdhmr.in/blog/mdf-manufacturers-india/"
             },
             {
-              "label": "IMARC Group (project report)",
+              "label": "IMARC Group",
               "url": "https://www.imarcgroup.com/mdf-board-manufacturing-plant-project-report"
             },
             {
               "label": "IndexBox",
               "url": "https://www.indexbox.io/store/india-medium-density-fiberboard-market-analysis-forecast-size-trends-and-insights/"
+            },
+            {
+              "label": "IndexBox",
+              "url": "https://www.indexbox.io/store/india-mdf-market-report-analysis-and-forecast-to-2020-/"
             }
           ]
         },
         {
           "heading": "Distribution & channels",
           "prose": [
-            "MDF reaches the market mainly through two tiers: authorised distributors, who mark up prices 8-15% over factory price for bulk orders of 50-100 sheets, and retail dealers, who mark up 15-25% for orders starting from a single sheet. Some manufacturers also run branded retail formats -- Action TESA operates more than 220 studios nationwide.",
-            "E-commerce and direct-to-consumer furniture platforms are a growing channel; ready-to-assemble furniture sales have lifted MDF consumption 21% in e-commerce, and Centuryply entered e-commerce through a partnership with Flipkart in 2020. Large manufacturers also run extensive physical networks -- Greenply's distribution reaches more than 13,000 distributors, dealers, sub-dealers and retailers across over 300 cities and 45 branches in India."
+            "MDF reaches the market through a tiered distribution system. Authorised distributors buy in bulk (50-100 sheets) and mark up prices 8-15% over factory price. Retail dealers sell single sheets or small quantities to carpenters and individual customers, with a higher markup of 15-25%.",
+            "Some manufacturers run their own branded retail presence: Action TESA operates more than 220 studios nationwide, and Greenply has built a network of over 13,000 distributors, dealers, sub-dealers and retailers spanning 300+ cities and 45 branches across India.",
+            "E-commerce and ready-to-assemble furniture are an emerging channel. Online RTA furniture sales have lifted MDF consumption by 21% in e-commerce, and Centuryply entered e-commerce through a partnership with Flipkart in 2020."
           ],
           "key_numbers": [
             {
@@ -225,12 +256,12 @@
               "value": "15-25%"
             },
             {
-              "label": "Action TESA branded studios",
-              "value": "220+"
+              "label": "Action TESA studios",
+              "value": "220+ nationwide"
             },
             {
-              "label": "Greenply distributor/dealer network",
-              "value": "13,000+ across 300+ cities"
+              "label": "Greenply distribution network",
+              "value": "13,000+ distributors/dealers across 300+ cities"
             }
           ],
           "source_refs": [
@@ -251,26 +282,26 @@
         {
           "heading": "Key players & positioning",
           "prose": [
-            "Greenpanel Industries is India's largest organised MDF manufacturer, with capacity expanded from 660,000 to 891,000 CBM at its Srikalahasti, Andhra Pradesh plant in February 2025, plus a second plant in Rudrapur, Uttarakhand. It was the first in India to adopt Continuous Press Line technology and carries a market cap of Rs 4,775 crore.",
-            "Action TESA (Balaji Action Buildwell) describes itself as India's largest engineered wood panel manufacturer, with 750,000 CBM annual capacity, over 220 branded studios, and India's first 7th-generation Contiroll machine from German manufacturer Siempelkamp. Century Plyboards, with a market cap of Rs 14,180 crore, doubled its MDF capacity to 1,900 CBM/day at a new Andhra Pradesh plant with commercial dispatches starting April 2024, and exports to over 20 countries.",
-            "Rushil Decor (VIR MDF), market cap Rs 737 crore, is investing Rs 504 crore in a new MDF and pre-laminated MDF unit in Koraput, Odisha, and has a footprint in over 57 countries. Greenply Industries, market cap Rs 2,633 crore, has announced a roughly Rs 500 crore investment in a new MDF plant in Vadodara, Gujarat, targeted for completion by FY28. Other listed Indian players include Sarda Plywood, Archidply, Shirdi Industries (Srichakra), Duroply, Shiva Texyarn, Mangalam Timber, Bajaj Eco-Tec and Nuchem, alongside global producers such as Kronospan, ARAUCO, Kastamonu Entegre, EGGER Group, Duratex and Swiss Krono that shape global supply and technology trends relevant to India."
+            "Four organised players dominate India's MDF industry, together controlling roughly 65-70% of capacity: Greenpanel Industries (the largest, with an estimated 21-28% market share and capacity of 891,000 CBM/year across Uttarakhand and Andhra Pradesh), Action TESA/Balaji Action Buildwell (750,000 CBM/year, 220+ branded studios, India's first 7th-generation Contiroll press), Century Plyboards (550,000 CBM/year, exports to 20+ countries, doubled MDF capacity with a new Andhra Pradesh plant from April 2024), and Rushil Décor/VIR MDF (330,000 CBM/year, present in 57+ countries, investing Rs 504 crore in a new Odisha unit).",
+            "Other listed Indian producers include Greenply Industries (new plant planned in Vadodara, Gujarat, with a ~Rs 500 crore investment by FY28), Sarda Plywood, Archidply Industries, Shirdi Industries (Srichakra), Duroply Industries, Shiva Texyarn (Shiva Board), Mangalam Timber Products, and smaller players such as E3 Group (550 cubic meters/day in Kashipur, Uttarakhand), Bajaj Eco-Tec Products and Nuchem.",
+            "Globally, the MDF industry is led by much larger players such as Kronospan (28 facilities across 12 countries, over 8 million cubic meters annual capacity), ARAUCO (about 9% global market share), Kastamonu Entegre, EGGER Group, Duratex, and Swiss Krono Group. India is also seeing new specialised entrants, such as Adler Wood India, which launched a thin-MDF line (4-5.5mm boards) in Punjab in 2024."
           ],
           "key_numbers": [
             {
-              "label": "Greenpanel capacity (2025)",
-              "value": "891,000 CBM"
+              "label": "Top 4 organised players' capacity share",
+              "value": "~65-70%"
+            },
+            {
+              "label": "Greenpanel market share",
+              "value": "~21-28%"
+            },
+            {
+              "label": "Greenpanel capacity",
+              "value": "891,000 CBM/year"
             },
             {
               "label": "Action TESA capacity",
-              "value": "750,000 CBM"
-            },
-            {
-              "label": "Century Plyboards market cap",
-              "value": "Rs 14,180 crore"
-            },
-            {
-              "label": "Top 4 players' combined capacity share",
-              "value": "~70%"
+              "value": "750,000 CBM/year"
             }
           ],
           "source_refs": [
@@ -279,16 +310,12 @@
               "url": "https://www.hdhmr.in/blog/mdf-manufacturers-india/"
             },
             {
-              "label": "Scribd MDF Industry Analysis",
-              "url": "https://www.scribd.com/document/935841939/Mdf-Industry-Analysis-1"
-            },
-            {
               "label": "IndexBox",
               "url": "https://www.indexbox.io/store/india-medium-density-fiberboard-market-analysis-forecast-size-trends-and-insights/"
             },
             {
-              "label": "HDHMR.in top brands",
-              "url": "https://www.hdhmr.in/blog/top-mdf-board-manufacturers-india-brands-2026/"
+              "label": "IMARC Group / CareEdge Ratings",
+              "url": "https://www.careratings.com/uploads/newsfiles/1776236339_Indian%20MDF%20sector.pdf"
             },
             {
               "label": "Dataintelo",
@@ -299,26 +326,22 @@
         {
           "heading": "Margins",
           "prose": [
-            "Manufacturing margins in MDF have come under heavy pressure. Gross manufacturing margins typically run 25-35%, with net margins of 10-15% at healthy utilisation, but industry-wide PBILDT margins have compressed sharply from highs of 27-30% in FY22 to roughly 9-10% by FY25/9MFY26. The squeeze is a direct result of capacity oversupply combined with rising timber costs.",
-            "Margins further down the chain are more stable: authorised distributors mark up 8-15% over factory price, and retail dealers mark up 15-25%, cushioning distribution-level economics even as manufacturer profitability has thinned."
+            "Manufacturer gross margins typically run 25-35%, with net margins of 10-15% at healthy capacity utilisation. Distribution adds further margin on top: authorised distributors mark up 8-15%, and retail dealers mark up 15-25%.",
+            "In practice, industry margins have compressed sharply. PBILDT margins fell from about 27.5% in FY22 to roughly 9-10% by 9MFY26, driven by the capacity glut pushing utilisation down and by rising input costs."
           ],
           "key_numbers": [
             {
-              "label": "PBILDT margin FY22",
-              "value": "27-30%"
+              "label": "PBILDT margin, FY22",
+              "value": "~27.5%"
             },
             {
-              "label": "PBILDT margin 9MFY26",
+              "label": "PBILDT margin, 9MFY26",
               "value": "~9.5%"
-            },
-            {
-              "label": "Gross manufacturing margin",
-              "value": "25-35%"
             }
           ],
           "source_refs": [
             {
-              "label": "CareEdge Ratings / IMARC Group",
+              "label": "IMARC Group / CareEdge Ratings",
               "url": "https://www.careratings.com/uploads/newsfiles/1776236339_Indian%20MDF%20sector.pdf"
             }
           ]
@@ -326,58 +349,52 @@
         {
           "heading": "Supply & capacity",
           "prose": [
-            "India's MDF capacity has expanded massively, from roughly 0.6-0.8 million CBM in FY21 to a range of 1.7-3.2 million CBM by FY25/26. Among the top four listed players, Greenpanel leads with 891,000 CBM/year capacity, followed by Action TESA at 750,000 CBM, Century Plyboards at 550,000 CBM and Rushil Décor at 330,000 CBM -- a combined total of about 2,150,000 CBM/year.",
-            "This capacity build-out has outpaced demand growth, pushing industry-wide utilisation down from about 80% in FY22 to roughly 63-66% in FY25/9MFY26. New plants also take 2-2.5 years to reach optimum capacity utilisation, meaning the current wave of investment will take time to be absorbed and could prolong the oversupply phase.",
-            "Imports of MDF rose sharply from 112 thousand CBM in 2021 to a peak of 326 thousand CBM in 2024, before falling to 201 thousand CBM in 2025 following the introduction of mandatory BIS certification. Anti-dumping duties on plain MDF boards (6mm and above) from Vietnam, Malaysia, Thailand, Indonesia and Sri Lanka also protect domestic manufacturers."
+            "India's MDF capacity has grown rapidly, rising from about 0.83 million CBM in FY21 to roughly 2.15 million CBM by 9MFY26 among top listed players. The five largest installed capacities as of 2025 are Greenpanel (891,000 CBM/year), Action TESA (750,000 CBM/year), Century Plyboards (550,000 CBM/year), Rushil Décor (330,000 CBM/year) and E3 Group (200,000 CBM/year).",
+            "This capacity build-out has outpaced demand growth. Industry-wide utilisation has fallen from about 80% in FY22 to roughly 63% currently, the core reason behind the margin compression seen across the sector. New plants also face a 2-2.5 year gestation period before reaching optimum utilisation, which is prolonging the oversupply phase."
           ],
           "key_numbers": [
             {
-              "label": "Industry capacity utilisation",
-              "value": "~63%"
+              "label": "Capacity growth",
+              "value": "0.83m CBM (FY21) to 2.15m CBM (9MFY26)"
             },
             {
-              "label": "Combined top-4 capacity",
-              "value": "2,150,000 CBM/year"
+              "label": "Capacity utilisation",
+              "value": "~63% (2025)"
             },
             {
-              "label": "MDF imports (2024 peak)",
-              "value": "326 thousand CBM"
-            },
-            {
-              "label": "MDF imports (2025)",
-              "value": "201 thousand CBM"
+              "label": "Utilisation, FY22",
+              "value": "~80%"
             }
           ],
           "source_refs": [
             {
-              "label": "CareEdge Ratings / IMARC Group",
+              "label": "IMARC Group / CareEdge Ratings",
               "url": "https://www.careratings.com/uploads/newsfiles/1776236339_Indian%20MDF%20sector.pdf"
+            },
+            {
+              "label": "Niveshaay Indian MDF Industry",
+              "url": "https://niveshaay.com/blog/indian-mdf-industry/"
             }
           ]
         },
         {
           "heading": "Tailwinds vs headwinds",
           "prose": [
-            "Demand-side tailwinds remain strong. India's furniture market grew 11% in USD terms in 2024, with CSIL forecasting sustained 6% real growth in both 2025 and 2026. Falling home loan rates (below 6.5%) have improved housing affordability to decade-best levels, and MDF's deep cost advantage over plywood -- 50% cheaper than premium plywood and 25-30% cheaper than mid-range plywood -- continues to drive substitution. Capacity is projected to keep growing at a 20-25% CAGR through 2030, reflecting continued investor confidence.",
-            "Government and structural drivers add further support: Pradhan Mantri Awas Yojana targets 20 million urban homes by 2030, each requiring about 0.22 m³ of MDF; India's organised furniture industry is growing 20-25% annually; and IKEA's India sourcing (currently about 20% of its products) is expected to rise to 30% over the next two years. Home refurbishment cycles have also shortened from 15-20 years to just 7-8 years, and the new BIS QCO and IS 12440:2025 standards are aligning India with global buyer specifications.",
-            "Headwinds are significant. Melamine-faced particleboard underprices MDF by about 25% in carcass applications, creating ongoing substitution pressure. Tightening formaldehyde-emission standards are raising compliance costs and squeezing smaller unorganised mills' margins by 10-18%. India remains a net importer for high-thickness, laminated or specialty boards, exposing the market to import-price and currency swings. New plants face 2-2.5 year gestation periods before reaching optimum utilisation, and a sharp rise in resin/chemical costs (up 70-80% in a six-month window, tied to a roughly 70% rise in Brent crude) has squeezed manufacturer margins."
+            "Several tailwinds support MDF demand. India's furniture market grew 11% in USD terms in 2024, with real growth of around 6% forecast for both 2025 and 2026. Falling home loan rates, below 6.5%, have improved housing affordability and furnishing demand. Government housing programs like PMAY target 20 million urban homes by 2030, each requiring roughly 0.22 m3 of MDF. India's organised furniture industry is growing 20-25% annually, and IKEA now sources about 20% of its products from India, a share expected to rise to 30% within two years. Shorter home-refurbishment cycles (down from 15-20 years to just 7-8 years) are also boosting recurring demand. On the policy side, mandatory BIS certification and the new IS 12440:2025 standard are curbing cheap imports and strengthening organised domestic producers, who already hold about 65% of the market.",
+            "Headwinds are significant too. Melamine-faced particleboard underprices MDF by about 25% in carcass applications, creating persistent substitution pressure. Tightening formaldehyde-emission standards are raising compliance costs, squeezing smaller unorganised mills' margins by 10-18%. India remains a net importer for high-thickness, laminated or specialty boards, leaving it exposed to import-price and currency swings. New plants take 2-2.5 years to reach optimum utilisation, delaying returns on the recent capex wave. And sharp swings in resin and chemical costs, up 70-80% during periods of rising Brent crude, have squeezed manufacturer margins."
           ],
           "key_numbers": [
             {
-              "label": "Furniture market growth (2024)",
+              "label": "India furniture market growth, 2024",
               "value": "+11% (USD terms)"
             },
             {
-              "label": "Capacity CAGR forecast through 2030",
-              "value": "20-25%"
+              "label": "Organised players' market share",
+              "value": "65%"
             },
             {
-              "label": "Melamine-faced particleboard underprici…",
+              "label": "Particleboard price discount vs MDF",
               "value": "~25%"
-            },
-            {
-              "label": "Resin/chemical cost rise",
-              "value": "70-80% (6-month window)"
             }
           ],
           "source_refs": [
@@ -386,8 +403,63 @@
               "url": "https://market.us/report/medium-density-fiberboard-market/"
             },
             {
+              "label": "Mordor Intelligence MDF Market",
+              "url": "https://www.mordorintelligence.com/industry-reports/medium-density-fiberboard-mdf-market"
+            },
+            {
               "label": "Niveshaay Indian MDF Industry",
               "url": "https://niveshaay.com/blog/indian-mdf-industry/"
+            },
+            {
+              "label": "Scribd MDF Industry Analysis",
+              "url": "https://www.scribd.com/document/935841939/Mdf-Industry-Analysis-1"
+            },
+            {
+              "label": "Prabhudas Lilladher Woodpanel Sector Update",
+              "url": "https://images.assettype.com/bloombergquint/2023-07/0fd30220-a9a9-4d3a-bd76-663281d6a5dd/Prabhudas_Lilladher_Woodpanel_Sector_Update.pdf"
+            }
+          ]
+        },
+        {
+          "heading": "Outlook",
+          "prose": [
+            "India's MDF market is set to keep growing faster than the broader wood-panel industry, supported by deep structural under-penetration: the domestic MDF-to-plywood ratio of 20:80 is expected to converge toward 50:50 by 2030. Demand drivers including rising housing construction, a fast-growing organised furniture sector, shorter refurbishment cycles and cost-based substitution away from plywood should keep underlying demand strong, with India cited among the fastest-growing country-level MDF markets globally at 8.2-13.2% CAGR estimates for 2026-2036.",
+            "The near-term challenge is absorbing the recent capacity build-out. With utilisation around 63% and margins compressed to roughly 9-10%, the industry needs demand to catch up with the capacity added between FY21 and FY26 before profitability recovers meaningfully. Mandatory BIS certification is a clear structural positive for organised domestic players, having already cut imports sharply, but cost pressures from resin and crude oil prices, and competition from cheaper particleboard, remain risks to watch."
+          ],
+          "key_numbers": [],
+          "source_refs": [
+            {
+              "label": "Future Market Insights",
+              "url": "https://www.futuremarketinsights.com/reports/medium-density-fiberboard-market"
+            },
+            {
+              "label": "IMARC Group / CareEdge Ratings",
+              "url": "https://www.careratings.com/uploads/newsfiles/1776236339_Indian%20MDF%20sector.pdf"
+            }
+          ]
+        },
+        {
+          "heading": "Sources",
+          "prose": [
+            "This report draws on industry and market research publications including IMARC Group, CareEdge Ratings, Prabhudas Lilladher, Niveshaay, Mordor Intelligence, Grand View Research, Market.us, Future Market Insights, IndexBox, HDHMR.in, Fortune Business Insights, Market Research Future, Dataintelo, Straits Research, Expert Market Research and others as listed below."
+          ],
+          "key_numbers": [],
+          "source_refs": [
+            {
+              "label": "IMARC Group",
+              "url": "https://www.imarcgroup.com/india-medium-density-fiberboard-market"
+            },
+            {
+              "label": "Prabhudas Lilladher Woodpanel Sector Update",
+              "url": "https://images.assettype.com/bloombergquint/2023-07/0fd30220-a9a9-4d3a-bd76-663281d6a5dd/Prabhudas_Lilladher_Woodpanel_Sector_Update.pdf"
+            },
+            {
+              "label": "Niveshaay MDF Industry Analysis",
+              "url": "https://niveshaay.files.wordpress.com/2022/01/mdf-industry-analysis-1.pdf"
+            },
+            {
+              "label": "Grand View Research India MDF Outlook",
+              "url": "https://www.grandviewresearch.com/horizon/outlook/medium-density-fiberboard-market/india"
             },
             {
               "label": "Mordor Intelligence MDF Market",
@@ -398,27 +470,34 @@
               "url": "https://www.scribd.com/document/935841939/Mdf-Industry-Analysis-1"
             },
             {
+              "label": "Niveshaay Indian MDF Industry",
+              "url": "https://niveshaay.com/blog/indian-mdf-industry/"
+            },
+            {
+              "label": "Market.us",
+              "url": "https://market.us/report/medium-density-fiberboard-market/"
+            },
+            {
+              "label": "Future Market Insights",
+              "url": "https://www.futuremarketinsights.com/reports/medium-density-fiberboard-market"
+            },
+            {
               "label": "IndexBox",
               "url": "https://www.indexbox.io/store/india-medium-density-fiberboard-market-analysis-forecast-size-trends-and-insights/"
+            },
+            {
+              "label": "HDHMR.in",
+              "url": "https://www.hdhmr.in/blog/mdf-manufacturers-india/"
+            },
+            {
+              "label": "IMARC Group / CareEdge Ratings",
+              "url": "https://www.careratings.com/uploads/newsfiles/1776236339_Indian%20MDF%20sector.pdf"
+            },
+            {
+              "label": "Dataintelo",
+              "url": "https://dataintelo.com/report/global-medium-density-fiberboard-market"
             }
           ]
-        },
-        {
-          "heading": "Outlook",
-          "prose": [
-            "India's MDF market is set to keep growing faster than the broader wood-panel industry, supported by a 15-20% volume CAGR, continued substitution away from plywood, government housing targets, rising organised furniture demand and growing IKEA sourcing from India. The market's low penetration relative to the global 70:30 MDF-to-plywood mix (versus India's 20:80) suggests a long runway for growth.",
-            "The near-term challenge is absorbing the current capacity glut. With utilisation at 63-66% and margins compressed to 9-10%, profitability is likely to stay under pressure until demand catches up with the recent capacity additions, a process complicated by the 2-2.5 year gestation period for new plants to reach optimum output. The BIS QCO's curb on cheap imports offers some relief to organised domestic players, but persistent headwinds from particleboard substitution, resin cost volatility and emission-compliance costs will continue to test margins even as volumes grow."
-          ],
-          "key_numbers": [],
-          "source_refs": []
-        },
-        {
-          "heading": "Sources",
-          "prose": [
-            "This report draws on industry and market research publishers (IMARC Group, Mordor Intelligence, Grand View Research, Market.us, Straits Research, Expert Market Research, Dataintelo, IndexBox), sector research notes (Prabhudas Lilladher, Niveshaay, CareEdge Ratings), and manufacturer/industry directories (HDHMR.in, Fortune Business Insights, Market Research Future, EntrepreneurIndia) as listed in the source references across sections."
-          ],
-          "key_numbers": [],
-          "source_refs": []
         }
       ]
     }
@@ -426,60 +505,37 @@
   "highlights": [
     {
       "label": "India MDF market size",
-      "value": "50",
-      "unit": "Rs billion",
-      "year": 2023,
+      "value": "1.5",
+      "unit": "USD billion",
+      "year": 2026,
       "trend": "up",
       "series": [
         {
           "year": 2021,
-          "value": 30
+          "value": 0.4
         },
         {
-          "year": 2023,
-          "value": 50
-        },
-        {
-          "year": 2025,
-          "value": 60
-        }
-      ],
-      "note": "Prabhudas Lilladher/CareEdge industry estimate; expected to reach Rs 60bn by FY25 at 19% CAGR over FY21-25E",
-      "source": {
-        "label": "Prabhudas Lilladher",
-        "url": "https://images.assettype.com/bloombergquint/2023-07/0fd30220-a9a9-4d3a-bd76-663281d6a5dd/Prabhudas_Lilladher_Woodpanel_Sector_Update.pdf",
-        "snippet": "Indian MDF market expected to reach Rs 60bn by FY25 at 19% CAGR over FY21-25E"
-      }
-    },
-    {
-      "label": "India installed MDF capacity",
-      "value": "3240",
-      "unit": "thousand CBM",
-      "year": 2025,
-      "trend": "up",
-      "series": [
-        {
-          "year": 2015,
-          "value": 590
-        },
-        {
-          "year": 2022,
-          "value": 1710
+          "year": 2024,
+          "value": 1.28
         },
         {
           "year": 2025,
-          "value": 3240
+          "value": 1.4
+        },
+        {
+          "year": 2026,
+          "value": 1.5
         }
       ],
-      "note": "Capacity grew roughly 5.5x in a decade, outpacing demand growth and pressuring utilisation",
+      "note": "IMARC estimate; Indian-source estimates (niveshaay, CareEdge) put the domestic market closer to Rs 4,000-6,000 crore (~USD 0.5-0.7bn) for the same period, reflecting differing methodologies",
       "source": {
-        "label": "CareEdge Ratings",
-        "url": "https://www.careratings.com/uploads/newsfiles/1776236339_Indian%20MDF%20sector.pdf",
-        "snippet": "2015 | 590 | 2022 | 1710 | 2025 | 3240"
+        "label": "IMARC Group",
+        "url": "https://www.imarcgroup.com/india-medium-density-fiberboard-market",
+        "snippet": "India medium density fiberboard market size reached USD 1.28 Billion in 2024... grew from USD 1.4 Billion in 2025 to USD 1.5 Billion in 2026"
       }
     },
     {
-      "label": "MDF capacity utilisation (top listed players)",
+      "label": "MDF industry capacity utilisation (top 4 listed players)",
       "value": "63",
       "unit": "%",
       "year": 2026,
@@ -500,9 +556,13 @@
         {
           "year": 2025,
           "value": 65
+        },
+        {
+          "year": 2026,
+          "value": 63
         }
       ],
-      "note": "Utilisation has declined from ~80% in FY22 to ~63-66% by 9MFY26 as new capacity outpaced demand",
+      "note": "9MFY26 figure; capacity additions have outpaced demand growth",
       "source": {
         "label": "CareEdge Ratings",
         "url": "https://www.careratings.com/uploads/newsfiles/1776236339_Indian%20MDF%20sector.pdf",
@@ -537,20 +597,20 @@
           "value": 10.5
         }
       ],
-      "note": "Margins have compressed sharply from FY22 highs due to oversupply and rising timber costs; CareEdge expects margins to remain benign (~10%) in FY27",
+      "note": "9MFY26 figure (blended industry margin for top 4 listed MDF players); margin compression driven by oversupply and rising timber costs",
       "source": {
         "label": "CareEdge Ratings",
         "url": "https://www.careratings.com/uploads/newsfiles/1776236339_Indian%20MDF%20sector.pdf",
-        "snippet": "FY21 | 21500 | 22.5 | FY22 | 27300 | 27.5 ... 9MFY26 | 28500 | 9.5"
+        "snippet": "9MFY26 | 28500 | 9.5"
       }
     },
     {
       "label": "MDF imports decline post-BIS QCO",
-      "value": "-80",
-      "unit": "% YoY (9MFY26)",
+      "value": "80",
+      "unit": "% YoY decline",
       "year": 2026,
       "trend": "down",
-      "note": "Mandatory BIS certification effective Feb 2025 sharply cut low-cost non-compliant imports from Vietnam/Thailand/China",
+      "note": "Mandatory BIS certification effective 11 Feb 2025 sharply cut low-cost non-compliant imports in 9MFY26 versus prior year",
       "source": {
         "label": "CareEdge Ratings",
         "url": "https://www.careratings.com/uploads/newsfiles/1776236339_Indian%20MDF%20sector.pdf",
@@ -561,39 +621,96 @@
       "label": "MDF:Plywood consumption ratio in India",
       "value": "20:80",
       "unit": "ratio (MDF:Plywood)",
-      "year": 2022,
+      "year": 2021,
       "trend": "up",
-      "note": "Reverse of the global ~70:30 MDF-favoured ratio; industry expects convergence to 50:50 by 2030",
-      "source": {
-        "label": "Niveshaay",
-        "url": "https://niveshaay.com/blog/indian-mdf-industry/",
-        "snippet": "in India, the ratio is skewed in favour of the plywood at 20:80"
-      }
-    },
-    {
-      "label": "Greenpanel organised MDF market share",
-      "value": "26",
-      "unit": "%",
-      "year": 2023,
-      "trend": "flat",
-      "note": "Greenpanel is India's largest MDF maker and largest MDF exporter",
+      "note": "Globally the ratio is closer to 70:30 in favour of MDF; industry experts expect India's ratio to converge to 50:50 by 2030",
       "source": {
         "label": "Prabhudas Lilladher",
         "url": "https://images.assettype.com/bloombergquint/2023-07/0fd30220-a9a9-4d3a-bd76-663281d6a5dd/Prabhudas_Lilladher_Woodpanel_Sector_Update.pdf",
-        "snippet": "GREENP is the largest MDF manufacturer in India with a ~26% market share"
+        "snippet": "Currently MDF, Plywood ratio across the world is nearly ~70:30, whereas in India it is ~20:80 expected to become 50:50 soon"
       }
     },
     {
-      "label": "Global MDF market size (context)",
-      "value": "44.9",
-      "unit": "USD billion",
+      "label": "Top 4 players' share of India MDF capacity",
+      "value": "70",
+      "unit": "%",
       "year": 2025,
-      "trend": "up",
-      "note": "Global context for India's ~USD 1.4-1.5bn market; India accounted for only ~0.5% of global MDF revenue in 2025",
+      "trend": "flat",
+      "note": "High market concentration among Greenpanel, Action TESA, Century Plyboards and Rushil Décor",
       "source": {
-        "label": "Grand View Research",
-        "url": "https://www.grandviewresearch.com/industry-analysis/medium-density-fiberboard-market",
-        "snippet": "global medium density fiberboard market size was valued at USD 44.9 billion in 2025"
+        "label": "IMARC Group",
+        "url": "https://www.imarcgroup.com/insight/mdf-board-manufacturing-plant-setup-cost-india",
+        "snippet": "Top four players hold about 70% of capacity"
+      }
+    },
+    {
+      "label": "India MDF installed capacity (top listed players)",
+      "value": "2150",
+      "unit": "thousand CBM",
+      "year": 2026,
+      "trend": "up",
+      "series": [
+        {
+          "year": 2021,
+          "value": 830
+        },
+        {
+          "year": 2022,
+          "value": 1090
+        },
+        {
+          "year": 2023,
+          "value": 1300
+        },
+        {
+          "year": 2024,
+          "value": 1550
+        },
+        {
+          "year": 2025,
+          "value": 1860
+        },
+        {
+          "year": 2026,
+          "value": 2150
+        }
+      ],
+      "note": "9MFY26 figure; capacity growth has outpaced demand, driving the utilisation decline",
+      "source": {
+        "label": "CareEdge Ratings",
+        "url": "https://www.careratings.com/uploads/newsfiles/1776236339_Indian%20MDF%20sector.pdf",
+        "snippet": "FY21 | 830 | 71 ... 9MFY26 | 2150 | 63"
+      }
+    },
+    {
+      "label": "India's MDF export value",
+      "value": "35.3",
+      "unit": "USD million",
+      "year": 2022,
+      "trend": "up",
+      "series": [
+        {
+          "year": 2019,
+          "value": 17.2
+        },
+        {
+          "year": 2020,
+          "value": 17.9
+        },
+        {
+          "year": 2021,
+          "value": 28.8
+        },
+        {
+          "year": 2022,
+          "value": 35.3
+        }
+      ],
+      "note": "27.1% CAGR 2019-2022; UAE is the dominant export destination at ~71% of value",
+      "source": {
+        "label": "IndexBox",
+        "url": "https://www.indexbox.io/search/mdf-price-india/",
+        "snippet": "Total | 17.2 | 17.9 | 28.8 | 35.3 | 27.1%"
       }
     }
   ],
@@ -603,13 +720,9 @@
       "unit": "USD billion",
       "year": 2026
     },
-    "cagr_pct": 15,
-    "cagr_note": "Industry volume growth normalised at 15-20% CAGR (per Prabhudas Lilladher); value CAGR estimates vary widely (7-20%) by source and vintage",
+    "cagr_pct": 7.24,
+    "cagr_note": "IMARC forecast CAGR 2026-2034 for India MDF market revenue; other Indian-source estimates range from 10-20% CAGR for domestic market value in Rs crore terms over similar windows",
     "history": [
-      {
-        "year": 2021,
-        "value": 0.54
-      },
       {
         "year": 2024,
         "value": 1.28
@@ -626,7 +739,7 @@
     "source": {
       "label": "IMARC Group",
       "url": "https://www.imarcgroup.com/india-medium-density-fiberboard-market",
-      "snippet": "India medium density fiberboard market size reached USD 1.28 Billion in 2024... grew from USD 1.4 Billion in 2025 to USD 1.5 Billion in 2026"
+      "snippet": "The India medium density fiberboard market size reached USD 1.28 Billion in 2024... grew from USD 1.4 Billion in 2025 to USD 1.5 Billion in 2026"
     }
   },
   "segments": [
@@ -834,7 +947,7 @@
   ],
   "tailwinds": [
     {
-      "point": "India's furniture market grew +11% in USD terms in 2024, with CSIL forecasting sustained +6% real growth in both 2025 and 2026, supporting MDF offtake",
+      "point": "Fast-growing furniture market: India's furniture market grew +11% in USD terms in 2024, with CSIL forecasting sustained +6% real growth in both 2025 and 2026.",
       "source": {
         "label": "Market.us",
         "url": "https://market.us/report/medium-density-fiberboard-market/",
@@ -842,27 +955,27 @@
       }
     },
     {
-      "point": "Falling home loan rates (below 6.5%) improved housing affordability to decade-best levels, driving furnishing demand that benefits MDF consumption",
+      "point": "Housing affordability improving: home loan rates falling below 6.5% have been a key driver of improved home affordability and furnishing demand in India.",
       "source": {
-        "label": "Niveshaay",
+        "label": "niveshaay",
         "url": "https://niveshaay.com/blog/indian-mdf-industry/",
-        "snippet": "recent reduction in home loan rate to below 6.5% has been a deciding factor"
+        "snippet": "recent reduction in home loan rate to below 6.5% has been a deciding factor in significant improvement in home affordability"
       }
     },
     {
-      "point": "MDF's significant cost advantage over plywood (50% cheaper than premium, 25-30% cheaper than mid-range) continues to drive a cost-led substitution trend in furniture and interiors",
+      "point": "India is among the fastest-growing country-level MDF markets globally, cited at 8.2-13.2% CAGR estimates for 2026-2036 by multiple global research houses, ahead of China.",
       "source": {
-        "label": "Scribd/Niveshaay",
-        "url": "https://www.scribd.com/document/935841939/Mdf-Industry-Analysis-1",
-        "snippet": "It is priced 50% cheaper than premium quality plywood and 25% to 30% cheaper than mid-range plywood"
+        "label": "Future Market Insights",
+        "url": "https://www.futuremarketinsights.com/reports/medium-density-fiberboard-market",
+        "snippet": "India is expected to lead growth at 8.2%, supported by scale of domestic production, infrastructure investment, and expanding end use demand"
       }
     },
     {
-      "point": "India's MDF production capacity is projected to grow at a 20-25% CAGR through 2030, well ahead of overall demand growth, signalling continued industry expansion and investment appetite",
+      "point": "Organised players capturing share from imports post-QCO: organised players already account for ~65% of the MDF market and are gaining further share as BIS rules squeeze unorganised/import-fed supply.",
       "source": {
-        "label": "Scribd/Niveshaay",
-        "url": "https://www.scribd.com/document/935841939/Mdf-Industry-Analysis-1",
-        "snippet": "it is expected to witness a CAGR of 20-25% in the period 2021-2030"
+        "label": "Prabhudas Lilladher",
+        "url": "https://images.assettype.com/bloombergquint/2023-07/0fd30220-a9a9-4d3a-bd76-663281d6a5dd/Prabhudas_Lilladher_Woodpanel_Sector_Update.pdf",
+        "snippet": "Organised players account for 65% of the market and capture share from imports"
       }
     }
   ],
@@ -910,39 +1023,29 @@
   ],
   "value_chain": [
     {
-      "stage": "Raw material (plantation timber/wood fibre)",
-      "description": "Sourced from plantation wood (eucalyptus, poplar, subabul, casuarina) and agricultural residues/recycled wood waste under agro-forestry models",
-      "margin_note": "Plantation timber accounts for 28-35% of operating expenditure; timber costs rose over 25% in FY24 and ~20% in FY25",
+      "stage": "Raw material / wood fibre supply",
+      "description": "Plantation timber (eucalyptus, poplar, subabul, casuarina, rubberwood) sourced domestically, supplemented by agricultural residues (bagasse, rice husk) and recycled wood waste; urea/melamine-formaldehyde resin and wax are the key chemical inputs.",
+      "margin_note": "Timber accounts for ~75% of total raw-material cost; chemicals/resins make up the remaining ~25%. Resin/timber costs are sensitive to crude oil prices and freight rates, with chemical costs having risen 70-80% during periods of sharp Brent crude increases.",
       "source": {
-        "label": "IMARC Group",
-        "url": "https://www.imarcgroup.com/insight/mdf-board-manufacturing-plant-setup-cost-india",
-        "snippet": "Plantation Timber | Fibre source | Eucalyptus, poplar, subabul, casuarina, rubberwood | 28–35%"
-      }
-    },
-    {
-      "stage": "Resin/chemicals",
-      "description": "Urea or melamine formaldehyde resin used to bind fibres together, sourced from in-house resin plants or domestic suppliers",
-      "margin_note": "Accounts for 15-20% of OpEx; linked to crude oil price volatility",
-      "source": {
-        "label": "IMARC Group",
-        "url": "https://www.imarcgroup.com/insight/mdf-board-manufacturing-plant-setup-cost-india",
-        "snippet": "Urea / Melamine Formaldehyde Resin | Binds fibres together | In-house resin plant or domestic suppliers | 15–20%"
+        "label": "HDHMR.in",
+        "url": "https://www.hdhmr.in/blog/mdf-manufacturers-india/",
+        "snippet": "For MDF, timber accounts for roughly 75% of total raw-material cost (which is domestically available) and chemicals account for the remaining 25%"
       }
     },
     {
       "stage": "MDF panel manufacturing",
-      "description": "Wood fibre compressed under heat and pressure with resin binder into panels using continuous press lines (e.g., Siempelkamp, Dieffenbacher) or multi-daylight presses",
-      "margin_note": "Gross profit margins typically 25-35%; net margins 10-15% at healthy utilisation",
+      "description": "Wood fibre is refined, blended with resin, formed into a mat, and compressed under heat and pressure (via multi-daylight or continuous press lines) into panels with density 600-900 kg/m3; large plants use continuous-press technology for efficiency, while smaller regional plants use multi-daylight presses.",
+      "margin_note": "Gross profit margins typically 25-35%, net margins 10-15% at healthy (70-90%) capacity utilisation; actual industry margins have compressed to ~9-10% by 9MFY26 amid oversupply.",
       "source": {
         "label": "IMARC Group",
         "url": "https://www.imarcgroup.com/mdf-board-manufacturing-plant-project-report",
-        "snippet": "Gross profit margins typically range between 25-35%, supported by stable demand"
+        "snippet": "Gross profit margins typically range between 25-35%"
       }
     },
     {
-      "stage": "Finishing (lamination/coating/veneering)",
-      "description": "Panels further processed into laminated, pre-laminated, veneered, moisture-resistant or fire-retardant MDF for specific applications",
-      "margin_note": "Value-added products command a substantial and more stable price premium than standard MDF",
+      "stage": "Finishing / value addition",
+      "description": "Standard boards are further processed into laminated, pre-laminated, moisture-resistant (MR), fire-retardant (FR), or veneered MDF for specific furniture and interior applications.",
+      "margin_note": "Value-added grades (laminated, MR, FR) command a substantial and more stable price premium than standard MDF, improving realisations for producers who diversify beyond commodity grades.",
       "source": {
         "label": "IndexBox",
         "url": "https://www.indexbox.io/store/india-medium-density-fiberboard-market-analysis-forecast-size-trends-and-insights/",
@@ -950,9 +1053,9 @@
       }
     },
     {
-      "stage": "Wholesale distribution",
-      "description": "Authorised distributors supply retailers, dealers and bulk buyers across major Indian cities",
-      "margin_note": "Authorised distributors typically mark up 8-15% over factory price for 50-100 sheet orders",
+      "stage": "Distribution — wholesale/authorised distributor",
+      "description": "Wholesalers and authorised distributors supply retailers, dealers and bulk buyers across major Indian cities; MDF is bulky and low-value-to-weight, so plants typically sell most output within a few hundred kilometres of the manufacturing site.",
+      "margin_note": "Authorized distributors typically mark up 8-15% over factory price for bulk orders (50-100 sheets).",
       "source": {
         "label": "HDHMR.in",
         "url": "https://www.hdhmr.in/blog/mdf-manufacturers-india/",
@@ -961,12 +1064,22 @@
     },
     {
       "stage": "Retail distribution",
-      "description": "Retail dealers sell single sheets and small quantities to furniture makers, carpenters and individual consumers",
-      "margin_note": "Retail dealers typically mark up 15-25% over factory price for orders from 1 sheet onwards",
+      "description": "Retail dealers sell single sheets and small quantities directly to furniture makers, carpenters and individual consumers.",
+      "margin_note": "Retail dealers typically mark up 15-25% over factory price for single-sheet or small-quantity orders.",
       "source": {
         "label": "HDHMR.in",
         "url": "https://www.hdhmr.in/blog/mdf-manufacturers-india/",
         "snippet": "Retail Dealer | 15-25% markup | 1 sheet onwards"
+      }
+    },
+    {
+      "stage": "End-use: furniture, construction and interiors",
+      "description": "MDF is used in modular furniture, kitchens, wardrobes, interior doors, wall panelling and flooring; furniture manufacturing is the dominant end-use segment for MDF in India.",
+      "margin_note": "Furniture application is the single largest demand driver and typically commands higher realisations for laminated/value-added MDF versus plain boards used in construction interiors.",
+      "source": {
+        "label": "IndexBox",
+        "url": "https://www.indexbox.io/store/india-mdf-market-report-analysis-and-forecast-to-2020-/",
+        "snippet": "The furniture industry represents the single largest end-use segment for MDF in India"
       }
     }
   ],
@@ -1275,9 +1388,9 @@
   "margins": {
     "manufacturer_pct": 25,
     "retailer_pct": 20,
-    "notes": "Gross manufacturing margins typically 25-35% with net margins 10-15% at healthy utilisation, though reported industry PBILDT margins compressed sharply from highs of 27-30% (FY22) to ~9-10% by FY25/9MFY26 due to capacity oversupply and rising timber costs. Distribution adds further margin: authorised distributors mark up 8-15%, retail dealers 15-25%.",
+    "notes": "Manufacturer gross margins typically 25-35% with net margins of 10-15% at healthy utilisation; distribution adds further margin — authorised distributors mark up 8-15%, retail dealers 15-25%. Actual industry PBILDT margins have compressed sharply from ~27.5% in FY22 to ~9-10% by 9MFY26 due to a capacity glut and rising timber costs.",
     "source": {
-      "label": "CareEdge Ratings / IMARC Group",
+      "label": "IMARC Group / CareEdge Ratings",
       "url": "https://www.careratings.com/uploads/newsfiles/1776236339_Indian%20MDF%20sector.pdf",
       "snippet": "9MFY26 | 28500 | 9.5"
     }
@@ -1286,76 +1399,71 @@
     "capacity": [
       {
         "player": "Greenpanel Industries",
-        "region": "Uttarakhand & Andhra Pradesh",
+        "region": "Uttarakhand & Andhra Pradesh, India",
         "capacity": 891000,
         "unit": "CBM/year",
         "year": 2025
       },
       {
-        "player": "Action TESA (BABPL)",
-        "region": "Multiple locations, India",
+        "player": "Action TESA (Balaji Action Buildwell)",
+        "region": "Multiple locations across India",
         "capacity": 750000,
         "unit": "CBM/year",
         "year": 2025
       },
       {
         "player": "Century Plyboards",
-        "region": "Punjab & Andhra Pradesh",
+        "region": "Punjab & Andhra Pradesh, India",
         "capacity": 550000,
         "unit": "CBM/year",
         "year": 2025
       },
       {
         "player": "Rushil Décor (VIR)",
-        "region": "Karnataka & Andhra Pradesh",
+        "region": "Karnataka & Andhra Pradesh, India",
         "capacity": 330000,
         "unit": "CBM/year",
         "year": 2025
       },
       {
-        "player": "India (industry total, top 4 listed players)",
-        "region": "India",
-        "capacity": 2150000,
+        "player": "E3 Group",
+        "region": "Kashipur, Uttarakhand, India",
+        "capacity": 200000,
         "unit": "CBM/year",
-        "year": 2026
+        "year": 2025
       }
     ],
     "utilisation_pct": 63,
     "imports": [
       {
+        "year": 2019,
+        "volume": 71.2,
+        "unit": "USD million import value"
+      },
+      {
+        "year": 2020,
+        "volume": 35.4,
+        "unit": "USD million import value"
+      },
+      {
         "year": 2021,
-        "volume": 112,
-        "unit": "thousand CBM"
+        "volume": 30.6,
+        "unit": "USD million import value"
       },
       {
         "year": 2022,
-        "volume": 80,
-        "unit": "thousand CBM"
-      },
-      {
-        "year": 2023,
-        "volume": 187,
-        "unit": "thousand CBM"
-      },
-      {
-        "year": 2024,
-        "volume": 326,
-        "unit": "thousand CBM"
-      },
-      {
-        "year": 2025,
-        "volume": 201,
-        "unit": "thousand CBM"
+        "volume": 48,
+        "unit": "USD million import value"
       }
     ],
     "duty": [
       {
-        "country": "Vietnam, Malaysia, Thailand, Indonesia, Sri Lanka",
-        "note": "Anti-dumping duty imposed on plain MDF boards (thickness 6mm and above) to protect domestic manufacturers"
+        "country": "Vietnam, Indonesia",
+        "note": "Anti-dumping duty of approximately $64/CBM imposed in FY17 on imports of thick (6mm+) MDF board to protect domestic producers"
       },
       {
-        "country": "India (domestic QCO)",
-        "note": "Mandatory BIS certification under the Wood Based Boards (Quality Control) Order took effect 11 February 2025, sharply curbing imports (from ~INR 88 crore/month in Feb 2025 to ~INR 19-22 crore/month by Apr-May 2025)"
+        "country": "China, Malaysia, Thailand, Sri Lanka, Vietnam, Indonesia",
+        "note": "India has historically imposed anti-dumping duties on thick MDF imports from these countries; mandatory BIS certification under the Wood Based Boards (Quality Control) Order, effective 11 February 2025, now requires all MDF sold in India to conform to IS 12406, sharply curbing low-cost non-compliant imports (>80% YoY decline in 9MFY26)"
       }
     ],
     "source": {
@@ -1367,119 +1475,97 @@
   "sources": {
     "youtube": [
       {
+        "title": "THE BASICS: WOOD PANEL INDUSTRY",
+        "url": "https://www.youtube.com/watch?v=bFjBNzUR_TA",
+        "why_relevant": "Gives an overview of India's wood panel industry structure (plywood, MDF, particle board, laminates) and how they compete and complement each other",
+        "thumbnail": "https://img.youtube.com/vi/bFjBNzUR_TA/hqdefault.jpg"
+      },
+      {
         "title": "Why India is Shifting from Plywood to MDF",
-        "channel": "Zerodha Hindi (Markets by Zerodha)",
+        "channel": "Markets by Zerodha Hindi",
         "url": "https://www.youtube.com/watch?v=Pr9cQNcVCxQ",
-        "why_relevant": "Explains the structural shift of Indian furniture demand from plywood to MDF and why it matters for investors and the industry",
+        "why_relevant": "Explains the core substitution story of MDF displacing plywood in India, the central theme of this industry's growth outlook, including market dynamics and leading companies",
         "thumbnail": "https://img.youtube.com/vi/Pr9cQNcVCxQ/hqdefault.jpg"
       },
       {
-        "title": "Complete Information about MDF!",
-        "url": "https://www.youtube.com/watch?v=BoaRCZloDiU",
-        "why_relevant": "General overview of what MDF is, its properties and uses, useful for understanding the product category",
-        "thumbnail": "https://img.youtube.com/vi/BoaRCZloDiU/hqdefault.jpg"
+        "title": "What is MDF Board? | MDF Price | Full Information in Hindi",
+        "url": "https://www.youtube.com/watch?v=scnojeTvI6U",
+        "why_relevant": "Explains what MDF is, its pricing and how it compares to alternatives like plywood and particle board for Indian consumers and buyers",
+        "thumbnail": "https://img.youtube.com/vi/scnojeTvI6U/hqdefault.jpg"
       },
       {
         "title": "Greenply MDF | Advanced AI-Enabled MDF Manufacturing Facility",
         "url": "https://www.youtube.com/watch?v=Qjhr7pjg2-4",
-        "why_relevant": "Shows how Greenply is re-entering the MDF market with new technology-driven capacity, relevant to competitive dynamics",
+        "why_relevant": "3 Jul 2023 ... As the first MDF manufacturing facility in India to receive an ... How MDF Boards Are Made | Complete MDF Manufacturing Process (Full Process ).",
         "thumbnail": "https://img.youtube.com/vi/Qjhr7pjg2-4/hqdefault.jpg"
       },
       {
         "title": "How Are MDF Boards Made?",
         "url": "https://www.youtube.com/watch?v=0M49S21QjPY",
-        "why_relevant": "Factory-tour style explainer of the MDF manufacturing process (kept last, as the one how-it's-made video)",
+        "why_relevant": "A how-it's-made factory-tour style video explaining the MDF manufacturing process from wood fibre to finished board",
         "thumbnail": "https://img.youtube.com/vi/0M49S21QjPY/hqdefault.jpg"
       },
       {
-        "title": "The first MDF board despatched from Andhra Pradesh Plant!",
-        "url": "https://www.youtube.com/watch?v=f3ycGrE1-jM",
-        "why_relevant": "4 Apr 2024 ... The future of wood panels is officially despatched from our Andhra Pradesh Plant! This is a huge milestone for CenturyPly, ...",
-        "thumbnail": "https://img.youtube.com/vi/f3ycGrE1-jM/hqdefault.jpg"
-      },
-      {
-        "title": "What is MDF Board? | MDF Price | Full Information in Hindi",
-        "url": "https://www.youtube.com/watch?v=scnojeTvI6U",
-        "why_relevant": "Explains MDF board types, pricing and usage in the Indian retail/consumer context",
-        "thumbnail": "https://img.youtube.com/vi/scnojeTvI6U/hqdefault.jpg"
+        "title": "Complete Information about MDF!",
+        "url": "https://www.youtube.com/watch?v=BoaRCZloDiU",
+        "why_relevant": "A general primer on MDF properties, grades and applications useful for understanding product differentiation (standard vs moisture-resistant vs fire-retardant)",
+        "thumbnail": "https://img.youtube.com/vi/BoaRCZloDiU/hqdefault.jpg"
       },
       {
         "title": "GreenPanel: Largest manufacturer of laminated MDF & Plywood",
         "url": "https://www.youtube.com/watch?v=Lpq8qnzjw38",
-        "why_relevant": "Overview of Greenpanel, India's largest MDF player, its market position and products",
+        "why_relevant": "Profiles India's largest MDF manufacturer, Greenpanel, giving insight into the leading company's scale, products and market position",
         "thumbnail": "https://img.youtube.com/vi/Lpq8qnzjw38/hqdefault.jpg"
       },
       {
-        "title": "Action TESA Corporate Presentation #ActionTESA",
-        "url": "https://www.youtube.com/watch?v=8TVj4wd55hA",
-        "why_relevant": "Corporate overview of Action TESA, one of India's leading MDF manufacturers and its competitive positioning",
-        "thumbnail": "https://img.youtube.com/vi/8TVj4wd55hA/hqdefault.jpg"
+        "title": "MotherWood: Redefining India's Wood Panel Industry | Brand Film",
+        "url": "https://www.youtube.com/watch?v=bbHLO7aRL6w",
+        "why_relevant": "Shows how a branded MDF player positions itself competitively within India's broader wood panel industry",
+        "thumbnail": "https://img.youtube.com/vi/bbHLO7aRL6w/hqdefault.jpg"
       }
     ],
     "reports": [
       {
         "title": "MDF Sector: Margins to Remain Benign at ~10% in FY27",
         "publisher": "CareEdge Ratings",
-        "date": "2026",
+        "date": "2026-04-15",
         "url": "https://www.careratings.com/uploads/newsfiles/1776236339_Indian%20MDF%20sector.pdf",
-        "type": "industry note",
-        "summary": "Analyses the capacity digestion phase in India's MDF industry, showing utilisation falling from ~80% in FY22 to ~63-66% in FY25/26 and margins compressing to ~9-10%, with BIS QCO curbing imports."
+        "type": "credit rating agency sector note",
+        "summary": "Explains how a capacity glut in India's MDF industry has driven utilisation down to ~63-66% and margins down to ~9-10%, while mandatory BIS certification from Feb-2025 has sharply cut imports and sho…"
       },
       {
-        "title": "India MDF Industry Analysis",
-        "publisher": "Niveshaay",
+        "title": "Indian MDF Industry",
+        "publisher": "niveshaay",
         "date": "2022-01",
         "url": "https://niveshaay.wordpress.com/wp-content/uploads/2022/01/mdf-industry-analysis-1.pdf",
-        "type": "equity research note",
-        "summary": "Foundational analysis of India's MDF market size, growth drivers, MDF:plywood ratio gap versus global norms, and capacity growth trajectory."
+        "type": "industry analysis",
+        "summary": "Covers India's MDF market size (Rs 3,000 crore in 2021, growing to Rs 6,000 crore by 2026), the MDF:plywood ratio convergence thesis, raw material cost pressures, and listed player capacity compariso…"
       },
       {
         "title": "Medium Density Fibreboard: Growth to Sustain, Margins May Moderate",
         "publisher": "CareEdge Ratings",
-        "date": "2023",
+        "date": "2023-02-24",
         "url": "https://www.careratings.com/uploads/newsfiles/24022023122649_Medium_Density_Fibreboard_CareEdge_Report.pdf",
-        "type": "industry note",
-        "summary": "Earlier CareEdge report tracking MDF import trends, margin trajectory and the Rs 4,000 crore market size estimate with 15% CAGR."
+        "type": "credit rating agency sector note",
+        "summary": "Earlier CareEdge assessment of India's MDF market size (~Rs 4,000 crore, 15% growth), capacity expansion plans, and the historical 25-30% import share of domestic demand before QCO implementation."
       },
       {
-        "title": "BUY Greenpanel Industries",
-        "publisher": "IDBI Capital",
-        "date": "2023-12",
+        "title": "BUY Greenpanel Industries MDC - IDBI Capital",
         "url": "https://idbicapital.com/InstitutionReport/Uploads/GREENP_IC_18122023.pdf",
-        "type": "broker research",
-        "summary": "Equity research on Greenpanel covering India's wood-panel industry size (~Rs 430bn FY23, growing to ~Rs 530bn by FY26) and Greenpanel's market positioning."
-      },
-      {
-        "title": "Greenpanel Industries Limited: Ratings reaffirmed",
-        "publisher": "ICRA",
-        "date": "2025-08",
-        "url": "https://www.icra.in/Rating/ShowRationalReportFilePdfViewer/136938",
-        "type": "credit rating rationale",
-        "summary": "Credit rating rationale discussing Greenpanel's market leadership in MDF (largest domestic MDF capacity) and profitability/coverage metrics as key monitorables."
-      },
-      {
-        "title": "Greenply Industries Ltd. - Profits Growing beyond Expectations",
-        "url": "https://simplehai.axisdirect.in/app/index.php/insights/reports/downloadReport/file/Greenply+Industries+Ltd+-+Q1FY27+Result+Update+-+27072026_27-07-2026_11.pdf/type/fundamental",
         "type": "other",
-        "summary": "27 Jul 2026 ... Weak domestic MDF pricing and increasing MDF competition can hamper Greenply's share in the market. ... Board of India (Research Analysts)."
+        "summary": "18 Dec 2023 ... Source: Rushil Décor, Industry, IDBI Capital Research ... Greenpanel is by far the largest MDF player in India with market share of 27% (FY23)."
       },
       {
-        "title": "Greenpanel Industries - HDFC Securities",
-        "url": "https://www.hdfcsec.com/hsl.docs//Greenpanel%20Ind%20-%20Update%20-%20Jun24%20-%20HSIE-202406281314388212799.pdf",
-        "type": "broker",
-        "summary": "28 Jun 2024 ... The weak global MDF market is further increasing supply in India (rising imports). We expect Century Plyboard and Greenply to focus on ramping ..."
+        "title": "Greenpanel Industries Limited: Ratings reaffirmed - ICRA",
+        "url": "https://www.icra.in/Rating/ShowRationalReportFilePdfViewer/136938",
+        "type": "other",
+        "summary": "8 Aug 2025 ... The ratings draw comfort from GIL's market leadership position in the domestic MDF industry with a market share of around ... MDF boards, plywood ..."
       },
       {
-        "title": "Greenpanel Industries Initiating Coverage 29 Sep 2022",
-        "url": "https://www.dalal-broacha.com/pdfs/Greenpanel%20Industries%20Initiating%20Coverage%2029%20Sep%202022.pdf",
-        "type": "broker",
-        "summary": "29 Sept 2022 ... Greenpanel MDF is the market leader in India with a share of 28% and is also the leading exporter of MDF panels from. India. The company."
-      },
-      {
-        "title": "Greenply Industries (GREIN) - ICICI Direct",
-        "url": "https://www.icicidirect.com/mailcontent/idirect_greenply_q2fy26.pdf",
-        "type": "broker",
-        "summary": "6 Nov 2025 ... It has a dealer distribution network of 3000+ pan-India. •. It has MDF boards business with manufacturing at Vadodara, Gujarat of. 1000 CBM ..."
+        "title": "Medium Density Fiberboard (MDF) - Market Survey cum Detailed ...",
+        "url": "https://www.entrepreneurindia.co/pdf-and-docs/download/Medium%20Density%20Fiberboard%20%28MDF%29%20-%20Market%20Survey%20cum%20Detailed%20Techno%20Economic%20Feasibility%20Project%20Report%20-744986-.pdf",
+        "type": "other",
+        "summary": "The gap of 150 million m3 can be diverted to particleboard, plywood & OSB. Bulk of the industrial round wood in India is utilized by the saw milling industry,."
       },
       {
         "title": "century plyboards",
@@ -1488,173 +1574,44 @@
         "summary": "8 Sept 2025 ... It is, therefore, adding a greenfield plywood unit in Hoshiarpur with capacity of 48,000CBM. MDF – Fast gaining market share; timber costs ..."
       },
       {
-        "title": "Woodpanel Sector Update",
+        "title": "Greenply Industries (GREIN) - ICICI Direct",
+        "url": "https://www.icicidirect.com/mailcontent/idirect_greenply_q2fy26.pdf",
+        "type": "broker",
+        "summary": "6 Nov 2025 ... It has a dealer distribution network of 3000+ pan-India. •. It has MDF boards business with manufacturing at Vadodara, Gujarat of. 1000 CBM ..."
+      },
+      {
+        "title": "Greenpanel Industries - HDFC Securities",
+        "url": "https://www.hdfcsec.com/hsl.docs//Greenpanel%20Ind%20-%20Update%20-%20Jun24%20-%20HSIE-202406281314388212799.pdf",
+        "type": "broker",
+        "summary": "28 Jun 2024 ... The weak global MDF market is further increasing supply in India (rising imports). We expect Century Plyboard and Greenply to focus on ramping ..."
+      },
+      {
+        "title": "RUSHIL",
+        "url": "https://www.bseindia.com/xml-data/corpfiling/AttachHis/6bf09081-8b6d-4f58-9ca1-42164b5c97f1.pdf",
+        "type": "other",
+        "summary": "15 May 2025 ... Despite the increase in industry MDF ... Rushil Decor: One of India's leading company in the organized MDF Boards and Laminates segment."
+      },
+      {
+        "title": "Wood Panel Sector Update (Woodpanel)",
         "publisher": "Prabhudas Lilladher",
         "date": "2023-07",
         "url": "https://images.assettype.com/bloombergquint/2023-07/0fd30220-a9a9-4d3a-bd76-663281d6a5dd/Prabhudas_Lilladher_Woodpanel_Sector_Update.pdf",
-        "type": "broker initiation report",
-        "summary": "Detailed sell-side initiation on Century Plyboards and Greenpanel covering the entire Indian wood-panel industry structure, segment sizes, player market shares and financials."
+        "type": "broker initiating coverage report",
+        "summary": "Detailed sell-side analysis of India's wood panel industry (plywood, MDF, laminates, particle board) sizing each segment, market shares of Century Plyboards and Greenpanel, and the structural MDF:ply…"
       },
       {
-        "title": "Building Materials",
-        "url": "https://plindia.com/ResReport/BuildingMaterial-23-10-26-PL.pdf",
+        "title": "Century-Plyboards-India-Ltd---Initiating-Coverage ... - Axis Direct",
+        "url": "https://simplehai.axisdirect.in/images/2024/Century-Plyboards-India-Ltd---Initiating-Coverage---28092026.pdf",
         "type": "other",
-        "summary": "23 Oct 2026 ... • Indian MDF market estimated at ~INR100bn, with organized players ... moisture-resistant boards could support product premiumization and improve ..."
+        "summary": "28 Sept 2026 ... The company offers a diversified portfolio comprising plywood, laminates, medium-density fibreboard (MDF), particle boards, natural veneers, ..."
       }
     ],
     "news": [
       {
-        "title": "Greenpanel Industries Limited (GREENPANEL/INR) Earnings Date, Reports and Estimates - Traders Union",
-        "publisher": "Traders Union",
-        "date": "Sat, 19 Dec 2026 14:08:08 GMT",
-        "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9aS3ZnTzAwbktZajNPSFNYYkVaSFlDLVVZWl85WjNkR2ZQdk15bjcyeElGelpZOFF2U1JFVzZqaGxyYVNwZDg1WXVuWWJnS1VRMmlyd0pxelRRT2tIMGduOFA0MUljQjA?oc=5",
-        "snippet": "Greenpanel Industries Limited (GREENPANEL/INR) Earnings Date, Reports and Estimates &nbsp;&nbsp; Traders Union"
-      },
-      {
-        "title": "Century Plyboards AGM results: Bansal reappointment sees 38% institutional opposition - scanx.trade",
-        "publisher": "scanx.trade",
-        "date": "Sat, 19 Dec 2026 02:03:19 GMT",
-        "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNNVNIc1FCdXl6SEJuM1l4RGw4WUJqVWJYQUxzajl5eW1oVXlBWUlFeWh2Yk5oYzJFSXdnSEJ0OWR1ZzRYOHJjZDY4RUpialdDY2w3QXJaVzBwampBZmhJSHBfWUx4NWphdnNzR0lNZmFVdjJuRUJWcldZa2NiNjhxcDMtWEc2dTAzUERfdG5VOEcxSkR0YjBjc0RJaDNNd2NzZHZ0S2lmZ0tYeG5VTnYzNjYzZHE0NnozaVY4WklCcw?oc=5",
-        "snippet": "Century Plyboards AGM results: Bansal reappointment sees 38% institutional opposition &nbsp;&nbsp; scanx.trade"
-      },
-      {
-        "title": "Festive spirit and community generosity shine at St Ethelbert’s School - The Isle of Thanet News",
-        "publisher": "The Isle of Thanet News",
-        "date": "Sat, 19 Dec 2026 11:54:03 GMT",
-        "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPdnlEcElRRmMtOGlTZjl6T1hVQzdjS3dRaDJLbTNiZkIwaHItbXpwbHFfWVBxVzNBcHFJVFp4TDNkSWJnSXRJcE9DbWZwT3RGcDZsc2dKTjM1SGp5SWl6SnU1M3pLVmFEZTlNd1hmZjhtSXh5YkU3T2t3N2JiLTlZa21QOHF6bGJCUEN3aHhqU0drVUxvQ29Sd0dVZ2NwblN6VWVHVjVNX0NkRm9wTTNjczdUaw?oc=5",
-        "snippet": "Festive spirit and community generosity shine at St Ethelbert’s School &nbsp;&nbsp; The Isle of Thanet News"
-      },
-      {
-        "title": "Rushil Decor Trader Analysis | StockIQ - The Economic Times",
-        "publisher": "The Economic Times",
-        "date": "Fri, 18 Dec 2026 06:32:24 GMT",
-        "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQYWhaVWRVVU9hMVRZcmhNVkpOZGs4UjMxMXhkRjZ0V1JvNGdGMkRJeFlXcmEwLURTTFN3WDNDLVhkSmRqTWdMTUZKZnl3SDJZUkh0NVNhOEJ5RlBhQUhNUERTVjYwbmJ0WVRCYjZGNHZUdXpuV3d1NHJ4enpNR1hJNGpPOUxsNUN0NGc?oc=5",
-        "snippet": "Rushil Decor Trader Analysis | StockIQ &nbsp;&nbsp; The Economic Times"
-      },
-      {
-        "title": "Greenpanel Ind Trader Analysis | StockIQ - The Economic Times",
-        "publisher": "The Economic Times",
-        "date": "Thu, 17 Dec 2026 20:18:51 GMT",
-        "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQU1BoOElWTWIzSzlMVUtsRDEzcmVvTS1xak9CZVZYRjJXaVVPUUlzQkwtajhfMU9lVXplZ0lvTG5HVnhZMUdRYzVMcU5qNkZsM0ZiTHdkSTMyc1J3aGVBeFBLMVdSNHlFNDhMRXZmTC1DVkJkcU1FbmFBREdvMWpBRmc0eXN2dU9mM29lY0taR29aZDhKWG54cg?oc=5",
-        "snippet": "Greenpanel Ind Trader Analysis | StockIQ &nbsp;&nbsp; The Economic Times"
-      },
-      {
-        "title": "Direct Laminate Market Expands as Electronics Manufacturing Investment Supports Demand Through 2035 - IndexBox",
-        "publisher": "IndexBox",
-        "date": "Thu, 17 Dec 2026 07:21:10 GMT",
-        "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxOUzEzaFVBSEkzc0g2WkpVQzhNUDJlZVZ2YjJ0ZHZTaDlQQ2JfZzdtRjgxRVp1TFV5VktWSnhnTzR0SzBFcmJLMEFtakpNNzRvN20xMlY1Y2JhZmUzQ21fSDdPb3REMHdEMWduQ0pJNENOWGVYQkgtdWw1a2lFTXhDMVJSb3V5YmhVb1ZlSGN2X1htYjdvM2pBcGtueFFMczhQcW9IM2MzYkFYc1BhY2d0YnR3U19TWnlRUE14R2k3bGlFVmtwT2tfQg?oc=5",
-        "snippet": "Direct Laminate Market Expands as Electronics Manufacturing Investment Supports Demand Through 2035 &nbsp;&nbsp; IndexBox"
-      },
-      {
-        "title": "Century Plyboards Trading Window Closed Ahead of Q3 FY27 Results - Kalkine India",
-        "publisher": "Kalkine India",
-        "date": "Thu, 17 Dec 2026 09:53:00 GMT",
-        "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQZ01PNjRYSVltQ3BlU0dCQTQycHdtZ0ZLNS1XTTVNTGNwaGEyU3VBV1B4R2R3WVgyeU5tODdFeEQ4VFhQekNpckFsLV9QRWo2OVA0R0RoVDE4X2tudDlWMGF3LUhrSVlIU2NoNG96MDN0Ri1MRkRsdW02V3d1R0lab21MQVJNUGxwWE5uZ3dTRjZlWGF0LW1rSlF0am8tV053V2phS1NqWC0wdzRoNFFLVWNhaFEza0U3VFE?oc=5",
-        "snippet": "Century Plyboards Trading Window Closed Ahead of Q3 FY27 Results &nbsp;&nbsp; Kalkine India"
-      },
-      {
-        "title": "Zee Business. . CORPORATE RADAR Century Plyboards 3 बड़ी Trade Deals से Century Plyboards को कितना फायदा होगा? Plywood और Home Decor इंडस्ट्री के लिए कितने बड़े अवसर खुलेंगे? क्या हैं कंपनी के Expansion Plans? किस सेगमेंट से आ रहा है सबसे ज्यादा रेवेन्यू? देखिए Century Plyboards के ED केशव भजनका से ज़ी बिज़नेस की खास बातचीत #CenturyPlyboards #CorporateRadar #TradeDeal #ExportGrowth #ZeeBusiness - Facebook",
-        "publisher": "Facebook",
-        "date": "Thu, 17 Dec 2026 07:52:06 GMT",
-        "url": "https://news.google.com/rss/articles/CBMi1wJBVV95cUxOUWtUMlpRVEJjUFctMHJLeUM5N0JGQU5oaGxEZG5qNlVBdTNfUXJUdDZySHQ2QTJPQ2Q4MWVHOWpfZW45TGIza21jY2ZQVkdWTm95TW9wempyVVhHQTBWbHA4cDkzTmNIYnBWTlAxMUxtVWFCSVMwWDd6c1BOaGpBTnAxanMzaXFmRkduMF9XYkxxSmdybEVYZ1lwRXJyUThxdmI2TEowdG40aEJ4al9VTmNJUUd4eTJZVk1zdVhnTklzek4xTWNMOVJ1X3p5c1JCQTZxVFNQbjBoSmhvbld6cG9qOW9ISzFiaTlGemtoWHVqMUt4UHhDd0JVRERkTDdhUkFDT2ptRDQwemFoX3hhalB6WFFqd0cxblhpOGJ4VkVVdmpnQjVVLVdWVWVCVUVDNEMtSno5eTdIZzB3VE9zUU5kSzNZaUlfSTNzaV9ydlZLZ1hoRHdV?oc=5",
-        "snippet": "Zee Business. . CORPORATE RADAR Century Plyboards 3 बड़ी Trade Deals से Century Plyboards को कितना फायदा होगा? Plywood और Home Decor इंडस्ट्री के लिए कितने बड़े अवसर खुलेंगे? क्या हैं कंपनी के Expansion Plans? किस सेगमेंट से आ रहा है सबसे ज्यादा रेवेन्यू? देखिए Century Plyboards के ED केशव भजनका से "
-      },
-      {
-        "title": "Top 10 Best Laminate Brands In India In 2027 - Inventiva",
-        "publisher": "Inventiva",
-        "date": "Thu, 17 Dec 2026 15:25:41 GMT",
-        "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPTVdoWkF1Z3lhU3M0dWk2U08xMEoyMDlVZG9haTkxT1VLTUEzWHpMSjQ4dkx1MFg5T2FnR09LTURGX3Z1R0ZPZFQzR3pwUXd5UzhQcTNkMVRrTzhqUnladmV4ZFJFWW1Nb0NYOHBYMGJWR0pFblJDekZNdGpObmhCaWI5ak9RLXc?oc=5",
-        "snippet": "Top 10 Best Laminate Brands In India In 2027 &nbsp;&nbsp; Inventiva"
-      },
-      {
-        "title": "Adhata Global Limited (ADHHATA.BO) income statement - Yahoo Finance UK",
-        "publisher": "Yahoo Finance UK",
-        "date": "Thu, 17 Dec 2026 05:51:33 GMT",
-        "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBFcFJDV0o3WDVwMy1FMUJ0a3dJNGhfVHhuaC01b3M5ck9USTVqWWZyWTZNenBxSDBVYkc5bzAwblluS005UjRQT1p5SjZwdDRnNk1RekNIajBLeVZZR180ZWJfYlV3R2k1?oc=5",
-        "snippet": "Adhata Global Limited (ADHHATA.BO) income statement &nbsp;&nbsp; Yahoo Finance UK"
-      },
-      {
-        "title": "Ecoboard Industries Share Price Rise on Fundamentals View - Univest",
-        "publisher": "Univest",
-        "date": "Thu, 17 Dec 2026 04:10:00 GMT",
-        "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQMDRQVkdkbUh2R2NNVHlBWU1mWWFqRERjQy0tZ0VmcUZtbHc2ak83NFZDUG52Q2VtSFBlR0FpVmw1ZEJtdWgwbkphUFRpcXFmT29jdTNWZUFJb3hJWm5DVUR1NEpyQzIzRXFlb0dZdHpFMEhuVVkweWF6eG5hWHduLXFiUUxPM2M?oc=5",
-        "snippet": "Ecoboard Industries Share Price Rise on Fundamentals View &nbsp;&nbsp; Univest"
-      },
-      {
-        "title": "Eastern India must emerge as major engine of India’s growth: Vice Prez - The Statesman",
-        "publisher": "The Statesman",
-        "date": "Wed, 16 Dec 2026 15:35:00 GMT",
-        "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxQYnZpblZEMmFVa3doOUt1aDR4ZXVmU1gzcWNvT19BNlNTNU1KRUYzRURUdDNJS0ktRFRJbHltZmNvaDJTQ2Fad2MtN3FiM1NUcndkRXpWMGVIYXdFVVRwOG5KN05FajFKc3V0YkdGOXNFeFpaX19CM3UwZTdRUUdtdzZvQndDTUNGbVdVZmZPQWFYRjVlanZrOHlVUV84VzM4ZkJObUh4ekJ5c05maEMzaU1ZMVY1dGh3OXhMUmtLWFRvbmIt0gHKAUFVX3lxTE5CSlh1OTRSeDZCRERicGxZN1YwRlpVTEtsNm1hVVhGaF9HWExmR095TW5iaFU2VXdvUHFycXUwTjRzRzJYRGhCaUMxM0VmN2htUUN5WlV2aExjUjlTbEh5ekFsQ3JseS1kWnpTSzJ1S1VJX1loNE1RWlZnbWZta1dUUzRLbEJzcVZQWmg5NDdsVVlKdFdwdTlaS3JnQzhTWDNGYVJOb1NxRzdELW1oYXEzMEpVWndNdVlyQWUtRXdtUkJEeTdlQ1RENmc?oc=5",
-        "snippet": "Eastern India must emerge as major engine of India’s growth: Vice Prez &nbsp;&nbsp; The Statesman"
-      },
-      {
-        "title": "Sensex gains 103 points, Nifty near 21K; Wockhardt soars 14% - The Economic Times",
-        "publisher": "The Economic Times",
-        "date": "Thu, 17 Dec 2026 04:48:34 GMT",
-        "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxOWTdKTF9ySy1qVFpwOWxoc0xkQmxXZDZpY3pNQU9SNXRSc0pGQ0pJWGRZeDNaQURaYVc1anA5dGJnWE9QNkQtdjJLanVzbFhZNldrVHF4bXlkVVR2TUN6YUZGTk9xTkRlS1ZkdUhiQTItTW1JS2haRnpHa3Q0bnp0WHpMQnd3WFliVl85TXVHdHEtNnNrdmZ5M09fRmtkZDFuY0dPOEJ2V0trLU05Zndla2FwcTdyT01aVGVGYlV3?oc=5",
-        "snippet": "Sensex gains 103 points, Nifty near 21K; Wockhardt soars 14% &nbsp;&nbsp; The Economic Times"
-      },
-      {
-        "title": "Adhata Global Limited (ADHHATA.BO) analyst ratings, estimates and forecasts - Yahoo Finance UK",
-        "publisher": "Yahoo Finance UK",
-        "date": "Wed, 16 Dec 2026 14:25:55 GMT",
-        "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFB6LW1nVFd6Ty1La1FycUdEeDBIVEQ5aGlmWTJicnBFSms5NjY1VFU4TkszTWMxOEhMUmtvd2h2dU5hNDZUdVlrMW5oWFdPRkVFOUF3WXZzY2E4ZnhDRk1IV3VJVk83Zw?oc=5",
-        "snippet": "Adhata Global Limited (ADHHATA.BO) analyst ratings, estimates and forecasts &nbsp;&nbsp; Yahoo Finance UK"
-      },
-      {
-        "title": "Hindalco, Rio Tinto sign MoU to explore JV for aluminium smelting expansion in Madhya Pradesh - CNBC TV18",
-        "publisher": "CNBC TV18",
-        "date": "Wed, 16 Dec 2026 10:40:59 GMT",
-        "url": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxQc2hrc0xKa0l5alh0c1lUYl9WTFA4X2JpbXBhdDRpdlctb2F3NGU3cGIxckVXU2VCTjFzQWRqUHFub2RybmlJLTFyeVpPZlF6TUwzUTVac1VFdnJkTElELUNfRmFZaHFMTXA3cnRkTHVPOTd5M1dCam5fWUN3M3BQYWs0NUtlRkxnOUlJWmdTWWJ4MjU2OWh2Um1CeGdSeFA0dEJ5LU1jTWtMOHNYZEZjLWVvRlJDaTdBWFBxSThYRVQ0TVg5QnJaRFhjal9ncWFWVFBHUWp4TEVkT2M0QmoyMS1zQUZLaVE1Y3RXWNIB8gFBVV95cUxOdGNsUDhZSVZTT2R5bmE4WlZpWTdCcXNHQXRJMWxhWVd1N3pLQXlhdVo2WTdzWS1sQk5PQ2RuUC05dWZMMGhOQVB0SjV5eXhGVWxPdkw2YTBNa0llVGFpbjhsd0VGVERzMll1TFFjQ0hQTjhXa1NMXzFUNDYyUTVzVHBHM3hhQ1B4Sm9fV0c4MUpIZEQ3cEVSSnBrNEYyZ0xjNzhNT1N0N2hUSmd0SjFJbjNkaWpjSWRmeFJZai02b05lYWR2SW9jR1FNNW9TVE92RlJDeHZOMVZKYktvNXhUZWFfX2JUYkRZaEFUemtES0dUQQ?oc=5",
-        "snippet": "Hindalco, Rio Tinto sign MoU to explore JV for aluminium smelting expansion in Madhya Pradesh &nbsp;&nbsp; CNBC TV18"
-      },
-      {
-        "title": "Greenply ONE Enters Ahmedabad With A Wider Range Of Interiors - Newz Daddy",
-        "publisher": "Newz Daddy",
-        "date": "Wed, 16 Dec 2026 12:46:23 GMT",
-        "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNUXpmWTU2c0tHeGVpRE9zSkFWRkl1N3RzSDdKNVFtelN2dFhSZk1qTEhoeTJIZHk5QTlCQy1jLTByc05RSTg0bnJyeEZzSG9Yei1OOS12Q1N4ZkJmcnpnRFpRVThONkt6T3h5YUNuUXRIVVNoc3UtVUlibnBjQmFCUExYM25tcWNyQm55NkMzelZlUQ?oc=5",
-        "snippet": "Greenply ONE Enters Ahmedabad With A Wider Range Of Interiors &nbsp;&nbsp; Newz Daddy"
-      },
-      {
-        "title": "Archidply Decor Appoints Sunil Mohan Gaikwad As Regional Manager, Gujarat - Realty Plus Magazine",
-        "publisher": "Realty Plus Magazine",
-        "date": "Wed, 16 Dec 2026 12:28:49 GMT",
-        "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPcG90ZmN0T2Z0eEkzbWgwSVhlUTh1OHpoajh3bzQ4SDdRd1lGN1VsZjRsb3NXUHJaNGlzTDNVb0xNN0NudEJJX3VsT0pjUGxQZF9ybVdOUkdWYUJFck1kRWUzSms3S0ozeTN5QlJaMnNVMGs4bGQ4NTdqRmNOWllMbVF0Y2pidU5qSDFFRjlEY0gwYmxWREl3d2d1bkkxdkxVWkkzYTdnTzFXZ3NsVjNmRTIwd3JJRzQ1dXU1Zi1wcFRaUQ?oc=5",
-        "snippet": "Archidply Decor Appoints Sunil Mohan Gaikwad As Regional Manager, Gujarat &nbsp;&nbsp; Realty Plus Magazine"
-      },
-      {
-        "title": "Top stocks to watch today, December 16: Maruti Suzuki, Nykaa, HDFC Bank, Grasim, Zee Entertainment, L&T and more - Business Upturn",
-        "publisher": "Business Upturn",
-        "date": "Wed, 16 Dec 2026 02:45:05 GMT",
-        "url": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxNSjBfUHhtcF9HY1JwQ3dMbFQ2LTJRWFFsUmIyTy1hZ2ZGbHhoLVlwc0RDcXNxV1Vob2d1MFBsdXpnVXVFZHZVQUZCd0YxSVVDZThTMEFHTnZocnpCeU5DNHVwMi14RnJGclRob1dlazhqbVh4ZHY4Y1N4VkF2Sjc4aDBRVXhkQkQ3dk02d3FNX3pvN0YyNzRHZTFfUlhiSGdqWlhicDJQXzJUVlR0eHA4TWdoNWtaczZiWHR1NnNjTWtsemh5aEprV0F0WFJjU3JPdGpoaFFUemZLMGNoeTFEc3VoOWMyVlUzeEE?oc=5",
-        "snippet": "Top stocks to watch today, December 16: Maruti Suzuki, Nykaa, HDFC Bank, Grasim, Zee Entertainment, L&T and more &nbsp;&nbsp; Business Upturn"
-      },
-      {
-        "title": "Traditional lacquerware enters contemporary life. - Vietnam.vn",
-        "publisher": "Vietnam.vn",
-        "date": "Tue, 15 Dec 2026 08:03:49 GMT",
-        "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9ha0xyU0xLYktNZDRRNGt6TUFqVmJ4YTV1TGRPMURlOUtzUlFiRWhTcWstXzA4dF82M0gyVnJmTHFVTy1Pclg2UEJUcVNqVWxiREx4RFJkYzhZNUJmNVd4eVdqYTVBSU1hU1JNRzJ0UmZwamdBUXZuX1pGYW5INjQ?oc=5",
-        "snippet": "Traditional lacquerware enters contemporary life. &nbsp;&nbsp; Vietnam.vn"
-      },
-      {
-        "title": "Greenply Industries gets two-week stay on arbitral award from Calcutta High Court - scanx.trade",
-        "publisher": "scanx.trade",
-        "date": "Tue, 15 Dec 2026 12:05:52 GMT",
-        "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPSFJkbXlJa0dYU1VaVDFTdWVxTmFsTnRISUotZTZoSEJaNEFodm9NbUZuY1Jka2oyWTBPOVNsUUxsLUstdEZPQWtiUjhjMWxaa29kMC1RVEFnWmtwd01OQkNPT3FaVmJwQ0x3UFRfQzVTNUhyNjcxR2NJc2pkRW5pekJITURvY3ZZSHJsSzNVZ3ZBV2RGVDNQckgzWnBoZzRUUkdBckVMNkVFeDJHdTFWTjhwbnA4MEtjbElCUEJ5Q3pwdw?oc=5",
-        "snippet": "Greenply Industries gets two-week stay on arbitral award from Calcutta High Court &nbsp;&nbsp; scanx.trade"
-      },
-      {
-        "title": "Delhi High Court Restrains Micasa Door Solution from Using ‘MICASA’ Mark in Greenlam Trademark Dispute - BW Legal World",
-        "publisher": "BW Legal World",
-        "date": "Mon, 14 Dec 2026 11:45:56 GMT",
-        "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxQdkgwLXdTckZXZzFEdUYyRGhnOURlQUxHaFZRVEtMNWx0VDNqeHhEb1lBUUZfN0RmQ0JNbUc2UExLdHdDckFIQnFfRVdpa3BUOHpKT2NMcVd3VThtZENqSGtoYkQ3bFA1bi1Ua295WUcxbzBDTFB1ckFRam9qVXI0aC1PTnFHaV9LQUJGYmx5MDd5MFdVall5NGJXSjF0MnRFaVBONmN6dFVSenVxbm5vQ1JvcE5XcUlYWXcydDlwYUJNdExWdGVkLWZpQ0VlV0w1aWNFMkd1T2w0WGJ4?oc=5",
-        "snippet": "Delhi High Court Restrains Micasa Door Solution from Using ‘MICASA’ Mark in Greenlam Trademark Dispute &nbsp;&nbsp; BW Legal World"
-      },
-      {
         "title": "What Investors Got Wrong About Greenpanel Industries Before The Drop - Simply Wall St News",
         "publisher": "",
         "date": "November 7, 2026",
-        "url": "https://simplywall.st/stocks/in/materials/nse-greenpanel/greenpanel-industries-shares/news/what-investors-got-wrong-about-greenpanel-industries-before/amp",
+        "url": "https://simplywall.st/stocks/in/materials/nse-greenpanel/greenpanel-industries-shares/news/what-investors-got-wrong-about-greenpanel-industries-before",
         "snippet": "Greenpanel Industries had just reported Q2 2027 results showing revenue of ₹4,142.08m and a much smaller loss than the previous year. Investors could finally compare promise with outcome. Holding Greenpanel Industries over the past year would have meant a 50.0% loss, including dividends."
       },
       {
@@ -1663,6 +1620,20 @@
         "date": "November 5, 2026",
         "url": "https://www.marketsmojo.com/news/stocks-in-action/greenpanel-industries-ltd-hits-intraday-high-with-904-surge-on-5-nov-2026-4252727",
         "snippet": "The Sensex climbed 2.60% on 05 Nov 2026, yet Greenpanel Industries Ltd outpaced the broader market with a robust 9.04% gain, reaching an intraday high of Rs 147.8. This 9.55 percentage-point outperformance over its sector signals a distinctly stock-specific rally rather than a mere market tailwind."
+      },
+      {
+        "title": "Greenpanel Industries CSO Prakash Tripathi resigns effective Nov 5",
+        "publisher": "",
+        "date": "November 5, 2026",
+        "url": "https://scanx.trade/stock-market-news/companies/greenpanel-industries-cso-prakash-tripathi-resigns-effective-nov-5/55438560",
+        "snippet": "How will Greenpanel Industries' sales strategy and channel partner relationships be impacted by the departure of its Chief Sales Officer?fuzz it · Who has been appointed as the interim or permanent successor to the Chief Sales Officer role, and what is their background in the building materials sector?fuzz it · Will the 38-day notice period shortfall result ..."
+      },
+      {
+        "title": "Greenpanel Industries Revenue Rises 4.6% in Q2 FY27 | Market News & Analysis",
+        "publisher": "",
+        "date": "November 5, 2026",
+        "url": "https://www.multibagg.ai/market-pulse/articles/greenpanel-q2-fy27-revenue-cmw3ld6gs007w2kqqbv4h8hzs",
+        "snippet": "Why did Greenpanel Industries' EBITDA margin fall in Q2 FY27? The operating EBITDA margin fell to 7.5% because product prices were reduced while higher-cost opening inventory continued to affect cost of goods. Management said the full benefit of lower costs had not yet appeared in the quarter's results..."
       },
       {
         "title": "MDF Board Plant Setup Cost: Manufacturing Feasibility Study, Business Plan & Financial Model",
@@ -1679,18 +1650,25 @@
         "snippet": "ICICI Securities recommended hold rating on Greenpanel Industries with a target price of Rs 131 in its research report dated November 03, 2026."
       },
       {
+        "title": "Greenpanel Industries: नतीजों के बाद बड़ा झटका, ICICI Securities ने घटाया टारगेट प्राइस | Whalesbook",
+        "publisher": "",
+        "date": "November 3, 2026",
+        "url": "https://www.whalesbook.com/news/Hindi/brokerage-reports/ICICI-Securities-Cuts-Greenpanel-Target-Price-to-Rs-131/6ae9b56f4fc30694db59b630",
+        "snippet": "Greenpanel Industries का टारगेट प्राइस घटाकर ₹131 हुआ। Q2 FY2027 के कमजोर नतीजों और गिरते एक्सपोर्ट के बीच क्या निवेशकों को सतर्क रहना ..."
+      },
+      {
+        "title": "Buy Greenpanel Industries; target of Rs 250: Anand Rathi- Moneycontrol.com",
+        "publisher": "",
+        "date": "November 3, 2026",
+        "url": "https://www.moneycontrol.com/news/business/stocks/buy-greenpanel-industries-target-of-rs-250-anand-rathi-14067437.html",
+        "snippet": "Anand Rathi is bullish on Greenpanel Industries has recommended buy rating on the stock with a target price of Rs 250 in its research report dated November 02, 2026."
+      },
+      {
         "title": "Q2 Results Today Highlights: Marico, Petronet LNG & Granules Q2 profit surges, ITC, UPL , Wockhardt & Escorts Kubota PAT down, MobiKwik posts profit, Devyani International loss narrows - The HinduBusinessLine",
         "publisher": "",
         "date": "November 2, 2026",
         "url": "https://thehindubusinessline.com/markets/q2-results-today-highlights-itc-marico-upl-upl-petronet-lng-nlc-india-mobikwik-wockhardt-nalco-doms-ind-bosch-escorts-kubota-granules-lloyds-ril-jio-company-results-02-november-2026/article71652562.ece",
         "snippet": "Greenpanel Industries reported net loss of Rs 63.60 lakh in Q2FY27 against a loss of Rs 6.12 crore in Q2 FY26."
-      },
-      {
-        "title": "Greenpanel Industries Q2 Loss Narrows to Rs 0.64 Crore; CSO Appointed | Whalesbook Corporate News",
-        "publisher": "",
-        "date": "November 2, 2026",
-        "url": "https://whalesbook.com/corporate-news/English/industrial-goodsservices/Greenpanel-Industries-Q2-Loss-Narrows-to-Rs-064-Crore-CSO-Appointed/6ae85d61c6c6dccbb90ed047",
-        "snippet": "Greenpanel Industries posts improved Q2 FY27 results, narrowing losses significantly. Company also appoints Saurabh Sinha as new Chief Sales Officer."
       },
       {
         "title": "Greenpanel Industries Fell 54%, But The Story Isn't Over - Simply Wall St News",
@@ -1700,23 +1678,149 @@
         "snippet": "When an investment thesis depends ... in each result and assess how quickly losses turn into sustained profitability before relying on any forecast. With the share price now at ₹140, the selected Narrative still places Fair Value above that level and ties the gap to how Greenpanel Industries uses its existing ..."
       },
       {
-        "title": "Plywood, MDF and Particle Board Price in India 2026: Thickn…",
-        "publisher": "",
-        "date": "October 16, 2026",
-        "url": "https://plywoodguru.com/plywood-mdf-and-particle-board-price-in-india-2026-thickness-wise-rate-list-and-buying-guide/",
-        "snippet": "Plywood, MDF and Particle Board Price in India 2026: Thickness-Wise Rate List and Buying Guide16 Oct 2026 · Best Plywood for Festive Renovation in India (2026): A Complete Home Makeover Guide15 Oct 2026 · Fire Retardant Plywood Specifications: Grades, Standards, Thickness and Applications15 Oct 2026 ... Technical articles, manufacturing insights, industry news ..."
-      },
-      {
         "title": "MDF Board Price in India – 2026 Rates & Options",
         "publisher": "",
         "date": "October 3, 2026",
         "url": "https://e3groupindia.com/mdf-board-price-in-india/",
         "snippet": "Check the latest MDF board price in India and explore the best for your furniture & interior applications. Compare brands, features, density, finishes. etc."
+      },
+      {
+        "title": "Greenpanel Industries Q1 Results: Earnings call scheduled for August 11",
+        "publisher": "",
+        "date": "August 3, 2026",
+        "url": "https://scanx.trade/stock-market-news/companies/greenpanel-industries-q1-results-earnings-call-scheduled-for-august-11/47308777",
+        "snippet": "Greenpanel Industries Limited announced a conference call for August 11, 2026, to present its Q1FY27 financial results. Shobhan Mittal and Himanshu Jindal will lead the discussion on the company's performance for the quarter ended June 30, 2026. Investors can join via dial-in numbers or a dedicated ..."
+      },
+      {
+        "title": "India News Highlights, 20 December 2026: Piyush Goyal: ‘These three unprecedented and historic agreements…together open up 45 to 50 percent of global GDP’ | India News - The Indian Express",
+        "publisher": "",
+        "date": "1 day ago",
+        "url": "https://indianexpress.com/article/india/today-india-breaking-news-live-updates-20-december-2026-mangaluru-csmt-express-derailment-ratnagiri-rahul-gandhi-narendra-modi-parliament-winter-session-all-party-meet-11013347/",
+        "snippet": "The remarks come as BJP wraps up its two-day National Executive meeting in New Delhi."
+      },
+      {
+        "title": "IDBI-Fairfax deal, RCB sale and more: India's biggest deals of 2026 | Industry News - Business Standard",
+        "publisher": "",
+        "date": "2 hours ago",
+        "url": "https://business-standard.com/industry/news/idbi-fairfax-deal-rcb-sale-and-more-india-s-biggest-deals-of-2026-126122100395_1.html",
+        "snippet": "India's dealmaking in 2026 saw major acquisitions and private equity investments across banking, pharma, technology, healthcare, insurance and sports"
+      },
+      {
+        "title": "The Hindu Morning Digest: December 19, 2026 - The Hindu",
+        "publisher": "",
+        "date": "2 days ago",
+        "url": "https://thehindu.com/news/the-hindu-morning-digest-december-19-2026/article71832971.ece",
+        "snippet": "The Hindu Morning Digest: Chinakuri mine blast toll rises to 42 as PM chairs high-level meeting; NY judge sentences Luigi Mangione to 35 years in prison"
+      },
+      {
+        "title": "NIRF 2026 rankings are ready, but legal row keeps them under wraps | India News - The Indian Express",
+        "publisher": "",
+        "date": "1 week ago",
+        "url": "https://indianexpress.com/article/india/nirf-2026-rankings-delayed-education-ministry-legal-row-11000751/",
+        "snippet": "Ministry of Education says a court challenge to negative marking for retracted research papers has delayed NIRF 2026 rankings and stalled next-cycle dates."
+      },
+      {
+        "title": "Modi Four-Nation Tour 2026: Four-nation tour of Modi: Trade deals and challenges ahead - The Times of India",
+        "publisher": "",
+        "date": "3 days ago",
+        "url": "https://timesofindia.indiatimes.com/toi-blogs/policy-prices/four-nation-tour-of-modi-trade-deals-and-challenges-ahead/articleshow/136846077.cms",
+        "snippet": "PM Modi’s four-nation tour (10-16 December 2026) underscores India’s determination to diversify its international partnerships, strengthen economic engagement and preserve strategic autonomy while advancing the goal of Viksit Bharat by 2047. The tour, alongside the G20 Summit and the India-US ..."
+      },
+      {
+        "title": "Modi ends 2026 with India securing trade pacts covering half of global GDP | External Affairs & Defence Security News - Business Standard",
+        "publisher": "",
+        "date": "5 days ago",
+        "url": "https://business-standard.com/amp/external-affairs-defence-security/news/modi-ends-2026-with-india-securing-trade-pacts-covering-half-of-global-gdp-126121601351_1.html",
+        "snippet": "On Wednesday, in Brussels, Modi and the European Union leadership witnessed the finalisation of the India-EU free trade agreement"
+      },
+      {
+        "title": "Motion thanking PM Modi for three mega trade deals passed in Delhi Assembly",
+        "publisher": "",
+        "date": "2 days ago",
+        "url": "https://newindianexpress.com/cities/delhi/2026/Dec/19/motion-thanking-pm-modi-for-three-mega-trade-deals-passed-in-delhi-assembly",
+        "snippet": "NEW DELHI: The Delhi Assembly on Friday passed a motion of thanks to Prime Minister Narendra Modi for signing three mega trade agreements. Chief Minister Rekha"
+      },
+      {
+        "title": "Delhi BJP chief thanks PM Modi for hat-trick of trade deals",
+        "publisher": "",
+        "date": "3 days ago",
+        "url": "https://thehawk.in/news/economy-and-business/delhi-bjp-chief-thanks-pm-modi-for-hat-trick-of-trade-deals",
+        "snippet": "Delhi BJP chief Harsh Malhotra hails PM Modi's three trade deals in five days, with 39 FTAs and India's export push toward $2 trillion."
+      },
+      {
+        "title": "Adieu 2026! PwC | Communications Today",
+        "publisher": "",
+        "date": "3 hours ago",
+        "url": "https://communicationstoday.co.in/adieu-2026-pwc",
+        "snippet": "“The current year made the central contradiction in Indian telecom more visible: extraordinary network scale does not automatically translate into extraordinary returns. By September, India had more than 1.13 billion internet subscriptions, yet industry-wide blended wireless revenue per user ..."
+      },
+      {
+        "title": "Major deals in 2026 keep India’s trade and commerce calendar filled",
+        "publisher": "",
+        "date": "3 days ago",
+        "url": "https://thehawk.in/news/world/major-deals-in-2026-keep-indias-trade-and-commerce-calendar-filled",
+        "snippet": "India signed major trade deals in 2026 with the EU, UK, Oman and New Zealand, and advanced talks with Canada and the US, boosting exports and investment."
+      },
+      {
+        "title": "PM Modi's '2026 Wrapped': 7.9% GDP growth, zero Naxal-hit districts, nuclear milestone and sporting triumphs headline India's year - The Economic Times",
+        "publisher": "",
+        "date": "2 weeks ago",
+        "url": "https://economictimes.indiatimes.com/news/india/pm-modis-2026-wrapped-7-9-gdp-growth-zero-naxal-hit-districts-nuclear-milestone-and-sporting-triumphs-headline-indias-year/articleshow/136496429.cms",
+        "snippet": "Prime Minister Narendra Modi showcased India's achievements in economic growth, security, and technology through the 2026 Wrapped recap. Significant accomplishments included a 7.9 percent GDP growth rate and advancements in space exploration and clean energy."
+      },
+      {
+        "title": "Delhi-Meerut Namo Bharat crosses 5 crore rides in 2026",
+        "publisher": "",
+        "date": "3 days ago",
+        "url": "https://thepatriot.in/delhi-ncr/delhi-meerut-namo-bharat-crosses-5-crore-rides-in-2026-93470",
+        "snippet": "Namo Bharat crosses 5 crore rides in 2026 as full 82-km corridor opens, daily ridership doubles past"
+      },
+      {
+        "title": "सरकारने सरकारी कंपन्यांमधील हिस्सेदारी विकून ₹60,262 कोटी कमावले: हे 8 वर्षांतील सर्वाधिक; 2026 चे लक्ष्य 83% पूर्ण झाले - Government PSU Disinvestment Revenue Hits 8 Year High; 83 Percent Target Met",
+        "publisher": "",
+        "date": "18 hours ago",
+        "url": "https://divyamarathi.bhaskar.com/business/news/india-government-psu-disinvestment-revenue-target-2026-140047830.html",
+        "snippet": "India government PSU disinvestment revenue hits 8 year high, latest updates. Follow Divya Marathi. सरकारने 2026 मध्ये आतापर्यंत आपल्या सरकारी कंपन्यांमधील काही हिस्सा विकून ..."
+      },
+      {
+        "title": "India News Today's Live Updates, 1 December 2026: Latest Breaking News From India, Delhi, Mumbai & Around the World | India News - The Indian Express",
+        "publisher": "",
+        "date": "3 weeks ago",
+        "url": "https://indianexpress.com/article/india/breaking-news-live-updates-india-1-december-2026-ramlila-maidan-abhijit-gangopadhyay-death-delimitation-gold-price-today-petrol-diesel-price-pay-commission-delhi-aqi-today-accident-south-10985799/",
+        "snippet": "India News Today Live Updates, 1 December 2026: Follow breaking news live updates on The Indian Express — the government tweaking the definition of ‘latest Census figures’ with a clause for a 50% rise in seats, the DMK targeting Manickam Tagore as Congress and DMK trade barbs, a divide ..."
+      },
+      {
+        "title": "'इंडिया बिनाले-26' के चलते दिल्ली में 21 मार्च 2027 तक ट्रैफिक डायवर्जन, वीकेंड पर इन रास्तों पर जाने से बचें - delhi india biennale 26 traffic advisory march 2027 mathura road restrictions ntc drmt - AajTak",
+        "publisher": "",
+        "date": "17 hours ago",
+        "url": "https://aajtak.in/india/delhi/story/delhi-india-biennale-26-traffic-advisory-march-2027-mathura-road-restrictions-ntc-drmt-dskc-2726813-2026-12-20",
+        "snippet": "दिल्ली के पुराने किले में चल रहे इंडिया बिनाले-26 के कारण ट्रैफिक पुलिस ने एडवाइजरी जारी की है. इसके मुताबिक 4 दिसंबर ..."
+      },
+      {
+        "title": "Delhi MCD Budget 2026: No hike in property tax, general expenses get Rs 5,100 cr, Rs 4,514 cr for sanitation, Rs 3,242 cr for education - The Economic Times",
+        "publisher": "",
+        "date": "2 weeks ago",
+        "url": "https://economictimes.indiatimes.com/news/new-updates/delhi-mcd-budget-2026-no-hike-in-property-tax-general-expenses-get-rs-5100-cr-rs-4514-cr-for-sanitation-rs-3242-cr-for-education/articleshow/136589726.cms",
+        "snippet": "The MCD has proposed spending Rs 19,020.16 crore in 2027-28, with general administration receiving the largest allocation, followed by sanitation and education. Commissioner Sanjeev Khirwar said no new taxes or hikes were planned. The civic body will seek to bridge its projected revenue-expenditure ..."
+      },
+      {
+        "title": "National Milk Day 2026",
+        "publisher": "",
+        "date": "4 weeks ago",
+        "url": "https://drishtiias.com/daily-updates/daily-news-analysis/national-milk-day-2026-1",
+        "snippet": "National Milk Day 2026 will be celebrated in Patna on 26 November with the National Gopal Ratna Awards, dairy infrastructure projects, a climate-resilient livestock roadmap and the release of BAHS 2026"
+      },
+      {
+        "title": "Indian Insurance Companies (Foreign Investment) Amendment Rules, 2026 Notified",
+        "publisher": "",
+        "date": "3 days ago",
+        "url": "https://caclubindia.com/news/indian-insurance-companies-foreign-investment-amendment-rules-2026-notified-27029.asp",
+        "snippet": "The Ministry of Finance has notified theIndian Insurance Companies Foreign Investment Amendment Rules 2026 introducing a terminology related amendment to the ex"
       }
     ]
   },
   "benchmarking": {
-    "generated_at": "2026-12-14",
+    "generated_at": "2026-12-21",
     "peers": [
       {
         "name": "Greenpanel Industries Ltd",
@@ -1739,7 +1843,7 @@
           "url": "https://www.screener.in/company/GREENPANEL/consolidated/",
           "snippet": ""
         },
-        "updated_at": "2026-12-14"
+        "updated_at": "2026-12-21"
       },
       {
         "name": "Action TESA (Balaji Action Buildwell)",
@@ -1748,7 +1852,7 @@
         "status": "unlisted",
         "pending": true,
         "pending_reason": "Private Circle",
-        "updated_at": "2026-12-14"
+        "updated_at": "2026-12-21"
       },
       {
         "name": "Century Plyboards (India) Ltd",
@@ -1771,7 +1875,7 @@
           "url": "https://www.screener.in/company/CENTURYPLY/consolidated/",
           "snippet": ""
         },
-        "updated_at": "2026-12-14"
+        "updated_at": "2026-12-21"
       },
       {
         "name": "Rushil Decor Ltd (VIR MDF)",
@@ -1794,7 +1898,7 @@
           "url": "https://www.screener.in/company/RUSHIL/consolidated/",
           "snippet": ""
         },
-        "updated_at": "2026-12-14"
+        "updated_at": "2026-12-21"
       },
       {
         "name": "Greenply Industries Ltd",
@@ -1817,7 +1921,7 @@
           "url": "https://www.screener.in/company/GREENPLY/consolidated/",
           "snippet": ""
         },
-        "updated_at": "2026-12-14"
+        "updated_at": "2026-12-21"
       },
       {
         "name": "Sarda Plywood Industries Ltd",
@@ -1826,7 +1930,7 @@
         "status": "listed-pending",
         "pending": true,
         "pending_reason": "Financials pending — from screener.in",
-        "updated_at": "2026-12-14"
+        "updated_at": "2026-12-21"
       },
       {
         "name": "Archidply Industries Ltd",
@@ -1849,7 +1953,7 @@
           "url": "https://www.screener.in/company/ARCHIDPLY/consolidated/",
           "snippet": ""
         },
-        "updated_at": "2026-12-14"
+        "updated_at": "2026-12-21"
       },
       {
         "name": "Shirdi Industries Ltd (Srichakra)",
@@ -1858,7 +1962,7 @@
         "status": "listed-pending",
         "pending": true,
         "pending_reason": "Financials pending — from screener.in",
-        "updated_at": "2026-12-14"
+        "updated_at": "2026-12-21"
       },
       {
         "name": "Duroply Industries Ltd",
@@ -1881,7 +1985,7 @@
           "url": "https://www.screener.in/company/516003/consolidated/",
           "snippet": ""
         },
-        "updated_at": "2026-12-14"
+        "updated_at": "2026-12-21"
       },
       {
         "name": "Shiva Texyarn Ltd (Shiva Board)",
@@ -1904,7 +2008,7 @@
           "url": "https://www.screener.in/company/SHIVATEX/consolidated/",
           "snippet": ""
         },
-        "updated_at": "2026-12-14"
+        "updated_at": "2026-12-21"
       },
       {
         "name": "Mangalam Timber Products Ltd",
@@ -1936,7 +2040,7 @@
         "status": "unlisted",
         "pending": true,
         "pending_reason": "Private Circle",
-        "updated_at": "2026-12-14"
+        "updated_at": "2026-12-21"
       },
       {
         "name": "Bajaj Eco-Tec Products Ltd",
@@ -1945,7 +2049,7 @@
         "status": "unlisted",
         "pending": true,
         "pending_reason": "Private Circle",
-        "updated_at": "2026-12-14"
+        "updated_at": "2026-12-21"
       },
       {
         "name": "Nuchem Ltd",
@@ -1990,7 +2094,7 @@
           "url": "https://www.screener.in/company/NCLIND/consolidated/",
           "snippet": ""
         },
-        "updated_at": "2026-12-14"
+        "updated_at": "2026-12-21"
       },
       {
         "name": "Novopan India Limited",
@@ -1999,7 +2103,7 @@
         "status": "unlisted",
         "pending": true,
         "pending_reason": "Private Circle",
-        "updated_at": "2026-12-14"
+        "updated_at": "2026-12-21"
       }
     ]
   }
