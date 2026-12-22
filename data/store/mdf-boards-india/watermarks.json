@@ -1,7 +1,7 @@
 {
   "sources": {
     "google-news-industry": {
-      "last_fetched": "2026-12-22T04:43:36.069Z",
+      "last_fetched": "2026-12-22T15:23:23.241Z",
       "last_epoch": 1797681243000,
       "etag": null,
       "last_modified": null,
@@ -41,19 +41,18 @@
       ]
     },
     "gdelt-industry": {
-      "last_fetched": "2026-12-22T04:44:13.682Z",
+      "last_fetched": "2026-12-22T15:23:41.764Z",
       "last_epoch": 0,
       "etag": null,
       "last_modified": null,
       "seen": []
     },
     "google-news-companies": {
-      "last_fetched": "2026-12-22T04:44:14.644Z",
-      "last_epoch": 1797835414000,
+      "last_fetched": "2026-12-22T15:23:42.753Z",
+      "last_epoch": 1797930553000,
       "etag": null,
       "last_modified": null,
       "seen": [
-        "CBMieEFVX3lxTE5vVnZtLU93dXlTRGdkMXg3TjEtSlB4cnc1SXBIbm51OFdjRFFOMy1YUmtybER2aTVFTzMwMUpacXpZTXU1eEJ1bnNrRFlEcmgzbGc4QjlXaXdVU3lUcnJDb2M0TU11Y2tRT2xKOFBhU1d6ZjNYMTh3aA",
         "CBMiuwFBVV95cUxOTGpZalBCREdxR21oalFkLTBpS0ZlQ3dKY1Y3STBRVUxaenJhQVU2b1BzQ2J0MEt1dmE4TDhKdjU4c3U4eHRoSy1yLXpJZ3Bhb3Vjc3NkYjMzVXo3QnozeWNsRVh2WmlCeFpESF82TW8yWTk1eXpGUjYwRlJ5MEhQRzF1SmxXT0hiWUZSZFJ3aVplSjVja09BcmZ2NnpXUHhnUkFKa2gyVWNrc3dpQ2N6SFAwOWlicWoxM0k0",
         "CBMizAFBVV95cUxOekYxRkV3VkdROVVITXdFM0FjSHpVbGxCRHJ0WkhNcTdsR2poWTk5NHNheG5LaklISHF4ZzFVTWZ2dGF1LVhod2N2ZzhVdl85TlZ1a29Qc2JxYVByRjNhVU9fQTJBMXpXdzdYLVhicnpnSTFnRkk1M1p0bzhmbk1TNU1Ec04yQVFnOS1wMHlOZ1lsMERpU1c5WkhVQlRKdW5aN2NzYU1ZQ1VmelFnVEJ3bmxaQ29OZnRFN2lIY3R6VHJiamtVMW95TWZIVl8",
         "CBMitwFBVV95cUxNU25pRGJ3WDh2dXhBVEJWNUFrUzNjd0ZHM3NzYWw5VXUyX1k1M0NRMEU4Q2xybENOd1NsNHlpQ3BCYzFvYVc1clIzc2Mzb0paX202RzJCS1RuZ3FpeU5JdnAzdndFUUNyMzBzcEozZzgwY3phcnlFYTVqc20xWE0xcmRjMGJzLWxPdnpWUFBvQWNxZVVvd0dOWDlxZURTYmI2eVB0ZXFCRV9BSGhUUUxtUklFM3Z2UE0",
@@ -352,14 +351,15 @@
         "CBMiigFBVV95cUxQYWhaVWRVVU9hMVRZcmhNVkpOZGs4UjMxMXhkRjZ0V1JvNGdGMkRJeFlXcmEwLURTTFN3WDNDLVhkSmRqTWdMTUZKZnl3SDJZUkh0NVNhOEJ5RlBhQUhNUERTVjYwbmJ0WVRCYjZGNHZUdXpuV3d1NHJ4enpNR1hJNGpPOUxsNUN0NGc",
         "CBMivwFBVV95cUxNNVNIc1FCdXl6SEJuM1l4RGw4WUJqVWJYQUxzajl5eW1oVXlBWUlFeWh2Yk5oYzJFSXdnSEJ0OWR1ZzRYOHJjZDY4RUpialdDY2w3QXJaVzBwampBZmhJSHBfWUx4NWphdnNzR0lNZmFVdjJuRUJWcldZa2NiNjhxcDMtWEc2dTAzUERfdG5VOEcxSkR0YjBjc0RJaDNNd2NzZHZ0S2lmZ0tYeG5VTnYzNjYzZHE0NnozaVY4WklCcw",
         "CBMiZ0FVX3lxTE9aS3ZnTzAwbktZajNPSFNYYkVaSFlDLVVZWl85WjNkR2ZQdk15bjcyeElGelpZOFF2U1JFVzZqaGxyYVNwZDg1WXVuWWJnS1VRMmlyd0pxelRRT2tIMGduOFA0MUljQjA",
-        "CBMi7wFBVV95cUxOVmRhdm0yckduUDNBRTVTUmZ1aXhWV3dhSlFBNnJ4a0lLRWpObHlYZFdIUzloTkVuT2IzWjdJRjduWmRqSWpBWlR4bFJJcHNjSnlULUJDWjNPWGItajJjdEVpNmdTcEZNYktLMjBzWk9GZVp0RlZJamFJd0k2Mm90eWZBZ1I1aDJSVE1XQUxqVG85T2hnOGk5Qm41ZmxfUDlUcm92bzZ3aGdyRUVSTmRBZlZSVFZ3Y0t5ZDhCSm1Qb0RPY0J1SXJDNWZNZUlNWW5kdy1yRXl4djdydjM0NDhCWEZySk9GR0NjbWd0WVlhSdIB7wFBVV95cUxOVmRhdm0yckduUDNBRTVTUmZ1aXhWV3dhSlFBNnJ4a0lLRWpObHlYZFdIUzloTkVuT2IzWjdJRjduWmRqSWpBWlR4bFJJcHNjSnlULUJDWjNPWGItajJjdEVpNmdTcEZNYktLMjBzWk9GZVp0RlZJamFJd0k2Mm90eWZBZ1I1aDJSVE1XQUxqVG85T2hnOGk5Qm41ZmxfUDlUcm92bzZ3aGdyRUVSTmRBZlZSVFZ3Y0t5ZDhCSm1Qb0RPY0J1SXJDNWZNZUlNWW5kdy1yRXl4djdydjM0NDhCWEZySk9GR0NjbWd0WVlhSQ"
+        "CBMi7wFBVV95cUxOVmRhdm0yckduUDNBRTVTUmZ1aXhWV3dhSlFBNnJ4a0lLRWpObHlYZFdIUzloTkVuT2IzWjdJRjduWmRqSWpBWlR4bFJJcHNjSnlULUJDWjNPWGItajJjdEVpNmdTcEZNYktLMjBzWk9GZVp0RlZJamFJd0k2Mm90eWZBZ1I1aDJSVE1XQUxqVG85T2hnOGk5Qm41ZmxfUDlUcm92bzZ3aGdyRUVSTmRBZlZSVFZ3Y0t5ZDhCSm1Qb0RPY0J1SXJDNWZNZUlNWW5kdy1yRXl4djdydjM0NDhCWEZySk9GR0NjbWd0WVlhSdIB7wFBVV95cUxOVmRhdm0yckduUDNBRTVTUmZ1aXhWV3dhSlFBNnJ4a0lLRWpObHlYZFdIUzloTkVuT2IzWjdJRjduWmRqSWpBWlR4bFJJcHNjSnlULUJDWjNPWGItajJjdEVpNmdTcEZNYktLMjBzWk9GZVp0RlZJamFJd0k2Mm90eWZBZ1I1aDJSVE1XQUxqVG85T2hnOGk5Qm41ZmxfUDlUcm92bzZ3aGdyRUVSTmRBZlZSVFZ3Y0t5ZDhCSm1Qb0RPY0J1SXJDNWZNZUlNWW5kdy1yRXl4djdydjM0NDhCWEZySk9GR0NjbWd0WVlhSQ",
+        "CBMiygFBVV95cUxPNzEwajY5TVk5NUZiSTlfVG9qY1ZHN01lTWpTVUJzRjZrRE14RnZVZUk4Y1d6NUxEYm9MeUhJdWZvQ1pWeDIwTG90cEFmZUlBYk1KQWRWNGhTcU9JZnpEcUtuZVZuUEVZSUNVR0JyUWRTcGJIbEFHX0REMEpISk9iaTlER3N1VnhlQWVwRnZpbVp3YUhwVWt4UG9JRVZQckx3Rmprckw1MHVhTFFVMlY0emZfOXE4Vi1IWG1OUlJvUzdXbjhUU1hUek53"
       ]
     },
     "et-industry": {
-      "last_fetched": "2026-12-22T04:44:14.718Z",
+      "last_fetched": "2026-12-22T15:23:43.012Z",
       "last_epoch": 1797756818000,
-      "etag": "\"00fc967166e8457140c67204ed532a37e-gzip\"",
-      "last_modified": "Tue, 22 Dec 2026 04:31:16 GMT",
+      "etag": "\"0a2ab494a946be3b53a6a20b4875df102-gzip\"",
+      "last_modified": "Tue, 22 Dec 2026 15:00:23 GMT",
       "seen": [
         "https://economictimes.indiatimes.com/industry/healthcare/biotech/pharmaceuticals/pharma-sector-revenue-to-grow-11-13-pc-in-fy27-on-strong-exports-domestic-demand-crisil/articleshow/134460174.cms",
         "https://economictimes.indiatimes.com/industry/banking/finance/banking/holding-companies-nbfcs-rejig-assets-income-to-escape-rbi-scrutiny/articleshow/134525412.cms",
@@ -377,14 +377,14 @@
       ]
     },
     "moneycontrol-business": {
-      "last_fetched": "2026-12-22T04:44:15.088Z",
+      "last_fetched": "2026-12-22T15:23:43.429Z",
       "last_epoch": 0,
       "etag": null,
       "last_modified": "Mon, 03 Jun 2024 17:36:31 GMT",
       "seen": []
     },
     "pib-releases": {
-      "last_fetched": "2026-12-21T11:20:04.714Z",
+      "last_fetched": "2026-12-22T15:23:44.243Z",
       "last_epoch": 0,
       "etag": null,
       "last_modified": null,
