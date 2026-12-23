@@ -1,7 +1,7 @@
 {
   "sources": {
     "google-news-industry": {
-      "last_fetched": "2026-12-23T11:01:50.290Z",
+      "last_fetched": "2026-12-23T18:21:52.893Z",
       "last_epoch": 1797681243000,
       "etag": null,
       "last_modified": null,
@@ -41,19 +41,18 @@
       ]
     },
     "gdelt-industry": {
-      "last_fetched": "2026-12-23T11:02:24.576Z",
+      "last_fetched": "2026-12-23T18:22:31.168Z",
       "last_epoch": 0,
       "etag": null,
       "last_modified": null,
       "seen": []
     },
     "google-news-companies": {
-      "last_fetched": "2026-12-23T11:02:25.766Z",
-      "last_epoch": 1798022790000,
+      "last_fetched": "2026-12-23T18:22:32.219Z",
+      "last_epoch": 1798023923000,
       "etag": null,
       "last_modified": null,
       "seen": [
-        "CBMiswFBVV95cUxPQlZ3UVozTnEwYnhLNDRhekM0X1pMVjE1eDVlTVdBYjNNVW9IT3Nvb0gxaDdlcEpZWUdwaXZZME5idzE1S1pEd1RwdFNEMHBMUkIwWnF0VFUzbDEtWWlRd29nNEJVeTZaeWIwaUZ6eDV5WHBvZzJLQ0MzTUpsS0YtTlc5OU04c19wWGNKUTNfZU1EMXRXc1NPbml0UDhZNmRvUUJZMWRyRmVYUFpGSzRWQTFlZw",
         "CBMilwFBVV95cUxPYUpoRmlaVUpRLVVxU19zenVKellpTHhiNFotTWpzM2lIdjh0RVdxanNtMGNST0JrbnN5cEFJWnY5bWpmTWVuMnQ3S1Q1aHh4RVRYSXl1NG9oRzZldVc1Y3g1Q01QSE5idGhaYWltc0ZkNk5TclB2d2F5YTVJMk9hNFdZV3VibjhYQW9TTW9oaW5BTDBGMHNV",
         "CBMivAFBVV95cUxQblBGR2xLZkUyT08yZFRvVUdPOG16T1FyQnFIc2lrblFqUEtCbFNGV1hTMk82SzlIWWlzYjhhTUlwZDBIdUY5UlNwekg2Y0dMdGh3T2FnQWRyR2xfbU1OdHZiRy1Ubjg2eS13czJTUDFrdnlZQzRJZXBzY2FlblFFY25OTTFOU000Q1NZLXR5ZzFURlA1eHoyTDI5aHJSVGdrd3lUdHlFQ3JJRjlOMERQamozdzk4OC1veVJPSw",
         "CBMicEFVX3lxTE5EZ1ZJU1RCYWU1a3RnZW1YclFneG9jU05YY0N6c0FyV3dkclkzY3hQdjdXMUhpQUN4TFhid1lpTVZRQmVGOU9tNGFuS2RIcVBZTU9XUDZMSmE3d1V1dnNrbHc5LTI1ZDVOV1F0elBVQjE",
@@ -352,14 +351,15 @@
         "CBMimgFBVV95cUxNLWpZSW9ELVRvZDZwUXdMOGc5YWdvSlFmZnNtTF9yMDVQbVREc1BmeXo3MEtOSlZxejA5Ni0xaE5rZnllUUd0dXZzODRibDdFd3BRX2RUS2U3MHhJWV8wVUxEbUhVekQ4TVVOY01palR5REhYRXVzM1J2eXhuajM3SHV1YXdQMzZET0FXQWxWSmtpZ292ZlFmanJn",
         "CBMiygFBVV95cUxNa2E1Qi1PMjhXNDlURGRKaC1TNHhYTi1sZ01QSVB6MGphN1VKRFZBQWt4QVhBeEYtY0VSd3Y3eXhwa0xva0tnM1JHMmNTSTBtZlVCSUp5VWdkMEN4WS05U0dndGwtcWZvQmRaenhiVnpwazhsWXFqV2JuQ3dWX2pMWWdCLWE4bjBWLUY5VENyUHIzTW15azhxQXVoQ1V0emFhTk9QTElKTnpWSlVkQkhlaHNrWWI1OV93ZVFYQVFjNjVkOGdadzRiLVdR",
         "CBMiuwFBVV95cUxPZV9mQjVPZGI1NWtaSFNneVVMVHN2SVhJQ0FDVW5ycnJ3WU5uVmYzWVFZNEx3SUQ3dUItQTdIZHYycVRIa3Z2WUpwRUZfQ2VMWXRJZUNjVU00bUU0Yzc2c2w4eGpYSWQ5YV96Y0NlMF9rcmc4SHNhQ3Nqa0JCSmlVOWgyMHY5bjZQdzluRUhqZ3NZS2pXVm1LejNsemJ4QXBkb1lXcHAxR2tvdHV4VUFhTmUycTIwM2R0NnpN",
-        "CBMixAFBVV95cUxNdGFUWnNyaEU2MkRxRExLLUZILVYxNWZ2ZElDYmx6cVpNVmU4MkNndThHczZyLUFld09xYTRtdDBTamZfOUY3cjZrRTNraUhDNjkwYWh0c2Z5UVE3cHViVWVrRVU1Mi1CU01Fay14ajZ1QWkxVTUzWW9ZakdJTmNvbVJQQ04tbXVzdE42QlNDSDNDbkpCVW0tSDQ5UUJHcXpla2djSWpSa3lCd2lmRDdmNFA4eEY0U2dDRU96SkZYTFFqTDFT"
+        "CBMixAFBVV95cUxNdGFUWnNyaEU2MkRxRExLLUZILVYxNWZ2ZElDYmx6cVpNVmU4MkNndThHczZyLUFld09xYTRtdDBTamZfOUY3cjZrRTNraUhDNjkwYWh0c2Z5UVE3cHViVWVrRVU1Mi1CU01Fay14ajZ1QWkxVTUzWW9ZakdJTmNvbVJQQ04tbXVzdE42QlNDSDNDbkpCVW0tSDQ5UUJHcXpla2djSWpSa3lCd2lmRDdmNFA4eEY0U2dDRU96SkZYTFFqTDFT",
+        "CBMiwwFBVV95cUxPZzJ4aWdxcTYwbXRnUE1LV2dPSkdQSTVwNmlxZXJYMHBENnVJWlppWlpGaDFsTnBFeWpDeHZXalp4b0F6NmRIeFQ3U0RzbmpqOU9fNTNpc0Zyazd3TVdveWc4M3A3cTJURjNWMGJ2dlpCZnZtV2lUdFRCTjlFR1d4dmVjNzRXYXptbm9maVVsWGNFSUxwaUJWRUI3OHJSeVZUOHNrNXdseTNJbUZEWEVsNTBGSVVEak1sR1U3Nl90ekRNOVU"
       ]
     },
     "et-industry": {
-      "last_fetched": "2026-12-23T11:02:25.799Z",
+      "last_fetched": "2026-12-23T18:22:32.337Z",
       "last_epoch": 1797756818000,
-      "etag": "\"0a25d18192c3fd6daf8b2251d09d94136-gzip\"",
-      "last_modified": "Wed, 23 Dec 2026 10:43:38 GMT",
+      "etag": "\"00d58e1e6ac063d4fe0262a17a2d67a1a-gzip\"",
+      "last_modified": "Wed, 23 Dec 2026 18:06:08 GMT",
       "seen": [
         "https://economictimes.indiatimes.com/industry/healthcare/biotech/pharmaceuticals/pharma-sector-revenue-to-grow-11-13-pc-in-fy27-on-strong-exports-domestic-demand-crisil/articleshow/134460174.cms",
         "https://economictimes.indiatimes.com/industry/banking/finance/banking/holding-companies-nbfcs-rejig-assets-income-to-escape-rbi-scrutiny/articleshow/134525412.cms",
@@ -377,14 +377,14 @@
       ]
     },
     "moneycontrol-business": {
-      "last_fetched": "2026-12-23T11:02:26.109Z",
+      "last_fetched": "2026-12-23T18:22:33.034Z",
       "last_epoch": 0,
       "etag": null,
       "last_modified": "Mon, 03 Jun 2024 17:36:31 GMT",
       "seen": []
     },
     "pib-releases": {
-      "last_fetched": "2026-12-22T15:23:44.243Z",
+      "last_fetched": "2026-12-23T18:22:33.580Z",
       "last_epoch": 0,
       "etag": null,
       "last_modified": null,

@@ -1,7 +1,7 @@
 {
   "sources": {
     "google-news-industry": {
-      "last_fetched": "2026-12-23T11:10:26.001Z",
+      "last_fetched": "2026-12-23T18:29:20.305Z",
       "last_epoch": 1797990478000,
       "etag": null,
       "last_modified": null,
@@ -34,20 +34,18 @@
       ]
     },
     "gdelt-industry": {
-      "last_fetched": "2026-12-23T11:11:00.483Z",
+      "last_fetched": "2026-12-23T18:29:58.857Z",
       "last_epoch": 0,
       "etag": null,
       "last_modified": null,
       "seen": []
     },
     "google-news-companies": {
-      "last_fetched": "2026-12-23T11:11:02.955Z",
-      "last_epoch": 1798011896000,
+      "last_fetched": "2026-12-23T18:30:01.492Z",
+      "last_epoch": 1798045258000,
       "etag": null,
       "last_modified": null,
       "seen": [
-        "CBMiZ0FVX3lxTE1rZHBmU2FjU19tOUc5cDROaG42WXVaVjVTWWZGYllPa25ZbkFRRDZhSHVCZ25ZSEtDamp6VG01TDUyeXY5UFJRWU8xTENMdnJKbWZHTk5CY2RxdlZlZHBDZnl6TzY4SU0",
-        "CBMibEFVX3lxTE8yYVFVS1pzNklEcDV4OTlxY0l2S1hmQVhZRHl0SnFxVWh5eUpYY29TYXZLUWdTdHZkTEdMNml3RnhoN3gzQk80Yi1mLXhLMmpPT19IeGR5ZDZZcm40Z2ZrSGVLNjllNzlRQU9xbA",
         "CBMikgFBVV95cUxON2EtUUo5aVhCc0J6LXdubjVKanRXWWJBUlczMEpCbnMtU3pmOVdybTRxSDhSZTh2dFh0NlFxbmstZ0JFVDJzODlSMGVWcXBSMm45cDVia3owd3pKLXkyeFFNT3NwbkhiOXU2bDBwT1d2WFlqN0plX1Q1cjJPZllPbmpuNkd1TEN4YkVmM0d2Zi1rZw",
         "CBMiakFVX3lxTE1xUkZ3V0pjSkVOX3Uzb2VIQlBHZ1R5azQwX0k1aGhXeWJWd1p5V1dma3ozcURHRHV1QllvQ2V4aDFsQUg2SE9WMVpEcEMwZUdKeWVvTHFLaklzemJXeGM2RXZaT3pZcDJvNkE",
         "CBMifEFVX3lxTFBoTGtiMjR4b1UzOHhQMy1LaXYxZkdJOGpobjNFeDl3ZjhBbkp2MFpLYi15dncxWWVTMVRkeURieDNQOFlzaGNTaHl6elB1cElORXMyVzZzRkJMcVlzWVpEbnpWVERUTWZxd0tGXzhzMXhPUXJjREQyWDFZSTc",
@@ -345,14 +343,16 @@
         "CBMiugFBVV95cUxOcDFsbExOZ0hBT0FqSUc3QVZFeHoyYmFYZFkyVE1EajhCUUwzaDk0eWREQ0NnY19IMEdOVFV0SnVtbUFvTWZORUYwS1QtZWthbkdQVzd0LUJxQWcwQm45b3o4blh6SUQwODRlUVZkcU5nVUE3eHdOck9oTjcwbnVuZDdGdDRIbnZ2Yld3TlBuU3QyZDRZMUNyVVh1eW9qTk9MbWVhcmx1VXFucEFzWl96UUVleGNmVlBTQ0E",
         "CBMivAFBVV95cUxQRUp5QURhcEV3dG9zWFlBVXF0OW5XejRlZXJ1UDdtU1p5eUFEX0hZWU92aU1rLU5pLU8zY1AtTkpmUGFxb0o4M05rNl85MElTdVJqYnRVU3VnRUJDbm8wUlFrSUlONzVVT0xCd3Y5ZzRCR0FRTmpPWnFTMHBiZzdXUG5scHlfTmZoX3NWRUxnUFRYRmFqR2d5aUpiZlBreTNvNjN5a3J0X09MY2QwQXFncE1jWFBzSVQ3dXVBbw",
         "CBMiswFBVV95cUxQaVl4QzF1YXBzYUJyS1REc0h5X2lNTml5dThjQTRQMlZRNWUybFdBN2d2OVl2RWxJc2lBSElfaDJsX0R5WS1zcjhVOUJ3aThpQ3ZtLXluY1B3WnV3T0hxWFBnYUVvLVR5blJFYWl6ZF9WeFRZT2QwTVNvc0UzN2x6UmYwLWdzOFl4N2YyYmxpclVrS0dFR1BjTnJQaUpnZl9ZXzFlZjFWMGd1bzZ1VFRCajZYRQ",
-        "CBMijAFBVV95cUxONkZLamduWE9JZkpNcFNJVEI5SUlrVXJrVnNxQjZURmdSSy1kaDRFQ2pSRDRiU2RZOWZlZDZXMVZibVY1T2F0bHphWGRQMjA2cXVTSm5rT2ZIYXVoSlQta0piZkUydzh4NFY3QWk2bkhHQjVxbXNKeXYtX2IxMXlJOC1HNDM1aFpvMHNOYg"
+        "CBMijAFBVV95cUxONkZLamduWE9JZkpNcFNJVEI5SUlrVXJrVnNxQjZURmdSSy1kaDRFQ2pSRDRiU2RZOWZlZDZXMVZibVY1T2F0bHphWGRQMjA2cXVTSm5rT2ZIYXVoSlQta0piZkUydzh4NFY3QWk2bkhHQjVxbXNKeXYtX2IxMXlJOC1HNDM1aFpvMHNOYg",
+        "CBMi4gFBVV95cUxPc25ULW5iVzcxbF9qTjNYbDBfcjJTMExpdmVnZlVweVpqYmZQY0J1YlVNV25VNWhzb1pGYi14akJhdEFLZ2dZUGFMYVF3d2ZXMUtqTXJMb3RhLTZvWm94eFlDZFZPVWpFRm8tME1HYnROdUlxaGVLUWtvTTlLT1RlZnZobmNZNndJWFgyQWVXR09UQmZCNVJIY1kzN2FxaUNJeTZ2dVdDRzBOQ2xiM1laWnRoVUNCUGFqOFZBLUw5bXdXT3B4Ui1ITkNvWS1LNnZUQ0hPcEVGci1ScFlzcmR3ZnZn",
+        "CBMiggFBVV95cUxQR1RwZXhtVEp3ZGZ2SXVxZVRWd1QxRVJhMWJnXzl0ZU5pdFl4NGEyV3l4WTVkekRKV0RiNFk1LVFBQlVhajhkTnp4UGo3UmJzUksxX0NzcnYzelZvbXo0Z3NWSElfaXNPNldpTkp0anN2QnV5NjhZaXQ4R0FqTmhGd3ZR"
       ]
     },
     "et-industry": {
-      "last_fetched": "2026-12-23T11:11:03.050Z",
+      "last_fetched": "2026-12-23T18:30:01.925Z",
       "last_epoch": 1797848319000,
-      "etag": "\"0ab75f6a8b8a6cfa63d679240d6dae45e-gzip\"",
-      "last_modified": "Wed, 23 Dec 2026 10:59:39 GMT",
+      "etag": "\"00d58e1e6ac063d4fe0262a17a2d67a1a-gzip\"",
+      "last_modified": "Wed, 23 Dec 2026 18:06:08 GMT",
       "seen": [
         "https://economictimes.indiatimes.com/industry/banking/finance/insure/jobs-in-line-as-irdai-commission-caps-force-insurance-brokers-to-rethink-models/articleshow/134573767.cms",
         "https://economictimes.indiatimes.com/industry/healthcare/biotech/pharmaceuticals/maharashtra-fda-cancels-cipla-warehouse-licences-over-drug-violations/articleshow/134641214.cms",
@@ -383,14 +383,14 @@
       ]
     },
     "moneycontrol-business": {
-      "last_fetched": "2026-12-23T11:11:03.077Z",
+      "last_fetched": "2026-12-23T18:30:02.110Z",
       "last_epoch": 0,
       "etag": null,
       "last_modified": "Mon, 03 Jun 2024 17:36:31 GMT",
       "seen": []
     },
     "pib-releases": {
-      "last_fetched": "2026-12-22T15:28:54.509Z",
+      "last_fetched": "2026-12-23T18:30:02.474Z",
       "last_epoch": 0,
       "etag": null,
       "last_modified": null,

@@ -1,27 +1,25 @@
 {
   "sources": {
     "google-news-industry": {
-      "last_fetched": "2026-12-23T11:06:45.244Z",
+      "last_fetched": "2026-12-23T18:26:33.675Z",
       "last_epoch": 0,
       "etag": null,
       "last_modified": null,
       "seen": []
     },
     "gdelt-industry": {
-      "last_fetched": "2026-12-23T11:07:22.607Z",
+      "last_fetched": "2026-12-23T18:27:10.247Z",
       "last_epoch": 0,
       "etag": null,
       "last_modified": null,
       "seen": []
     },
     "google-news-companies": {
-      "last_fetched": "2026-12-23T11:07:24.051Z",
-      "last_epoch": 1798021319000,
+      "last_fetched": "2026-12-23T18:27:11.952Z",
+      "last_epoch": 1798036687000,
       "etag": null,
       "last_modified": null,
       "seen": [
-        "CBMizgFBVV95cUxOYW4tdEFKdmJ0T2dMem1qMTVTUjEyQk9QeldrbFVnZ19jd1hUVjNaNktjMXpfZVRVSWZiSmNwbXozczJXODAxcXpFZEhSOFNwVzRZcUZEZE9ObzNQNklqRC1VbEo3WUZlbEM2cE5JYkdNc3V4aWE0dmRRRXZyRDRLcVBUNDY2cnZRSHAxbVBYUldIUnhaQ1NjREFXaFN4NWpZZkRPZGdQaVVPUFU5cDljYnpEM2dYSHQ2cUd1WWttM2NHUXRzcFU1bUpMXzhpd9IB0wFBVV95cUxOMkI1NXMyQkQ2ZUlXOFpsSC1Ic0hGZ0NWWXhfTGtxckZKWnl5MUpRZVlHQnRyUGFPQUxGYjZvd1RQeVhNUG9lUHl0NGZoY1BlUjBnRlBxalJXNTVBc25wYnItaDA0UXVFYTVEZHQydHRNYTBmMjRBSVpvckVfbUc2RGR0dVR6QzBwQlJQTnNONDBkQm9tNnZieEl3VTFNcFJFU2VFa09pRlI2Z2NlZEt3NVFfMVp2SUFRNVlmeUxvZWhRTjJ6b004Q2tucnNaRWJsYWNN",
-        "CBMivwFBVV95cUxNSnRGVDZUaEtESDN1c3k0c2hPOFJMWnlxUkFIZUJHUTJ1bmloUzQzaTNtRU0xOW5TTTZsRHdOdXlYQ2ZvWGFNNXU5emZKb2VYRl9tNGFDQ2dXeW9aUFU0dVNJaGJ1aUd6MjJLczk1NGtRVmZsMEZzQWptb3ZoTlI2VUt3bTJVaENPLTZ2WjV0ZEU0RkI5RXVhbUhxUTlMMThPX1JzZ0NrdUxRVFZzM29RNnpYZENUWmJ1TTdrMVY4dw",
         "CBMiywFBVV95cUxOdmlxa1ctMkRnWFRFSzVEN2plQVZGZ1QzbXJsa0paenlwX3JtRGpWU19TRXhPVzRieUxNMzBZaE5vWkMzckxJRWs3UjFtU196bjBtd0IwMFlQU01uZ1ZIcDgzd3RSNmpTd2ZKNTk4S2s5T0NURm1CX0hUQXJtWVN1ZVpQaXBoanBZekpKWlZENUFWLXR2R2pGWUNkdldmWVA3aUFid1ZaNTFzWmlWLVJtMjhHSFAwb2JsUlpoM0pfRzRQRl90eldjTXJ2QQ",
         "CBMingFBVV95cUxNU1F4MkhWN0FpQ0VjQllVY0oxR2Z2VkZ1VDM2RG5uQzFnZG85YTJwNEJfOXFoQmV5emdzZUtPdmRkWWhuYmhPQUdHVXptTjhmR1RoYUdjQWFTUl9qSVBoaktKZG0yd29pR25NdWlOcTc2QlZtc0J6VUUzczJScDR3VzFmdjdTTXNlaDVlT3dDeUNwdnhlVGk4M2tfT3Npdw",
         "CBMiugFBVV95cUxPaldQT1M2VEhseFd4RFRILXVTVVNuQjdhWmtRQW1Mc3QxWEp2RV9xbkhhRXk1cFVrZ1AzcGh6MzNmS2ZtcHpsYlRGVUI5RGZGRjJnWDY2SXcxSGZrNUJCWS11QVRjYkc3SG1yVVBxcXl5SklYOEY1X1FFTmlVdVV6cmJNMVVrSmhTRzZxM3dkOEVPa3VFd3VCVG5GVEFiWmVsdlBsNi1aakNLNjgxRkdkd1FELWF1Wmp4N0E",
@@ -319,14 +317,16 @@
         "CBMid0FVX3lxTE44Vkh3cGsyY19oOUR4b3dBYWRKM3lKc0RvZTU0OWl6bU13ck03NzhvUlNBeGtLUEladVBSVDZLZDAzRnBXZFFDTkhsR1J1LWhtWExYM3FKWGZVMS1IQjhyYmpobHZSM0RBZ2s4SU1iMXIyQ3FoallZ",
         "CBMiaEFVX3lxTE5taFRpbkNnMl8wUnQ4eTZHMTNEOUp1MzRtZDU5TDNMWkluU1JNODhVNk9ZTENxRkN2eURYdVZJWUF6U2RIT3BpRWhLTWhVdERpRE1wbjUxSVpWMjF1bEwyRUctaU04ZHVI",
         "CBMi9wFBVV95cUxOMkVaX3VERUZHaEo3WkFtLTRaQkF3RUtfZGMwVDlMM0IzVGgxeVQ5bTBWUEttbktWdklNeV9Hd0dBczcwMVVtVG56c0JvS09jb0FyT3BJNk9HcUplMlQyZmNIcEQxZ0JRbUI4QUhSR2FwZnE2U0pZclgyaG5xRWRKcHhtWHBfR0xQVzZmNFJSaTRHRFlSRFVtZmF1RTM5Vnczc1JybkItTzFTR053Q2hWdDRGUUszdVZfbVhoNHljbi1FV3F6c0xnazVjR1FzSkZjYU15dk1rYnZRS0FJZ3dEbldYTVFfWFEyaWNfaVRSOEo1cHowc0dF",
-        "CBMi3AFBVV95cUxQSXByU3E5RWo4S0xvd3hveGFjY3dOX1l6SWhQNnRBcXo3N1oxT1ptU3hGVzRFa3JkVjJnYjhFR05PMXU1QlNHMDJsVG93bXZtVnpESUhpLUVCWHQ0OFpfOVdVQnM4ZlQ1al82V3lac0EyUThybXduWlFaelpFNHpIc21oRXl4cHIxOVl4RjU5aF9iN09rcjRKdDVnRHdPLUtla2RUMWIybFNtX1FfZE0tUHQ4MjM5MkF1eHJNYWpGTjN1UHpnd3VneW52ZGc0MEVjNEhsU3U0Y09zakd3"
+        "CBMi3AFBVV95cUxQSXByU3E5RWo4S0xvd3hveGFjY3dOX1l6SWhQNnRBcXo3N1oxT1ptU3hGVzRFa3JkVjJnYjhFR05PMXU1QlNHMDJsVG93bXZtVnpESUhpLUVCWHQ0OFpfOVdVQnM4ZlQ1al82V3lac0EyUThybXduWlFaelpFNHpIc21oRXl4cHIxOVl4RjU5aF9iN09rcjRKdDVnRHdPLUtla2RUMWIybFNtX1FfZE0tUHQ4MjM5MkF1eHJNYWpGTjN1UHpnd3VneW52ZGc0MEVjNEhsU3U0Y09zakd3",
+        "CBMiggJBVV95cUxPTTRidFpwaVJzRUdFdEFLdHBDemxlamdFTDhVOVNXeGdOR1FlM0lLdXgybTJKVlVIWnFVaW5IR1E5VFJtZ3c3djRNa01vZlhhWldsRGIzNzFOS1NnYlhVcEV5NnJNWE9Cd3NtcWl0ZXJaMjhoQ1dfb0hvVlV6VjVXLXZwTzczcTdKS290OVNORFZKTnFxVDV3cnRINDJtV1pqZmJ2WHlWcHJ4WXphbDlrWW5od2c1VDltdE10OVhpY2Zfdm4tZ0ZMU3VRTzRSbUFONkxZdFQ1YWwyTUtjYVFhQVVNN04xNHZZSXpHSDNXSUt6ai1EU2haanlrbkswWF9fWlHSAYcCQVVfeXFMTkRBUXZOeTFZNW9uN1lMOUt6OXBYTnNSd082d20xTjhBeUk5M1F1VEQ5TFFMZTJveXVYd09vbTRZLUVVcmVzQkFvclBlWnVxZHVDc1JwTDVKa1dsWDBhdHlwUFl1ZW9ILVhhQnJNM0V0eUZ3NU9XcW93QUxwVmxCandPdG1rRW83NXFGaXdMaDZoZGNNcTZOZXV6dnpJaFI5Q2Nmczc4QU1wTlctZEMxNDJkYk1pQjJJZS0wa1RfTW5pbHpRdE0yMUNBT29BVE4zUXUzMlptdjZUa2F1Z3JrNHZOdHlzczc3ZjExdDBXRjFxdkpIaGkwUlB6YlY1bEhCaUotUk5sQXc",
+        "CBMi1wFBVV95cUxPVTV0RlNiUlRiOGFzNmVCYnZleTY3RmVqUWRSUUszRVBNRnk1VzRTcWw2WXJHM1ZmQ0RuZ01lZ2pzOHVUV0JVZGNWSWc3UXBNT19vUDF0MTA3MXBHdEN4dWNjWVhGa1g1cVc1RmxNM21rUkNrLWd4c3ZYOXBKVEtfdmtETEYxTzdCb2tlcXdQMkFnUGhVSXBEaF85b3JtYmloaXljbkR1NGxjRG9VbFMxZF9qZlFEWDFleTJESG5GR0dlMXhqUkxycXNRaWdEemtmRU93ME1xd9IB3AFBVV95cUxNYWd0bk5iWTdFc0J4b21UVmR3WnFnTUt1SWprSlh1UThlVUZDS2RwX2F0WGZTNFd2WnRLWldWOWczbHNZZjZnR1lxWU9veVRLWlJnWmVTTDBMclNWTExrbm96RGVXNEFwWlZQSk55RjB4RUpPVHFwUGVSZXYxa09NUmFlMDUyNW1FcHNWZzNMWDRXMW9UZkVVZjE2bFQ3LWt5MEdtMmU3TjRpTURQbHdYVXYzS3NNTUQtM1R6cnVQa1ZHelZfZHNUb3lTeGw3SHpvWXF2MlFSZHNuUWNU"
       ]
     },
     "et-industry": {
-      "last_fetched": "2026-12-23T11:07:24.078Z",
+      "last_fetched": "2026-12-23T18:27:12.091Z",
       "last_epoch": 1798001370000,
-      "etag": "\"0a25d18192c3fd6daf8b2251d09d94136-gzip\"",
-      "last_modified": "Wed, 23 Dec 2026 10:47:38 GMT",
+      "etag": "\"00d58e1e6ac063d4fe0262a17a2d67a1a-gzip\"",
+      "last_modified": "Wed, 23 Dec 2026 18:06:08 GMT",
       "seen": [
         "https://economictimes.indiatimes.com/industry/banking/finance/banking/axis-bank-readies-major-customer-connect-initiative-to-mark-world-tourism-day/articleshow/134466891.cms",
         "https://economictimes.indiatimes.com/industry/transportation/roadways/india-road-construction-pace-to-slow-to-21-km/day-in-fy27-state-capex-to-outpace-centre-careedge/articleshow/134480463.cms",
@@ -631,14 +631,14 @@
       ]
     },
     "moneycontrol-business": {
-      "last_fetched": "2026-12-23T11:07:24.105Z",
+      "last_fetched": "2026-12-23T18:27:12.977Z",
       "last_epoch": 0,
       "etag": null,
       "last_modified": "Mon, 03 Jun 2024 17:36:31 GMT",
       "seen": []
     },
     "pib-releases": {
-      "last_fetched": "2026-12-22T15:25:11.159Z",
+      "last_fetched": "2026-12-23T18:27:13.562Z",
       "last_epoch": 0,
       "etag": null,
       "last_modified": null,
