@@ -1,7 +1,7 @@
 {
   "sources": {
     "google-news-industry": {
-      "last_fetched": "2026-12-23T03:58:40.912Z",
+      "last_fetched": "2026-12-23T11:05:31.494Z",
       "last_epoch": 1797935197000,
       "etag": null,
       "last_modified": null,
@@ -163,19 +163,18 @@
       ]
     },
     "gdelt-industry": {
-      "last_fetched": "2026-12-23T03:59:13.620Z",
+      "last_fetched": "2026-12-23T11:06:05.774Z",
       "last_epoch": 0,
       "etag": null,
       "last_modified": null,
       "seen": []
     },
     "google-news-companies": {
-      "last_fetched": "2026-12-23T03:59:14.834Z",
-      "last_epoch": 1797900516000,
+      "last_fetched": "2026-12-23T11:06:06.862Z",
+      "last_epoch": 1797931595000,
       "etag": null,
       "last_modified": null,
       "seen": [
-        "CBMi3AFBVV95cUxOeUVYWnR4YWFveFJKQVdlS1o1SXoyRE5uM3hKaWFSdG5jZy12MlU5OGhxMnJjRFlteEFvQ3ptS0pTcnYtQUNPSkpmRW94WndidXNZTVNNUDQzMS0xaC1zdzBYT04zZXpNYUFKbkhLYldmend3amxPVWoxOGItck1iU1lWRHdfeDhZMXNtTzktQkRyRHNfVVJuZ2lQYVFEWnJ6amtrZTA4UjQyazFSd0xkT3pvMnAxVGMxWmFXSS1BUmVDM3ZxLXFCOXBqeXh1NVI2VnJGZy11Tkg1UElD0gHiAUFVX3lxTE4tY3dYaTJXRVc3Szh4SzJwaVRwSG5EZ3hObEFHMWR2MzNuaDNSZ180VjFxSEtOTU81TEpQZFJVTlJCZEtqeElRV1liY1VLV1VBRy0zbU1ZQU40N18yY2oySXlqazA5REU3U1ZyQ0EwcEYzQ1FxTEhOakN6dnNuLXdVVV9RcWpHdS1xVjVicnlKRGozTVIzTUxIM2lEVC1LSDBVbUFrNzkzQWRJY0VqSGhKTm9RY0hZM1poa2hyY0drUk1EOVpDZkVXM1BLbUxCU2ZVV0UyRFFVZHBCMk9Cei1jRUE",
         "CBMi4gFBVV95cUxOLWN3WGkyV0VXN0s4eEsycGlUcEhuRGd4TmxBRzFkdjMzbmgzUmdfNFYxcUhLTk1PNUxKUGRSVU5SQmRLanhJUVdZYmNVS1dVQUctM21NWUFONDdfMmNqMkl5amswOURFN1NWckNBMHBGM0NRcUxITmpDenZzbi13VVVfUXFqR3UtcVY1YnJ5SkRqM01SM01MSDNpRFQtS0gwVW1Bazc5M0FkSWNFakhoSk5vUWNIWTNaaGtocmNHa1JNRDlaQ2ZFVzNQS21MQlNmVVdFMkRRVWRwQjJPQnotY0VB0gHiAUFVX3lxTE4tY3dYaTJXRVc3Szh4SzJwaVRwSG5EZ3hObEFHMWR2MzNuaDNSZ180VjFxSEtOTU81TEpQZFJVTlJCZEtqeElRV1liY1VLV1VBRy0zbU1ZQU40N18yY2oySXlqazA5REU3U1ZyQ0EwcEYzQ1FxTEhOakN6dnNuLXdVVV9RcWpHdS1xVjVicnlKRGozTVIzTUxIM2lEVC1LSDBVbUFrNzkzQWRJY0VqSGhKTm9RY0hZM1poa2hyY0drUk1EOVpDZkVXM1BLbUxCU2ZVV0UyRFFVZHBCMk9Cei1jRUE",
         "CBMickFVX3lxTFBYRkVYWW1JZmtBem1EaFpvXzBVc3hFdkpnVm11N2FLMVZuR201T3pWY2ViaV9KRHN5N1YyeEptSXZpbG5LRjE4ZTNnVDBVZ0lfd2FXSjhvaG5CVXhvQUpXNW5pTUJBVEpISXhUblg4eGhKZw",
         "CBMivwFBVV95cUxNZnppeThJLWo3VlROZW1QVjJaajdSMWo5cnRLSTNETENnc3h6VTdnVlp3bzlENkxHN3ZQTVRNd3V3VUpsUEdqY0VCcWx6b1hKY0stQzBmRkJ4cXo3VXNGaUNmNVRhSGtDaU0zWVZ0WkRFcUJ2YU5DS1FDcVpXV3Y1T2RaS2lCWGZxSGgtcHlZSVB1RXlYcTlmQVJBTEluc2ZXNGFEckxDQTlnUHZmTnRLVHRneGhuYmE1LXFqZ0d4MA",
@@ -474,14 +473,15 @@
         "CBMinwFBVV95cUxPR29aQkpCMWxzZ29sZWZGQ18wRjVMNWRaeGR1THkwRktTZFBFZ1dIUHZPWXF0Z3VPT3lpYXI0a2Fzd253MGRzUi16SVFkYWJFczFaWDdHOGlKUjJVOTBkVm1ORl8zamxLOTNxUVVmRXBlTGktdGlNSVl3QkVtZXJTaFR4VG5IWXlPVk9KUWU1WjBRc2NtV0x3RUp6cWZ0dzQ",
         "CBMidkFVX3lxTFBPZDJkMTBnSXRiYlBPbTNfaHZ3M1ZQQVVNTnNzNExxSDdPWTZtR3lLVnk2a0hqbXcxWkNqWTFESjR3S3l0VjBRYzNVdE5vMldYRU5ZTFJlQkhPR1NaRlpGOC1KdkhYQmwtQ2M0aFo2UE1YVWJkYnc",
         "CBMihgFBVV95cUxQcDZOTG5LeXM0LWlQNHFGUVlKbU9yT1U5NmxiM1dQR0dZbXBIcFpWbERNSTBQbU1FVFl4bVJrWF80MDZGZHV0Qldtdk15LTdwNktZdVgwV3BsMGxiTnZOOWd1N3dkUWxJcWpuWGpmVjlPMzkxVF9HZVRsVW9pRTBSTUR4ZmMzUQ",
-        "CBMiR0FVX3lxTFBBUUk1XzRkazh4X19YemZKeWV0RnhrLTBFWUNDZU9HQWNBRmdLcm9mOUF5SWFqV2VOSkRoelJlQ01ENkszN2lv"
+        "CBMiR0FVX3lxTFBBUUk1XzRkazh4X19YemZKeWV0RnhrLTBFWUNDZU9HQWNBRmdLcm9mOUF5SWFqV2VOSkRoelJlQ01ENkszN2lv",
+        "CBMiuAFBVV95cUxPZS10NHhsUVZUcHctaDJmaFlhTGNxamlNcG5KTWZCZVRjbmFiUkxJZzVFQS1ZRWpjbi1Yb05BS3c3RVNPeEJpckNxTGtMR0M1Yl9mMDkwUnRqU25IMjBmOEZodU5zUndWeWo2bEFvSXdlYWRiS0pSMmhmYzRBczlBOVhXREN4TnZMNTE2SDktY1pONWVLczAyMFFYcmJ2UEVrMjM1dC1iWEVKQUFLajQ1TTBPQWNGWmhK"
       ]
     },
     "et-industry": {
-      "last_fetched": "2026-12-23T03:59:14.971Z",
+      "last_fetched": "2026-12-23T11:06:07.024Z",
       "last_epoch": 1797766862000,
-      "etag": "\"073b603872b607b4f0e190334e24ece88-gzip\"",
-      "last_modified": "Wed, 23 Dec 2026 03:52:50 GMT",
+      "etag": "\"0a25d18192c3fd6daf8b2251d09d94136-gzip\"",
+      "last_modified": "Wed, 23 Dec 2026 10:47:38 GMT",
       "seen": [
         "https://economictimes.indiatimes.com/industry/indl-goods/svs/chem-/-fertilisers/himadri-speciality-chemicals-sets-rs-3000-cr-revenue-target-for-its-arm-birla-tyres/articleshow/133313272.cms",
         "https://economictimes.indiatimes.com/industry/cons-products/liquor/diageo-agrees-to-reformulate-india-whisky-rum-drinks-after-flavouring-breach-sources-say/articleshow/133301953.cms",
@@ -563,7 +563,7 @@
       ]
     },
     "moneycontrol-business": {
-      "last_fetched": "2026-12-23T03:59:15.026Z",
+      "last_fetched": "2026-12-23T11:06:07.313Z",
       "last_epoch": 0,
       "etag": null,
       "last_modified": "Mon, 03 Jun 2024 17:36:31 GMT",
