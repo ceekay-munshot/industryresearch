@@ -1,26 +1,25 @@
 {
   "sources": {
     "google-news-industry": {
-      "last_fetched": "2026-12-22T21:11:54.676Z",
+      "last_fetched": "2026-12-23T03:58:07.873Z",
       "last_epoch": 0,
       "etag": null,
       "last_modified": null,
       "seen": []
     },
     "gdelt-industry": {
-      "last_fetched": "2026-12-22T21:12:33.885Z",
+      "last_fetched": "2026-12-23T03:58:39.652Z",
       "last_epoch": 0,
       "etag": null,
       "last_modified": null,
       "seen": []
     },
     "google-news-companies": {
-      "last_fetched": "2026-12-22T15:24:25.221Z",
-      "last_epoch": 1797941599000,
+      "last_fetched": "2026-12-23T03:58:40.501Z",
+      "last_epoch": 1797954180000,
       "etag": null,
       "last_modified": null,
       "seen": [
-        "CBMirAFBVV95cUxOZGZJaElMNGhzN25XMVpoblNxenpnMWpNSnI3cWFxaEJTRzFPN0lwRVd1U1cwTDBqdVY4VjVlcFEzeXJVQXhmN2N6NV9LTXViOEd4S0dqS1pKeVl0dVVtcElBdlJlbGNWRnQ5YWdEWFVYbjNUSTA2eUpqcU14WXhpTHp6dXBoTmlVeTM1RmV0Z1BCQV8xZU5wZUprSFBEclQ1Ni01dzNTOTRXN3Yt",
         "CBMirAFBVV95cUxPT1FzTW9pZ2VNQXFrVFRGMEFtQTRiWDc4NnJ4OUpPdncxOHJwSngzZVpjU2xsSFBZSTl0SHN6U2p6MmxyQnZzNEMxdzhHaWdmcVJyZk9INS1RQ0IzUGFIUG1mYkgyZHpGTFZnZjc1TUtldnpsTXNZTDFHOWFjWFdhMHdkSDFZMEJ6RjRiOW5ScHYyMWRTN0pHcnNmeFo0RkNZcTVrYmdWdlNfQWFl",
         "CBMirAFBVV95cUxOaDhIWjhXbkNwaDVTaEJRN3VCU0REX0xPejdHVFN2OVBnd0w0SnpxNHpLaTk5VW1YZ2xibFNhRWN5WFhBVnJ1aThtQTJKcWZ4U0VaMFBHNlNKUkRTRVpxMGFnV2FfZmRqc3Zadm93R2xBVUhnQnVuWTdRTGk0MVdvZThISFAyQWs3R2hlZEdhZ2NjaUxUVHc2TERySjVVaFJ5RGIwVTFyQjlvRHFH",
         "CBMirAFBVV95cUxORGxBMVo4dGtpSFg1ZWJCRWpvMTZWWmdwcWkxZ3RyXzFBWW9oTGw3MmU5c0FHVk56akhxaVZpRTEwME1Ocm0wNklKMElpUlZGT281aVYzdy1uMnowXzR4b2ZBYV9zVWhMRnZ4LVN0ZmVsd3ZkZU00bmw1N2JsY0NYb3hRVkh5YWpGZHNzUGhDaUxxRi1Vakd2dEJKaC1DektnVTRMQUJXZEZxTG12",
@@ -319,14 +318,15 @@
         "CBMitwFBVV95cUxQN3g4ME9MLUR6YjE3Yi1yN01iYmFRbXMwY2ZEWDhQVUpjYmR3cktiRGJlcWRGeGQwN0ptbnFhWnVjYlMySzF0UUl6SUh5WW1RRjBCakRXaDMxc2tBZnBveG9Ba0lFUWxpTDVZZGlzTlpaMlREdXZSTlpiSnN1eGQzNThpSGNwSUFtZkVpd28xTmRfRWgwSGdPVnoyemhjaW9BTmQ1QTJqSlZFRUw1M0lTaFBMYi1DWms",
         "CBMivgFBVV95cUxOc09paWNLMTBWcXVwZmZKY1FhamFEQUwta3pNZGFhMnpDZ2FzZlgwM1FfWi15VlZwTTRMdGpHTlExME02UTUxNVE4cFZiYkh6UU5MOVFnaW5TemRrR3pyeDhuWi0weVZkSkZuSzJoMTNTS1lMVFN3VkVxS2kyb2hCZ2xSZVhOVHNyN2o5OXgtS3pBci1VTjdpUDdJVG04Z0NkYkFaUWJxYlpLaEhBM0VvLW5oc3llVWcwUVFjX0F3",
         "CBMiiAFBVV95cUxOc3o1VS1JQjBBS0ptQTRCVjFIdWdjRG9PN3ZiVEpjNXhBRkRmZGpEQ29ET2ltYUxwY3VGTHZNcmt0dmI2ZGYwMGszR3R5ZjRsZmxXc0hTTUdrT0ZtQnVLX1VaZU9Cd2dOTFlHRnV6NlNtLUlfejliY3I2LXlqRUt6Qm5wMjk1Vjdi",
-        "CBMi0gFBVV95cUxQR2ppUG5pcDBFT2JtQ2xsVmEzU2c2MTNDUEpGc1dRWXlPVE5ZTkdUVVFRWXNSQ2hKV3puZkMxUkdVTDFLSDJBS3hPZzBaR0NHbEpmQ2RMdTB3Q3lkbmpFQ0xiVUJRVXZzUVpRX3Ryb3ItbVlGcHE3Ml9lajBuN1hvY0FlbzN0eWI5RDh6cGlhalMwYWg2YlVVUXhDMEtabThJdWhVcTFiUjF6VGNjeFdWN0NOVHIzSjJMdFdpZi1WcUpPdC15bzQyeDFzRkZuRlBtelE"
+        "CBMi0gFBVV95cUxQR2ppUG5pcDBFT2JtQ2xsVmEzU2c2MTNDUEpGc1dRWXlPVE5ZTkdUVVFRWXNSQ2hKV3puZkMxUkdVTDFLSDJBS3hPZzBaR0NHbEpmQ2RMdTB3Q3lkbmpFQ0xiVUJRVXZzUVpRX3Ryb3ItbVlGcHE3Ml9lajBuN1hvY0FlbzN0eWI5RDh6cGlhalMwYWg2YlVVUXhDMEtabThJdWhVcTFiUjF6VGNjeFdWN0NOVHIzSjJMdFdpZi1WcUpPdC15bzQyeDFzRkZuRlBtelE",
+        "CBMidkFVX3lxTFB2ci1LamlkZEFHaW5OYkNaTjEycDRtWTZiY29PS09jaHdLWF9VUDJLMmFHTDVRZGFiVU1naGFxcWVwcm0xc1NXRWt1X1VRSG42Z28tSkJnTzBrcWFFUHlYelNuNDdGNGxWX3hWSFZRX0FrMmwyU1E"
       ]
     },
     "et-industry": {
-      "last_fetched": "2026-12-22T15:24:25.254Z",
+      "last_fetched": "2026-12-23T03:58:40.591Z",
       "last_epoch": 1797499033000,
-      "etag": "\"0a5e82e0e3f07d4d1a2a2de12ef724bfb-gzip\"",
-      "last_modified": "Tue, 22 Dec 2026 15:16:25 GMT",
+      "etag": "\"073b603872b607b4f0e190334e24ece88-gzip\"",
+      "last_modified": "Wed, 23 Dec 2026 03:52:50 GMT",
       "seen": [
         "https://economictimes.indiatimes.com/industry/healthcare/biotech/healthcare/tata-capital-healthcare-fund-iii-invests-30-million-in-tenet-diagnostics/articleshow/133299776.cms",
         "https://economictimes.indiatimes.com/industry/services/education/small-city-aspirations-power-education-loan-demand/articleshow/133324094.cms",
@@ -531,7 +531,7 @@
       ]
     },
     "moneycontrol-business": {
-      "last_fetched": "2026-12-22T15:24:25.279Z",
+      "last_fetched": "2026-12-23T03:58:40.706Z",
       "last_epoch": 0,
       "etag": null,
       "last_modified": "Mon, 03 Jun 2024 17:36:31 GMT",
