@@ -1,7 +1,7 @@
 {
   "sources": {
     "google-news-industry": {
-      "last_fetched": "2026-12-23T23:57:51.748Z",
+      "last_fetched": "2026-12-24T04:04:30.509Z",
       "last_epoch": 1798038848000,
       "etag": null,
       "last_modified": null,
@@ -309,19 +309,18 @@
       ]
     },
     "gdelt-industry": {
-      "last_fetched": "2026-12-23T23:58:09.007Z",
+      "last_fetched": "2026-12-24T04:05:08.768Z",
       "last_epoch": 0,
       "etag": null,
       "last_modified": null,
       "seen": []
     },
     "google-news-companies": {
-      "last_fetched": "2026-12-23T18:29:19.529Z",
-      "last_epoch": 1798040697000,
+      "last_fetched": "2026-12-24T04:05:10.281Z",
+      "last_epoch": 1798065672000,
       "etag": null,
       "last_modified": null,
       "seen": [
-        "CBMivAFBVV95cUxPT3JrZ3dpbHBZUm11ek9vNjJJaWRBMnVnbGdvU2Y3b3VmSkFkY1pCVzYzdFgtSkVWRUZXQ0NxSXdGS05PdVdhZ2lIZFE0Sm1IOXdYVWJHV3hTWW5hZVhnVG9WXzZhQUxBRnp3SWI4WEItTU1iR3MwampsSzQ5YWlHaGtCMzU3Vl8wb25RVzJCT0pzeHR5OTNCajJlTXZaZmFIN21DOTN4Y3N4QVpSVWlPVDlhMmx0QnByb2ktdQ",
         "CBMigwFBVV95cUxPUHhGSk0xaEJIQlM5dFpWSWJFT080REQ5MldEUHpfeFlKZy01V3RmdkpBb2VXc2tQNUtRd2ZXVnFyODBUWWFKYk1FWVBSUFY4T0Jsb3BSNVBNUnBWRm5wOHl0MTRid2VhWHJtMERfSFhSaU1TblYzSE9xZjItakROd2JXMA",
         "CBMi0gFBVV95cUxQeFJnTEdrSEFfU2FodzJqdjJET3JjOU0weFZja09VQUZva1BKdFpBNWhpTTZlZDhXNzN2RGkxUzZPWUdFWk5Rc2E5dE1oYWY0dGktNTFVdHJJdjFJbWlLUl96MURqdHpYV2Nkck9lVTRjblZQdHZldzNna25WVVNsR2lzeDM2SXUyZFNGcVh4d2NrQ0JreDlkVkVvaUthZ1BaTVBfem92VWV1Y3JrYWgtcThxTFpjc1ZsdzlfQ0ZhNVJ1QktBLUVia1J1LTRNT0JpU0E",
         "CBMitAFBVV95cUxNc0g1X2hLczVaX25odm5vWTY1ODhWUFFOSU5WWkp1aTFMeTFkRXpXNEVmRGxkcDNtVjNTaWFNNF9jVFgxTW1nbmhYWHpFMUc0MEFTM0w1bnVqQnhzbmlVS3FMckNESEJNcTRDX2xHdEhyRFZkTEZ1SUl5OTU5Z2xJSEt3YUEtOU1BOW1HdF9WaE42cEhyWmc4bHRGcWMyUzBiMmw3RWFqUG44VVoxZ044R19HZGY",
@@ -620,14 +619,15 @@
         "CBMipwFBVV95cUxObU5LNWE3SEZTdkVlMTlCNGg5R3NEN0c2aDFtZVZReXExYUpBMEdjdmJXY2FzNnlWRzNMZzNlQlV6S3JrTXp3TTdGNWFySVhiSC1IQ3RKZ05qZkNZejZteENFYzRVdjd0bE9RREMxWllGd0MyaExzYkVpNkJHY3VmVE5zM1Njdks4N3ZUeklra2J1SFhkMUMwYlQtNkMtc21vZWpONm80aw",
         "CBMi2wFBVV95cUxPbGl2aE1mbHAyMG1pd2tzcnFJOUFvNTRPSHY4cUxqWHYtQ0VzbFBkUmZwcjRPU2J1WVFfSWU3cWlHZTcyeHV6Wld1R3BLUkxXb2ZydjlGMkkzN05MUE8yRENBU1VscU10OXp3TUUzTDhEZllGbzJvM3V2d0ZUYUt2RjZsZmwyb3pYeEtaRmVBRjVkazEtVUhteEVoUmk4X2w2UndOSzVXQWdSNFZDRVA0ZEpKcHBPNHQtX2FxeXdkOEQzNUdSUXRZaGdaVzFnVlFBbkJWY1k1OHBfMjQ",
         "CBMiugFBVV95cUxPX0NMOVR2aUxvNHBCZU1IdDhWbW54aTJ6ZWZOdF9DbGlaUGdWY2VhTkduUkRYM1JuOUQwdzVKeDFsVHhkbTEyY2JMWXlZcWdya2tLQ2plcFpmaVJYZzdUV3Q5S0UxSnhFMGdOTThub3ppME9CVEJianQ0elF6VGJrX2M2U1kzeEc0NENwREkwUHFwMURsM3JtVEU2RFl6cmFBSjdNSlB5RWxjUGFXT3JCd1pNVjZiUzNJZGc",
-        "CBMiXkFVX3lxTE03Z09SWHpHQjh3enpnSDBYSWVzS29IbDJGZzV3dHFXRTVCU2dXYjRDLWgtZkZ3Y21ERnpQbjBpclF3U1NueDd5OUxfeENzUjBjSU5OVHRIcU9Db0FLZ3c"
+        "CBMiXkFVX3lxTE03Z09SWHpHQjh3enpnSDBYSWVzS29IbDJGZzV3dHFXRTVCU2dXYjRDLWgtZkZ3Y21ERnpQbjBpclF3U1NueDd5OUxfeENzUjBjSU5OVHRIcU9Db0FLZ3c",
+        "CBMiW0FVX3lxTE40QkRxU1lUakQ2RS00TE0wblVSNVJKdmlIZHlNRkxJd3JReEZJNlN6RVBnTW1HQzh4VWxISnV5aVlHbDk5SkRkOXIzeE1pcHlNMzRrVlBIQWJST0U"
       ]
     },
     "et-industry": {
-      "last_fetched": "2026-12-23T18:29:19.652Z",
+      "last_fetched": "2026-12-24T04:05:10.335Z",
       "last_epoch": 1797930350000,
-      "etag": "\"00d58e1e6ac063d4fe0262a17a2d67a1a-gzip\"",
-      "last_modified": "Wed, 23 Dec 2026 18:06:08 GMT",
+      "etag": "\"0328ebed724a36d161892cb2e3a4eaec5-gzip\"",
+      "last_modified": "Thu, 24 Dec 2026 03:39:54 GMT",
       "seen": [
         "https://economictimes.indiatimes.com/industry/media/entertainment/anymind-group-launches-anycreator-stream-in-india-to-help-creators-monetise-live-audiences/articleshow/134408355.cms",
         "https://economictimes.indiatimes.com/industry/cons-products/fmcg/reliance-consumer-products-quadruples-authorised-capital-to-40000-crore-as-fmcg-business-scales-up/articleshow/134445016.cms",
@@ -739,7 +739,7 @@
       ]
     },
     "moneycontrol-business": {
-      "last_fetched": "2026-12-23T18:29:19.777Z",
+      "last_fetched": "2026-12-24T04:05:10.370Z",
       "last_epoch": 0,
       "etag": null,
       "last_modified": "Mon, 03 Jun 2024 17:36:31 GMT",
