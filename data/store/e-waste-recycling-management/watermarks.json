@@ -1,22 +1,22 @@
 {
   "sources": {
     "google-news-industry": {
-      "last_fetched": "2026-12-24T04:07:01.391Z",
+      "last_fetched": "2026-12-24T11:17:53.012Z",
       "last_epoch": 0,
       "etag": null,
       "last_modified": null,
       "seen": []
     },
     "gdelt-industry": {
-      "last_fetched": "2026-12-24T04:07:24.775Z",
+      "last_fetched": "2026-12-24T11:18:05.806Z",
       "last_epoch": 0,
       "etag": null,
       "last_modified": null,
       "seen": []
     },
     "google-news-companies": {
-      "last_fetched": "2026-12-24T04:07:25.827Z",
-      "last_epoch": 1797987148000,
+      "last_fetched": "2026-12-24T11:18:06.788Z",
+      "last_epoch": 1798101404000,
       "etag": null,
       "last_modified": null,
       "seen": [
@@ -223,14 +223,20 @@
         "CBMid0FVX3lxTE14WERXcGt1YWxOSFJoSWtvM0pJRTRObl8xY1pZTnExY2ptUTNTQm5OR0NQeWt3MU5oUDUxeHNOOF9oc21yLThFdnVsRUF1cmsxUEFjQlRxeU9aUG44bkpLTkFkRFF3WC1seWVYVkVqTTEwOVpuNDA0",
         "CBMi-AFBVV95cUxNQVp3X213cXMxVk9ZN28wRzhWOGhtU201QjhXQy1neGkxUTJKNU1ZZUdEcWJjVFhwcVdMbWF4SE5OU25WbVRvSl9nWERNdjJ2T0g3WTBJQWpyek05bzBFeXQ2V3lVYUZpMFMxMWZjZHMwNTBrUGtIRG9aT016T3VfMlBwZzNMajhQU2ZCbGpTZ3hVLUdxUm5WTG95S05sa056dGhiM3E1Y2NVc1hkaE1sN0lPSXpQNzR0ZTRnSFUxVEx1eVZ5VDQ4ZEVIZFplemVRaGJYR2xuV0hEdmNpTnZVRFlKMGVJeWpHZlZ5YXRTZDc2R2FZTjZMYQ",
         "CBMifkFVX3lxTE1yb1NRMEllMWN4R1E3aU9tcUhrTUJiRjJpd190TE5MZGVmUXdhUWs1NjRQR1lDXzJVRE1OdGZueHZyOXIyMUpHZVJVQ3BsZ3lKOElMcC1EM29UT0t2aU10TVctanI2Vm9vc0I3V1BJUV9RZVFTaDhXblBzd09NUQ",
-        "CBMid0FVX3lxTE1VYl91M05tbnVrQS1fRDBxWXk3bzcxUmJzdkYtejFZVmtDbFdkX3VwOWxQTzRKM2Q5TVVjamUtQ2hINnZaZkYzVnotOTM2cU5ocVRuMG44ZU45MElkNldzS1laY29XTnBHeklRNU8zT2lCaHd4Q1lN"
+        "CBMid0FVX3lxTE1VYl91M05tbnVrQS1fRDBxWXk3bzcxUmJzdkYtejFZVmtDbFdkX3VwOWxQTzRKM2Q5TVVjamUtQ2hINnZaZkYzVnotOTM2cU5ocVRuMG44ZU45MElkNldzS1laY29XTnBHeklRNU8zT2lCaHd4Q1lN",
+        "CBMijwFBVV95cUxNMERmVnlFaEptb3liYm8wSUJXeW9CTXc4VkFpSzh2NVdxRnVieWpiNU1BLUJTbmdzN0JkOThlVVQ5aDhuLTJiUThvVWg4eTdOcFVEVWJydHo2QkVnVEE3LS1xYW8wbXZ3OHlfQXliUXpRNFdNU2VlNjRVdmsxMFdsSmZYZEI0ZGZLQ2VVZklsdw",
+        "CBMijAFBVV95cUxOZGpFRnEtalY1VlBfV3JzdjNGU19Mc0N1c2dka1BUVjlJNlNzTWtWaFRCV29GZzRicEFrUmJLM21Qb3liaTJEOWFaNGo5S0tPYlQ3cENEOFk5SDIyQTdvUGVSc2RGSnpNVXd4aWNtRWM2OEttdWtpMDJYeGRHRDh0Ym1GZnhzUmNtT3Ywbg",
+        "CBMiogFBVV95cUxOT3RDb1NaQm0wRnlrSjVBUE15NFRLRXNJOHZ0Q2RqOFNtcGg3V0ZFYjdOUExSQnN6eV9lOUs3aFFNX2dxNVF0RTFmbzFuMUlJVnBnendqUDhucjU5TGQ1TjNrZm55elVFaUVWalQ5aEY2Z0szZk9DTDFRTlpsbmItNERkb2lmU19SVEVhUFI5akxMdjNkWTZueXJDX0VHaXN6QlE",
+        "CBMiowFBVV95cUxOdF9yeXpRZDlBWU5Fd0pnREFmTEVuNXNEUlBUMExoRHN5YmlwOW44eVI2NDZEVWNLc2hwV0dHVHdpejhlcENxVldESjMtcm9WSG9Vdnc4YTNFSldvaWw4NnAtNlZMMmtKc1V1dWxXcTl1MFlRZ0E2dEkwSGxPQkd2YTlRUDdOYldvZXNJbjdxRVlxYzZ6THc4Y3JHS2FxaVY0Slln",
+        "CBMia0FVX3lxTFBjTjZQZnQ0YU1pN29UejFqRDAwT1VjZUpPYjI5MEZVcVNpSGtGLU1oRzNpZ3A1UTNkRVo5NUZhYVRNSlBOTGJscUtUQnVzSVFNVTdPRVdQdHREejRfYjlkbDVzU0ZhYjBRRlhr",
+        "CBMipAFBVV95cUxONzh3Z3ZuVGZvTEMzZHc1SUFCbG1FeFhDWlhKazdmYWQ4QVFub3ZlNlZkWjExbTh6RHFDZU9qbXNvdS15VE9xZm5SQzdGZnk3Q3NkZ2ZmSkNzb28xNkstWXlWMlg4Z0lRLXhoSWhMcjNfWHZWR1pHemRORzNsX2MxV2RQellrZGp2dl9PMHdmOWZpYXphWldjVlNRRWRCcHNIQTlHbg"
       ]
     },
     "et-industry": {
-      "last_fetched": "2026-12-24T04:07:25.967Z",
+      "last_fetched": "2026-12-24T11:18:06.814Z",
       "last_epoch": 1797451102000,
-      "etag": "\"0ed22e3540b503fc49e26b6b1d61f86ad-gzip\"",
-      "last_modified": "Thu, 24 Dec 2026 03:55:55 GMT",
+      "etag": "\"0361459f064c79aa146a0d6c6dae454e9-gzip\"",
+      "last_modified": "Thu, 24 Dec 2026 11:05:20 GMT",
       "seen": [
         "https://economictimes.indiatimes.com/industry/telecom/telecom-news/trai-issues-draft-audit-manual-for-drm-based-digital-addressable-systems-seeks-comments-by-october-30/articleshow/134840672.cms",
         "https://economictimes.indiatimes.com/industry/services/retail/e-commerce-festive-sales-touch-rs-24000-crore-in-first-two-days-mobiles-lead/articleshow/134868597.cms",
@@ -315,7 +321,7 @@
       ]
     },
     "moneycontrol-business": {
-      "last_fetched": "2026-12-24T04:07:26.008Z",
+      "last_fetched": "2026-12-24T11:18:06.866Z",
       "last_epoch": 0,
       "etag": null,
       "last_modified": "Mon, 03 Jun 2024 17:36:31 GMT",
