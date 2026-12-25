@@ -1,27 +1,25 @@
 {
   "sources": {
     "google-news-industry": {
-      "last_fetched": "2026-12-24T23:53:23.503Z",
+      "last_fetched": "2026-12-25T11:15:08.779Z",
       "last_epoch": 0,
       "etag": null,
       "last_modified": null,
       "seen": []
     },
     "gdelt-industry": {
-      "last_fetched": "2026-12-24T23:53:44.268Z",
+      "last_fetched": "2026-12-25T11:15:11.365Z",
       "last_epoch": 0,
       "etag": null,
       "last_modified": null,
       "seen": []
     },
     "google-news-companies": {
-      "last_fetched": "2026-12-25T03:44:50.078Z",
-      "last_epoch": 1798023333000,
+      "last_fetched": "2026-12-25T11:15:12.411Z",
+      "last_epoch": 1798188956000,
       "etag": null,
       "last_modified": null,
       "seen": [
-        "CBMi_AFBVV95cUxQUzhiazBDc0p2ekx2QmctRXRZejZRdkVjajBGTG8yTW91bGVGVnlROG1sSFhaWkRMdUpETm9xQm9TMktlM2swc3ZlOHRZNUVRTDhuZGh3cC1CeS1Kc1RUVzBjc0lEUVdiV2xwbi1XZ2hTaTVMTlJHWmI1N0VwZlN6WUVRZmRIZDg5UFZOTXVaU3hQM2pNekFGVWN4ZWJMMTM5NGpyQVotSjEzeUhRQmNRYmJENlpxbmJPcElyODh1MGRCZzJnRjQ5RFNEd0dIX2lvd0xKU28zcjVweHpyUTNwcnVCV1Vhb3FqeXhsa19UbUx5ektXcDNjdDBNTUzSAYICQVVfeXFMTnV4YnZmeXJZaUp5MThISTQwNWJEMENXMmE4MW9nVEtfRDhGY2YwaVNUTkVzeFRkakV4TklCNjI0R3VUZlFnd2lCWEsyQW1aWVEwRnhVVkQtV3ZpNGVVeklYMTJ0ZEF1Zm1WXzNQMlFPUkJfcGVGOHJGSm1QcWhhRkJ5SThrZENiQXo4YnJGZ0NWRUdvdDN4NXpieGVUU0ZOS0ZPbmlUUldRVkM3elg1MDY0OEFLMWdqRFBSWkpHQ2piYzdGdFVmbUtKUEkwX2laanM2bFYxanQtdDRDU2M0dEEyQ2xUMGt6c0IwWXRZajJqVko0Zk5UY25VZmFPT1JLbThB",
-        "CBMisAFBVV95cUxNcVprSWFlZWNBSGJISUVKdVhTdWhGclNVVmhLSWNxQ0I5LUdHOVF1NmtQS0x0ZFp1NGQ4RDR3dHFIVU9ramVOQUJDMlZoeXZGT3VTQ2tmZldUWkF0Uk00R29lZ2pDbGtPVmstYVNfUEtRd3M2Q3Vfc1ZRQlM2NWRUVExSMUlaTG9IT2RKUVNXX2lFOU5COWoyQnZtTHJvWXBZQ0hibExYTXBzVTBWX1pPaw",
         "CBMi3AFBVV95cUxPSjNCRnp1TXFTSXJhQmNicHJaWmVGYWJoOEs5QUt3dlJZZkhYUkdyaEZoVDlmV1ZXS1JuTDVnZ3JQV3E4bUZXTFJEVkZZREdaSlpfaWVQM080T1FYeEVLYTNCQ2U2SkdmRGdHT3Z2SE9TM3VfeHJnTjh0NUwtRDJtWU1USjEyRWJJVE9JM1ZEdlR3c1J3RUJYSHpNR0d6X2dRVG4zZU9fSnlHcE5mc25QRkpGOG5Sanh1TkZ6bUQyazdjUG93TVF0bHJDV0h0eWtBYWZoLVpLdHVxNDJl",
         "CBMixwFBVV95cUxPWlZ3ZlR2RS1SN0s1c05NckR0elNwekV3Mm54Y3k3N1IzeERRNEZadk8tTDlvLUpoempKTnNRNTNZU2hDek1WclhZZFpURUVINUY5dGZhd1k3Zkc2SVZKbmtsNE8yVThpSm9hVHUwVFNoN3NVcVM3cDFKUzVpSjZiWmV1VFpGekFEZ09GQ2x5Vmk5QWU3TjcyU1BBUm90azJhWkh4VzlQUmFwVXBCNVRpdHhCWEY5Qk5ZQmZwdEFBYkpNQUljeHJz",
         "CBMilAFBVV95cUxPTXQzekpfSDdTTHV0MVRVMkl3TlVmOVpxUE9Sa2lYZkQ3UHdRd1RqOERsSnJHNzRIdHdONm1KVjVybVk4VWZqZzJxdk5pR0lwTHlMalNTMEFUSC1vcVJIU2NFWjdWdVREc0VDeWx5dEtoUURFQzRrTTVILWx6WWhKTmF5UXN1cUlTM2ZscEwwUVhoamlE",
@@ -319,16 +317,17 @@
         "CBMidEFVX3lxTE9POFhUeXJrVkVETE9pay1SOUxVNmR4ZFR4WEYyOGtkcHRiNGxTY1g0TGJJWXJiLVA4MWpYRTdLZjlVT20tcGo1VWhKRjhwbjExRjg5eHhpcXhEMGhhODdNTzlQcGhmZHY4UDA2aXV5N1IwbkQy",
         "CBMiigFBVV95cUxOa1ZKa01xdTQxWEl2em41SjVUNFFGNFozdHhEMURjNXJha19PNkU3bml4WlU4U1RDd09MN3JCZEI4dy1YYms4bXNOajJVaEdJcU9xRFducFJvNTU3dGV0S1FDSjhJTzhmVDE1bkdJTzUwNG42U3lvUGhDaHRxRXJ0dzE5d1JSd0M5SGc",
         "CBMivAFBVV95cUxNak9KOG82QWo5Z3ZrMUFuMkpxNkpRVU5fZGlQUGJXN282ZlliZGt1NXJGc0JEdUZTTF85TUlhOWcyV0phRGN6VHlXamM3dUlTY1UzdXRRYVNTa3lyS1NXa3VaU3otbEpQNWczQlgzYW1Iem40Y050Tnh4WGlrX1VWdzI4SE1iV0N2d1FhVS1vQ0U0TmJzbVlkUE82c1hlM3R0RmdhVUZ5QXRHcTNMYzVKdWVGamFGcVNrUjRuZg",
-        "CBMiXkFVX3lxTE9NOXN1OEJYUDFTdWRXV050b25lcnEtZEhhZ2Nzc1VTcnpBYWZwLWQtWEMxSXE2T00zQzVGSEwwbnZMZUlvU0s3dEhGc2J1VUVONGZ5Zk1fZldFOEhRdVE"
+        "CBMiXkFVX3lxTE9NOXN1OEJYUDFTdWRXV050b25lcnEtZEhhZ2Nzc1VTcnpBYWZwLWQtWEMxSXE2T00zQzVGSEwwbnZMZUlvU0s3dEhGc2J1VUVONGZ5Zk1fZldFOEhRdVE",
+        "CBMizwFBVV95cUxOZ0xzLUVRNm9QRmMxNlRXcFRFWXBLc3hjYW1aM0dUQlo4NkVtaHNwYlFFMHRRYjJnX3BqZTA3NGJkZ3NHQ0dVTWk1QmhNNU9lUFcxVUVIeWpuWHlvb3BaOGFwRy1obUd3LTI1MGZuSmlKYkNkeDRpeEl3M0dyckZrMVdyMHVjUVZYMjFDck5zOTluMGVzT2JsQkhFY3ZIZFFES3REM05iRmI0UEM5MGF4SFl1NDY5TUxZSmhzdEZ6MFZOREVCVFltS1ZPdTZkUDDSAdYBQVVfeXFMUHptQlZveHpKdUd4LVZ5bGx6U0RnQ2Z0eGZ1MXhPWHNQbnVxa2I3MzVxZmRtWHdEdGpUa1VCNXA3eFAxYUxuMktXLWdHZnp1aDJQajRnMjhxSzFtMjhUcjI3aG1vaDNXNFJJLVRfVlBSS3BwdnFGNEp6aGpCTjZyTnQzWGJwTG1QSVA3cjFxOWFUS1BlNi1TVVNYNmtBckZ2dHlEdF82LUFvVjZzYkFEdk95bFdTZ2xlRnVfVTU3ZG0xMGRHOWJpNGpSS1k0Nk0yc0tLMUJuZw",
+        "CBMiwgFBVV95cUxQUF9OalFVUFU0eVVZVmdsZ3ZobDNYN0h2QTNzS2U0RGo2Y1N3dTFnV3l2YWlHRzFBQW91Ykd6QVN3eWtZQ09nSzUxSFFBak92eUVfeVZFVGhnT1p2cGJPYkdHU3VRNHpyNGZzY3JxbjM1dk9GNzNyT1FJWjlmaW50bVdBX0xwanN0ZzZ3Zndqb2tBTGE4NW9IY0ZEVkNubmdDQWlGaXFodjl3Qy0wUXlZcHlmTGE3V0FkVS1scDBvcnUwUQ"
       ]
     },
     "et-industry": {
-      "last_fetched": "2026-12-25T03:44:50.109Z",
-      "last_epoch": 1798129102000,
-      "etag": "\"07180c167a9ae43f6cb3e8d4bae34ecfc-gzip\"",
-      "last_modified": "Fri, 25 Dec 2026 03:27:09 GMT",
+      "last_fetched": "2026-12-25T11:15:12.431Z",
+      "last_epoch": 1798178941000,
+      "etag": "\"00037f64896732e2ba3fe00fab9ab7912-gzip\"",
+      "last_modified": "Fri, 25 Dec 2026 10:49:54 GMT",
       "seen": [
-        "https://economictimes.indiatimes.com/industry/media/entertainment/media/beyond-cricket-investors-game-for-sports-next-big-bet/articleshow/134833637.cms",
         "https://economictimes.indiatimes.com/industry/cons-products/fashion-/-cosmetics-/-jewellery/govt-withdraws-key-bank-tax-benefit-on-gold-silver-and-platinum-imports/articleshow/134810050.cms",
         "https://economictimes.indiatimes.com/industry/healthcare/biotech/healthcare/pharmacies-drug-distributors-may-need-approval-to-advertise-prescription-medicines/articleshow/134811961.cms",
         "https://economictimes.indiatimes.com/industry/banking/finance/banking/bank-profits-may-rise-25-in-q2fy27-margins-to-recover-gradually-in-second-half-report/articleshow/134806377.cms",
@@ -627,11 +626,12 @@
         "https://economictimes.indiatimes.com/industry/banking/finance/banking/sbi-bank-of-baroda-icici-bank-axis-bank-seek-to-expand-cyber-insurance-coverage-as-ai-risks-mount/articleshow/137004946.cms",
         "https://economictimes.indiatimes.com/industry/transportation/airlines-/-aviation/india-weighs-cutting-airline-pilot-notice-period-to-60-days-after-3-years-of-service/articleshow/137004538.cms",
         "https://economictimes.indiatimes.com/industry/auto/auto-news/jsw-motors-sajjan-jindal-china-chery-automobile-combat-suv-india-passenger-car-market-chinese-technology-dependence-localisation-plans/articleshow/137003308.cms",
-        "https://economictimes.indiatimes.com/industry/healthcare/biotech/healthcare/building-a-healthcare-innovation-hub-department-of-health-abu-dhabi-the-economic-times/videoshow/137021776.cms"
+        "https://economictimes.indiatimes.com/industry/healthcare/biotech/healthcare/building-a-healthcare-innovation-hub-department-of-health-abu-dhabi-the-economic-times/videoshow/137021776.cms",
+        "https://economictimes.indiatimes.com/industry/services/travel/india-to-host-world-travel-tourism-council-global-summit-in-2027-after-22-years/articleshow/137033677.cms"
       ]
     },
     "moneycontrol-business": {
-      "last_fetched": "2026-12-25T03:44:50.153Z",
+      "last_fetched": "2026-12-25T11:15:12.450Z",
       "last_epoch": 0,
       "etag": null,
       "last_modified": "Mon, 03 Jun 2024 17:36:31 GMT",
