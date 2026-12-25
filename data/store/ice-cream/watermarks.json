@@ -1,7 +1,7 @@
 {
   "sources": {
     "google-news-industry": {
-      "last_fetched": "2026-12-25T11:14:32.989Z",
+      "last_fetched": "2026-12-25T18:03:01.439Z",
       "last_epoch": 1798182726000,
       "etag": null,
       "last_modified": null,
@@ -309,19 +309,18 @@
       ]
     },
     "gdelt-industry": {
-      "last_fetched": "2026-12-25T11:14:38.586Z",
+      "last_fetched": "2026-12-25T18:03:35.916Z",
       "last_epoch": 0,
       "etag": null,
       "last_modified": null,
       "seen": []
     },
     "google-news-companies": {
-      "last_fetched": "2026-12-25T11:14:39.445Z",
-      "last_epoch": 1798136804000,
+      "last_fetched": "2026-12-25T18:03:36.823Z",
+      "last_epoch": 1798199820000,
       "etag": null,
       "last_modified": null,
       "seen": [
-        "CBMiwgFBVV95cUxQb3E3RFZOcHVoYjZQQnh2TjJfaHNfVXlYOVZvV0I4ZzZNdWVXbUhLdGgwQ0w3LTlTMDhidTY3R3RuSnUzdDl6UEtSZENuZDMxVks0M0xLektpd25QajhpdjFxVFYtVlpHLWZxZFVvdmpyWGlFVUlDQkhxQ2dsUjRXTVh1T1dHVVJpbGV6MFNHUUtsSjhRSzZCRTZtalJpT3VpZWZPY1B4WGxSUmFiYjNZcTVOVDJaYlN1WXFialBFakZNUQ",
         "CBMiuwFBVV95cUxPSFF0MjdGa2dibHRnR25PYldvd1BBQ1ZidFA2Y05wWklLS1pSTGUtLVVhVjUxLTQ1QmI0eEVHU3p2WGZrSWhoY3JTazZmZ01LQVlMNzNfTVdTbk1uYmhzbHNvVE1fX1h2bnNLVE51eUlTNHlpeGhYeXlJb0hEbnFsMHliVUFXRzBLYk41alJPWGdXekRUVnZWNHlWSm5yNlJKbi03MGk5Z3dLckFIRzVmNkJJVF9BRnVqaWpV",
         "CBMimgFBVV95cUxOSnF4dVFGVXBVeVExN2tfNFlwRjRjWVhfS0t0X3dKb0pCazNlRFJmQi1reWVCNEpoWTlPdHdLLXd0TERRRkQwVVgwOHdudmd1d1BXTlQ0REdSLXZyOVdVekkzSktIN3ZmbDhQY1hjQzEwV0JsRXdiX2k4b29pdDRodlMwc282YVBHZnNnZnE0YVNMVWFMZTg5RVZR",
         "CBMiqgFBVV95cUxQWkc0VjZwMHZYZWc1X1BRV094NHdCTVQ1d0l6UU1raERkMFVXZ051VkxNVlZYdjhVTW5YX25qci1Gek51UHc0MG04TzhrVXlhNlR6c29jNUpKVlZJcnM3TWRoOFhZNnNWYjk4TVNUVGpzNkFSX01JaGptX0NrT0c5cnZwRUNFbU12dGNmdU5iLS1mQzZMN1U4N3FLWkxYNy1MUmN5RWg1Sml3UQ",
@@ -620,14 +619,15 @@
         "CBMifkFVX3lxTE5uLWdFR3ctYlBDNEVBdlEzRk01endaZFd6Nmpoa2xwY1NsV01xSFVsc3AxaGFoQkRqbzZWVTIwb3kxWC0wWFk2aWgweE5tenJvYkhhRHpFcEtXM3dyREtrTUltMFl1c2JKV1hDQ2F2S0FkNlJnaGlTcnBsMDEzdw",
         "CBMiwAFBVV95cUxQYmd5VFJuWFVOSmRXTktDM18xNEdvcjZ2OUpScW5ya0hFYklkN1pRN0hjZ1VNQ0gtOVZ5UWdybGNoMFdWSkxCX013QUM2THVENTBfNEZ3dEo5WldnS1dVQTh1SV8tUEZuT0ZGelFjQUFhd2FpNlZYTDNHZlBBaFlZYTBmMnBXNjF4YllLTGFmc0QxNHc3ZXgtS3RHSUpOU3N3b3JNeC1WM3J6dXNfT1liZEdQX2NXaVJ2ZG1BRnlnSjTSAcABQVVfeXFMUGJneVRSblhVTkpkV05LQzNfMTRHb3I2djlKUnFucmtIRWJJZDdaUTdIY2dVTUNILTlWeVFncmxjaDBXVkpMQl9Nd0FDNkx1RDUwXzRGd3RKOVpXZ0tXVUE4dUlfLVBGbk9GRnpRY0FBYXdhaTZWWEwzR2ZQQWhZWWEwZjJwVzYxeGJZS0xhZnNEMTR3N2V4LUt0R0lKTlNzd29yTXgtVjNyenVzX09ZYmRHUF9jV2lSdmRtQUZ5Z0o0",
         "CBMifkFVX3lxTE5FN3JPemNnanc3aWo2S2hxRXVsRl9FLTNZY0p5Sk5kcjd6bndSR3NUeVY4bmdJelMtVDliUEUwUWkyZURCTUVTM3hjR0ZobEtKNU43SE5yZlhEMFlQZlcwYTdJSjBaMjh3S2FDQ1N0S0FyYW9manVLbWREN1BaZw",
-        "CBMieEFVX3lxTE96Q2EySWcwVVRoSFNWQ0EzWWZvZmxjSjNRaGQzOGlSNzNUajNETTBLMkJLRGxSRFp6UFpwMWVPUXBOS2dWSVAwdC1heGRQRmh4akJMTXJCNDVkT0p5MXZGbTlCdGgxVjFxWFlfdTNOOEtHSF9McWZHSA"
+        "CBMieEFVX3lxTE96Q2EySWcwVVRoSFNWQ0EzWWZvZmxjSjNRaGQzOGlSNzNUajNETTBLMkJLRGxSRFp6UFpwMWVPUXBOS2dWSVAwdC1heGRQRmh4akJMTXJCNDVkT0p5MXZGbTlCdGgxVjFxWFlfdTNOOEtHSF9McWZHSA",
+        "CBMiuwFBVV95cUxOdTZsTU9wZ2NvYnFaeFl1NExqWTZnWEt3M0F1Uk9wSFhsQkVaWm8wQVBoYUlUemxoM2dVNE5Tb0RBVGdtbVhDdEJrMWNRVGRDRmdROFpiVlo4TmwxUnkzU0JzcTU3YWl2dVJzVlVEb0hlOXZ5ZGlLU3VGTnBsZnMtN1lQZUpzMEJHWEhJWWtVUDd2MlpmcUxaMVF1Wnh5dXgxZHFTSnhjMHdaeGhUbGQ1TW5mYkw2SVJxYklR"
       ]
     },
     "et-industry": {
-      "last_fetched": "2026-12-25T11:14:39.473Z",
+      "last_fetched": "2026-12-25T18:03:36.910Z",
       "last_epoch": 1797141203000,
-      "etag": "\"00037f64896732e2ba3fe00fab9ab7912-gzip\"",
-      "last_modified": "Fri, 25 Dec 2026 10:49:54 GMT",
+      "etag": "\"00763ac4666c8543820864e54df15285e-gzip\"",
+      "last_modified": "Fri, 25 Dec 2026 17:50:14 GMT",
       "seen": [
         "https://economictimes.indiatimes.com/industry/transportation/railways/railway-passengers-beware-of-what-you-buy-onboard-irctc-seizes-8000-water-bottles-ice-creams-other-food-products/articleshow/133336176.cms",
         "https://economictimes.indiatimes.com/industry/cons-products/ambanis-reliance-enters-ice-cream-market-with-launch-of-bombay-creamery/articleshow/133678139.cms",
@@ -645,7 +645,7 @@
       ]
     },
     "moneycontrol-business": {
-      "last_fetched": "2026-12-25T11:14:39.493Z",
+      "last_fetched": "2026-12-25T18:03:37.016Z",
       "last_epoch": 0,
       "etag": null,
       "last_modified": "Mon, 03 Jun 2024 17:36:31 GMT",
