@@ -1,7 +1,7 @@
 {
   "sources": {
     "google-news-industry": {
-      "last_fetched": "2026-12-26T17:12:51.332Z",
+      "last_fetched": "2026-12-26T23:19:23.834Z",
       "last_epoch": 1797990478000,
       "etag": null,
       "last_modified": null,
@@ -34,19 +34,18 @@
       ]
     },
     "gdelt-industry": {
-      "last_fetched": "2026-12-26T17:13:03.057Z",
+      "last_fetched": "2026-12-26T23:19:33.570Z",
       "last_epoch": 0,
       "etag": null,
       "last_modified": null,
       "seen": []
     },
     "google-news-companies": {
-      "last_fetched": "2026-12-26T17:13:03.937Z",
-      "last_epoch": 1798284852000,
+      "last_fetched": "2026-12-26T23:19:34.502Z",
+      "last_epoch": 1798305733000,
       "etag": null,
       "last_modified": null,
       "seen": [
-        "CBMiVEFVX3lxTFBQQnA2MDQ3OU1mZUFhcjBSd0N2U1BLakMwRlBQenA0U1R3UUhlZzRieXhDTDNEd25DZUJ2M0FWX1RJc05UUTlJRG1jMDR4TjJMUDZ2Mw",
         "CBMi1gFBVV95cUxObUhCOVE5YWxzSXYxTVBSb3VIYkNlZTloZll3NDB2NnQzMjNoSHoyTXJTaVVUVndOd2dqZU12Z1F3R216VjE2NV9DRHpHVzd1RzJ0XzVkQ2I5RWRCYWt4cGRuSFdhejNXVXJFbjhkMlJHa1dwSHdscnVqbjJ5MlNxN0pFeTI4MEhlVEY4Ri1RSk5VMEFRazhROE1hWm9GODJIQ2V4WUd2WXpZZG50N2ZNS19kZVZheWlQQWthZEFyMWJPVHFMUTYtYkk4dG1vQU9WZmVtS2Zn",
         "CBMiZkFVX3lxTE5DYVdMbXJHSnI3UlZ6YThFMjl3TldscUZtbDZMLXpRUkdldEFDQmhZWmtCeTdNV2xrRkZWT2RVQ2o1aEx3Tl96bFV4MmlBLWxmeVJ0aVNEM3NQVFRNZlpseVhITk93dw",
         "CBMipgFBVV95cUxNTUcwTmhubmhtTlNUNGFqb2dCWXBNNldkZWlSS1loSVA2QTRrdW5paDZ0ak1GaGVSVldDTVZpMnltb0gxN0YxSS00OU9NU25NNmVoUkdnMVVJNWZ6LWtHVW5vMUFDWmEzY3A0R1pxbjN5WFU2ZFpwOE94MzlpdXEwZjZUMWVldjhmVUh2dDdGVTl1QUtwSlJBRV9nT2hOU2FiUXBBMXVn",
@@ -345,14 +344,15 @@
         "CBMiggFBVV95cUxQR1RwZXhtVEp3ZGZ2SXVxZVRWd1QxRVJhMWJnXzl0ZU5pdFl4NGEyV3l4WTVkekRKV0RiNFk1LVFBQlVhajhkTnp4UGo3UmJzUksxX0NzcnYzelZvbXo0Z3NWSElfaXNPNldpTkp0anN2QnV5NjhZaXQ4R0FqTmhGd3ZR",
         "CBMiwAFBVV95cUxQZEZIb3hKMlRHVDI3TlVFcFpvV3hwSmZhaV9DbjFPYkZmc2l0VkZILURFNU9LTllqdUozWkNQdGxxTWQ3cVJneWY5NUlPbDlhZndRYU1aYlFWdFBmd21INWRLUjlONDh5OGZkRFBrMUhKNk9fODNfaXRCZnVLLTV2RllXWTdveUFKZy1QM3BjdnVsV3JZQlR4bUhUWDJJU3JyMUlYYXZaN2JhaEJIS25HenVzUkxNOVkyRzNBMFlMYVY",
         "CBMimAFBVV95cUxPemtWVmk4VmJqU00zNzlUZnNhLTRGYXU4QWFaYjF3UFNMSUMtTzNMSE0yRElHbkFESkpVekdWQjZDcXdZYnpqSkxEX2dLV09nbXNBU1Y5cWVOZzdzSkJQTk5DOXowX01za01HMW0yMnVZYWM3MHl5N2xKSHVmcjdWYjlydDdrdGZfb1g4Q0NZS3V2WFg3T0xZetIBngFBVV95cUxQWXhvWmFZYVJtelNqVFppR3NlT2NveFdqWkxBcVRmVGVMd2tpTWlqUXk2bmxqci0yY3JOWHlLRHBhdnFBcDZhQU9fRHlYUUxiWjBZLXN1LU4tc3NJUVdxdDFwdmg0dWN6c2I4VjZUeTBkSzR4LXBVbDdrYTNsdDVCcjhpdkhfTEJkbXVuYkxuVFhnQjNSUl9Md3o5RkxxUQ",
-        "CBMinAFBVV95cUxQazRNTEJSclkzMHVsUGhUX2N5YTN5eWU5eEFSdzFfQ0IzWXY4ZjQzZXp6N0Q4QkhDSHRPeUN5bnIycFphSTd6NHdkZ0dwUlpISmtoRTBoTWZtVGlJSWdNZ0VnS0RxRWhyZ0IzV3NiaHVCLWZ3ajRSVVQyeUpyaWRoX0EzaHM4R0N6blNNbWNfVHNoS1o5UlN1LVBTODY"
+        "CBMinAFBVV95cUxQazRNTEJSclkzMHVsUGhUX2N5YTN5eWU5eEFSdzFfQ0IzWXY4ZjQzZXp6N0Q4QkhDSHRPeUN5bnIycFphSTd6NHdkZ0dwUlpISmtoRTBoTWZtVGlJSWdNZ0VnS0RxRWhyZ0IzV3NiaHVCLWZ3ajRSVVQyeUpyaWRoX0EzaHM4R0N6blNNbWNfVHNoS1o5UlN1LVBTODY",
+        "CBMidEFVX3lxTE5ILW1XMVlFcVROTGxMNzFjdXRFZjRJZVFNd3hteFE1anBibUs3R21VSXFsSVluMmJua3luT2xkT19mTTgwa1FaZUVSMUprOXBCeFppbFBsSEFZWnVBYkJFcUZFV0twRThRZU1MbkRlMVU0RWtP"
       ]
     },
     "et-industry": {
-      "last_fetched": "2026-12-26T17:13:04.019Z",
+      "last_fetched": "2026-12-26T23:19:34.843Z",
       "last_epoch": 1797848319000,
-      "etag": "\"0243cafeddf6e22b6c16d02bfb26e9660-gzip\"",
-      "last_modified": "Sat, 26 Dec 2026 17:05:30 GMT",
+      "etag": "\"0654639968b5771e7a1f6a7fd2fc3e106-gzip\"",
+      "last_modified": "Sat, 26 Dec 2026 23:01:37 GMT",
       "seen": [
         "https://economictimes.indiatimes.com/industry/banking/finance/insure/jobs-in-line-as-irdai-commission-caps-force-insurance-brokers-to-rethink-models/articleshow/134573767.cms",
         "https://economictimes.indiatimes.com/industry/healthcare/biotech/pharmaceuticals/maharashtra-fda-cancels-cipla-warehouse-licences-over-drug-violations/articleshow/134641214.cms",
@@ -383,7 +383,7 @@
       ]
     },
     "moneycontrol-business": {
-      "last_fetched": "2026-12-26T17:13:04.069Z",
+      "last_fetched": "2026-12-26T23:19:34.868Z",
       "last_epoch": 0,
       "etag": null,
       "last_modified": "Mon, 03 Jun 2024 17:36:31 GMT",
