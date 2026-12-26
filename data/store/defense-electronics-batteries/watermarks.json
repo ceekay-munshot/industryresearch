@@ -1,26 +1,25 @@
 {
   "sources": {
     "google-news-industry": {
-      "last_fetched": "2026-12-26T03:52:37.768Z",
+      "last_fetched": "2026-12-26T10:51:47.511Z",
       "last_epoch": 0,
       "etag": null,
       "last_modified": null,
       "seen": []
     },
     "gdelt-industry": {
-      "last_fetched": "2026-12-26T03:52:49.211Z",
+      "last_fetched": "2026-12-26T10:52:10.805Z",
       "last_epoch": 0,
       "etag": null,
       "last_modified": null,
       "seen": []
     },
     "google-news-companies": {
-      "last_fetched": "2026-12-26T03:52:51.377Z",
-      "last_epoch": 1798255558000,
+      "last_fetched": "2026-12-26T10:52:12.363Z",
+      "last_epoch": 1798266744000,
       "etag": null,
       "last_modified": null,
       "seen": [
-        "CBMiuAFBVV95cUxPYm51cVBzQjhzMHRTdTg5eWtIaTZuRXkzdWhWODY3b09hdEZqRlhqaFRWMmtObThnZzg4LU1mN18yV3pHTE94bkhiOEMwMEZkZ1BwbzFzbE55RWVOdzEtc0M0MkVsa1NyMWhwZHZBRlN1RjRjaGNJLWhid1VySmcxd1VPczUtTjI1OE02cEVxdlZqbTNfNEJoaG9kdkVaVzdqb2hFWjZwcHctaEUyUmZMMEs5cXAzSGpo0gG-AUFVX3lxTE1JS3RROGR6eHlmdmRkU1NwZjNxY0NqenhqWlpmRGlESlZFSU14dHFTRC1rRGpCamszSmVGaFJscjdHRklZblhoS0c0V1ItNmxSRTB3S1M3YUhNcVJFenE2OUZuamdaaWJWUW1BRlJjSEhRb3kzN0xKZXJFb2lMVUZEZFZnQzA1Zl9INEFBblZMVUZEVDA0c0ZYZ3VtcW9MaGRKSDlFVk5mQVRnVUJiYlU1Y2pOaV9vdHhHUjdDRlE",
         "CBMi1gFBVV95cUxOelNSclQzTzNpZFUyNjR3bXRNSDlVdzZXVVlRbERid3dZRVZhb1FqUm45Q3pxODNzbFMxUnhNcGpEUk1UQWRYdnFtZWpaS3JLX0FMemRZU3BIZTJBSldENDE0UFJmUFdRcDhTUlhXWUQ4eUt5YUlYd09vazlzS25DbTdlTGRsR1U5NThyTndRUVhlWm1ER3N1WWZnWFBaQUZNVHFJSWV4V1pBOV83RGNJekJ3QW9YOVNnaFhOX1BLLUktRWVKcjRDaTdXQXRiUFVNMENuR0d3",
         "CBMidkFVX3lxTE1TNkdfTE5zbl93SjlGZ3hiM19pOUdRbzF1OUFpUUQ1WG9pajQ0SlNLMzJrWjdJcVJjbXgxZ0J5UHRCdFJ5T0NxamltNm5MdjhIWnlZY0FXenl0SkNVeHlCYXNrTGR3QTZLSy0yczdJX1dURnVtMUE",
         "CBMiqAFBVV95cUxOdGJ4RDRHaFZVVHNVRmJEWk5GRklRZHk0UHRTYV90XzVqM1NxckswZ1dQX3VlOHJES21OVmpMQWExSDVQaFJ4S0d6MDJSd1BXbnNiV0ljaFo5bzdWQTdhT2RNVXdPbWlrWVhQc2hCeVNrQTJYUWtJbElQbUR1OWZhWnVyU1hfY0duYVNocC1meHNEWHF5YnZESUZBQ0RyeExEVzNtSkVHSVg",
@@ -319,14 +318,15 @@
         "CBMitgFBVV95cUxQMVZ3bzZIelM2U3VRZUZCS1lBUU5lc0dJdDdtM2hSeG4xclFOcUt5MFY0czF0RzR4b2NrZFlreTN2M1B6bmFQbllmWG01cUl1ZXRIZU9YMTZBTFMzVjRsZHUwUkRCQnlqSlcxSm5qbjl1blBPeVdXRFFpWnE2TkN6ODBzV0FrNlNnWEFSVUpOU29kQl84Z2NraGJUZkJ6aVh3NkVORGxtTFBpTFliSDVHckVIOGNkUQ",
         "CBMihgFBVV95cUxQVEpFUGVJWFNpUDBsVDZkbGhOYzlJdnFuTnc3c0xFeE1jaWV5S2lfdVFSQXFaeDBzbmRSNkhsMmxOSTJiMURxSEhNQVBRRlZJUGlLTFhMZGV5bk9FcURaT24xY3l0YTl6cFMzVlFWZ0VhbnVOQlJQaVJqVGwxc1hndVRvRTI0QQ",
         "CBMiggFBVV95cUxNdFFQV0xJY3lwRDBPZG5pZjZGX2xQTGFuVVREakVSVDczMmNoOFc4bkhWcUhHOE1fR0d2YXFMTTgxMGdQUFA4bEdlRlZibTk0ZWpEblFUVldKNk44Ym9SckFYWHFTUEowa0lnRlBPUTNqelFhQ2lrYThjaVg4QUJHQS1B",
-        "CBMigAFBVV95cUxNY1FGRkhvblVDaU5Ja3pXa0lNQS0xQVk5SjNxMGhiSVBoMmFtMXJYVjFHd0lfZWpjaHREREt3XzVfVnpOVXh5dVNrUWFPd1ZsQk9jb25xV3IxS1VFQkRoMUdURnlSUE1KOFQ2VWNlam5xQ0N1Z3RpcmJqMzNWZ201cQ"
+        "CBMigAFBVV95cUxNY1FGRkhvblVDaU5Ja3pXa0lNQS0xQVk5SjNxMGhiSVBoMmFtMXJYVjFHd0lfZWpjaHREREt3XzVfVnpOVXh5dVNrUWFPd1ZsQk9jb25xV3IxS1VFQkRoMUdURnlSUE1KOFQ2VWNlam5xQ0N1Z3RpcmJqMzNWZ201cQ",
+        "CBMivwFBVV95cUxQSVl3OE1IN1d0Yzk5NVZpZXZHZUppQTJSOTJ4UlVhUkJ1ZExmNWtnazJOd1lwWmxwcTVMUDZBMkltdmt6M1VUbk1sUzlLR0dvb1J3Zm14OGVUTG12TUI3c2tWUnBFdGUwa2FGbmRMY3Vrc2FoQTlNUFE3ak1wX0psZTdmUlM2MlVGazlGRGw2RlNJbl9VcUJzV3FRTW55N2xUS0RlUHFXb3g3ZEEzc2RNbWxsZXB3Y3ZoVlM4aGZNZw"
       ]
     },
     "et-industry": {
-      "last_fetched": "2026-12-26T03:52:51.414Z",
+      "last_fetched": "2026-12-26T10:52:12.428Z",
       "last_epoch": 1797451102000,
-      "etag": "\"0729199e8d10740138f5c5150d065891d-gzip\"",
-      "last_modified": "Sat, 26 Dec 2026 03:40:10 GMT",
+      "etag": "\"0d63c357b6f13b8e64a31ebe28880f68c-gzip\"",
+      "last_modified": "Sat, 26 Dec 2026 10:37:33 GMT",
       "seen": [
         "https://economictimes.indiatimes.com/industry/renewables/china-proposes-export-controls-on-solar-manufacturing-technologies/articleshow/135024898.cms",
         "https://economictimes.indiatimes.com/industry/cons-products/3500-jobs-for-chhattisgarh-bhoomipoojan-of-yash-fans-plant-in-nava-raipur-in-the-presence-of-cm-vishnu-deo-sai/articleshow/135012156.cms",
@@ -347,7 +347,7 @@
       ]
     },
     "moneycontrol-business": {
-      "last_fetched": "2026-12-26T03:52:51.444Z",
+      "last_fetched": "2026-12-26T10:52:12.489Z",
       "last_epoch": 0,
       "etag": null,
       "last_modified": "Mon, 03 Jun 2024 17:36:31 GMT",
