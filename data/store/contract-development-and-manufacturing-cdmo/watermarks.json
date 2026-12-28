@@ -1,7 +1,7 @@
 {
   "sources": {
     "google-news-industry": {
-      "last_fetched": "2026-12-28T03:51:05.741Z",
+      "last_fetched": "2026-12-28T12:42:23.479Z",
       "last_epoch": 1798423842000,
       "etag": null,
       "last_modified": null,
@@ -190,22 +190,18 @@
       ]
     },
     "gdelt-industry": {
-      "last_fetched": "2026-12-28T03:51:43.045Z",
+      "last_fetched": "2026-12-28T12:43:02.668Z",
       "last_epoch": 0,
       "etag": null,
       "last_modified": null,
       "seen": []
     },
     "google-news-companies": {
-      "last_fetched": "2026-12-28T03:51:44.306Z",
-      "last_epoch": 1798427226000,
+      "last_fetched": "2026-12-28T12:43:03.581Z",
+      "last_epoch": 1798450930000,
       "etag": null,
       "last_modified": null,
       "seen": [
-        "CBMiywFBVV95cUxPZ2lkOWx3VVF5Z2xXLS1xY0pVN0NwdHZUQW1PeU5uY1RaUGlDbFNLOHR1bjV0NEdRaDJFdDlTelpuZFhQTVg2RnVuRjVXaDdSMWJsWS1EWVJXTjVVZHJqZ1dSVTVRTUtDaWh0ejVmbjVIb3hYejNfRUg0dGlTb2dPamR6aFlJczFTVWgyek5RcklPcjdFa295SG9LbXJQLUl2R1N6Q3REMk43WE5odlFxVmZCYXgyOVBBaXg5MllNd0EtcTdMZFVnbzRmUQ",
-        "CBMimAFBVV95cUxPUG92TjB6V1J5LUFEdy1iUVYxeVIzbVZyS0lzTkdQLVRrMUg3TXBwMUxabHQ2V3ViTnRBanBBc3BXa19qb3ZoSm8xY0VRZmtGdGdxSmVNMUc0VXZLRUJ5ei0zZDV1cU5DSkd1dFFEbzZIUzZOOFlXU0l2SHZIVzczNF9GRUtIRFBwaVVlTl9zUVJjQWxFWnhURw",
-        "CBMi5gFBVV95cUxQNnZ4cUdaTzJrZFdSeFdraUsxbmJwbHhpRnpIT2V4ZnRvNnZ2Z1lsMHAwMFF3YUU5MVVHTTM3NGNadWJlWmROcjdacGpYY003dFFZYzlPOGVVd3BlN2lwMHZYYnl3N0pqVTdTR2EzN3VaaW5Ua3dTeEhxNVNmeDhZVWNiR0xQVVB6Tk5aMzc5NXFONHpTLWZtQnA0dzRZeE51MTdZQlpLQVVKQTNJREdieWp1bmVGUHZDcGZwM2FZVDFBZ3ZzcnlneElSRTRaMFQyMkVzVTdKQTVHOXh1S0d3aXJSRDhyd9IB6wFBVV95cUxPRTFsMU5qdzZUR0N3aTdLWjdZV0VUdG04MTMxUVhkR01iWkRjak5qdDgtUE85cTJSbno3VnJIaEVxX1Y1OUJ4ajNobHpROHZJNjBOSC1qNUhPMFdMdTM0cDdzdGhHRFAxSFgtN0xTNW5JNU9RX0lFMHJEeEZBbFg4aWxXOXNFRzBTeHhKUXhsR1NUdU5ZVC1RVWFaZ0ZtWVhPdUVGVV9jbjVfTDEzZVNSZ29lVnEzQnM3YjJCdDlGVk5DU0JYcE1DOGxpRVpFcThBNVlXV1JBRDNJcnctNnVOXzBiNC1HeFpOQnBv",
-        "CBMi8gFBVV95cUxOeU1hVEM3YUpiOHZ2R2E5M1VrX3FLNkdDcy12eEtfOFRvbEt4empxaFBBWEdzWFpsMk1Hc0tmMVpfa3VpTXRwS1BtVjFsUm9kLUYxVDBvOTZzcHN6OHNzZHJ6cFUzMF9Vb0I0bzc2X2hPdWRMMGN3WjdROHJabk12cklhc2J0MFFMYzc3NEw4cFk1el9felROT3U3X1RRX3F6b3prVkNKVjE2ZnBPT2ZQaVVrU1R5c09OcnBOc0VDOFdUVjdQb1hZbVhqOGU0ODdpbDVtcWg3TUpRVWE0YWdzM2JDYm9IX0ZTaHoxTnY3c1Bnd9IB8gFBVV95cUxOeU1hVEM3YUpiOHZ2R2E5M1VrX3FLNkdDcy12eEtfOFRvbEt4empxaFBBWEdzWFpsMk1Hc0tmMVpfa3VpTXRwS1BtVjFsUm9kLUYxVDBvOTZzcHN6OHNzZHJ6cFUzMF9Vb0I0bzc2X2hPdWRMMGN3WjdROHJabk12cklhc2J0MFFMYzc3NEw4cFk1el9felROT3U3X1RRX3F6b3prVkNKVjE2ZnBPT2ZQaVVrU1R5c09OcnBOc0VDOFdUVjdQb1hZbVhqOGU0ODdpbDVtcWg3TUpRVWE0YWdzM2JDYm9IX0ZTaHoxTnY3c1Bndw",
         "CBMikAJBVV95cUxPclI1bVg5ZHVVTUJDLTE2RjhGcnEwUVZKVXJVc1dXZzF4WnZtQi1CZzZOM0dxNy1tRFFaTnMzRFpna0xLUzdyWTlPWFB5T0s2bUpiWk00XzRqS1pRQXdYTVh4ekxWV1JBLTRUM3N2eXRsbjl2dVpBTWJtR09aNU9rTTNqRHJZV0k5RkludjZNQkh5RjdyQVRhNjJEX29ySUpaWkhRc3J3MUhiWWF2bzhJLWJWMXd5Vjg3cXByQ1NTY2s1X05jaGtlNllIcW5kTVNPaEVKcWYzV0RpZzctOUhoaXBlREJyVGJDRkVsQmN5d1FQR2tKTUhtT1hpRTM1Ti1hQXJQUFl4WFI1R2R4ODlMV9IBkAJBVV95cUxPclI1bVg5ZHVVTUJDLTE2RjhGcnEwUVZKVXJVc1dXZzF4WnZtQi1CZzZOM0dxNy1tRFFaTnMzRFpna0xLUzdyWTlPWFB5T0s2bUpiWk00XzRqS1pRQXdYTVh4ekxWV1JBLTRUM3N2eXRsbjl2dVpBTWJtR09aNU9rTTNqRHJZV0k5RkludjZNQkh5RjdyQVRhNjJEX29ySUpaWkhRc3J3MUhiWWF2bzhJLWJWMXd5Vjg3cXByQ1NTY2s1X05jaGtlNllIcW5kTVNPaEVKcWYzV0RpZzctOUhoaXBlREJyVGJDRkVsQmN5d1FQR2tKTUhtT1hpRTM1Ti1hQXJQUFl4WFI1R2R4ODlMVw",
         "CBMiwwFBVV95cUxNRmtNa1Z3U0VNMDBLbUtRbEhWb0ZKdTNiXy12Mmh1TlM5NjBVR0YtcWtoVnhJNmd0a2FEUVYzM2lCQzYyTHp2YVFaWlRkZF9GYTkzWi1QVWNXRkcySGotaEdwc1dfLTNlc0hKY0lmOTZiRldyazJPUmpncVdySndLRDZZRVdRTm1BbXNLWjBhOU9iUDFLR1JibDgyZUh6SUQ0M3dFME5aUUJ2cU12QkZ4bGlMRUhweGJveGVTbzg1NDJiSzg",
         "CBMixwFBVV95cUxPZlRicXM4NnpfT3VJcVZ0TmNZaXVPSjdIYldhWG1zY25rb3NSOGRSbF9VNW95VHlIXzMwOGYzTThOLXVSSGV4aUN6OW9TLVZTdFJjZXJKaF9uQWdQX0Y3X0RYVThZOGM4V1VVellCU2xjTmp2clpKRE9TWFA4ZkhPNklvZGlnZzNsaktFa0wtQ21raVVCQVFtOHB4ZksyZ19LTlc4YzNPelVvamdveDk3NXdLTUlqaktkcDFsMHlQQ19SenZ6T0ZV",
@@ -501,16 +497,19 @@
         "CBMingFBVV95cUxOR1RCMm53UXdtQVFGX2xSQkZQcGs4OVJrOUdPd1ZQSVZCTjZkeG5VSnpYbW5hemJjUVZSd2lDQ002T05PUDRjY1EzRUotYUJsUGlUY1pxclNrR3psSGJsQmtxSUkybmxSSkw1NFl6dWxLOE84ckdJVXB4YVpZLS13eUhTVl9GY2xLZEU1WmN1ZUVTbWI4T3ZINVlEYmZqUQ",
         "CBMiqAFBVV95cUxNaF9ZMkoxamM3NWxmcEhtS0JuLVR6QVpBU05maXROVHowRHhUQWFGMV82V045Q2ZkY05pVTZqYnRqUDlKSkdxM2cwVnF1QTRSalFYdGp0TFZPMmV0YTJVYkNXTzlnT1V5anpqcDhkeFZVaWNsR2pUZDVVSmVHdVZKRzdGdGd5THB5LW5CVnRwNWVQVFZzV0Jmd0psemNVMWJJTGZuYm1rdXU",
         "CBMizwFBVV95cUxNZ3U4SmxWNU9kc0ZGR1hSS2t6QzBzMUw5NzhHWXdPRjFrWjZsd2lpRU5HekFRXzh1NlQyQUhTcjBfZ2xYQjFpRTVYTHZxcXczOEdNYUZoTEQwd1dZVHRybElSZTJUQmhqRm8tRm1SNFEwdXZQa2s5T1cxaWhVZ1pSUUdySzlNbFYyTW43dllDZExRSzZxempIWjYxb3djbERrb01LZXFVNjlrbVZQbDlEVC1DYlZyb0Fiekp2R0drVmpCN3BVdzh1cjJ0WlpfU3c",
-        "CBMisAJBVV95cUxOQVRsMjhnTVpodjhkNzdVVkdlWk1vLVZqYVdhd0ZOWG5neUpHUGQ5bmJxdWo3T3ZoUENtT2ktdFBLaUJfM0hMZWtXbFlqX2FmOWd2ZE9kUEJFSlhUcU04UVRjX3gzN0VnVUVSRDN6UG9EZ3ZGU3lkNlNYaEhaWWtrTmVSMmxyN1hGR193ZDNwZ3RNWE0tVzFja2haU09OSHVFSFBCRFJ5bk1pNXlPbHU1NVBkbmJ1b3BSVU91S05kaTBXSERhenFCbnQ5VWpuSzlEZ3ZLWGhhR3lWVmkzQmJkRFhsOVk1aFNDbU50RDd0QWJ6WnFjbXM5WFZTTkZsU01kdTdkbDFZM0s1YS02Wl9qUTFGZzZIazhfcDN3SUJZX1dQcGpTUGhRVVNMZ01pUWFx0gG2AkFVX3lxTE9mc0E3V2tiR3EwWTNMTTBaSjFSaFQ5WWZoTTZzWGN1SU51WVl4ZVNxY3BvWlVnU2pfT3BHZi0xX1h3R292bUUzZmNYcG9FbzdIcVo1VWVsNE1LdFZIMy00SXFSN3FKbDBYczR5Nm43NWdoVWpmWHp3YklCbzZSWnk4N0JtZmVRTWtxbEhRcVI3QllzWlhSQjNyVHJqOU1Qa0xxdU8wUjFIRk9BazV0RW1XMGRId1NzdXlwSG11WGxrNG83cG5lM0hFcFdNOUpfSUN6Q085Wm41ZzRkdG9Dd2UwNzRTLURNakx0WjZqZjVrUnA0NjJ1VnBkelRTR2FNTklmUHJ5VDA1RzhPeS16c1Vkc0ttWHNWdFdNeWE1QlF6RHVpQ1M1SkViZE5oclRZLWgxX1gxSWc"
+        "CBMisAJBVV95cUxOQVRsMjhnTVpodjhkNzdVVkdlWk1vLVZqYVdhd0ZOWG5neUpHUGQ5bmJxdWo3T3ZoUENtT2ktdFBLaUJfM0hMZWtXbFlqX2FmOWd2ZE9kUEJFSlhUcU04UVRjX3gzN0VnVUVSRDN6UG9EZ3ZGU3lkNlNYaEhaWWtrTmVSMmxyN1hGR193ZDNwZ3RNWE0tVzFja2haU09OSHVFSFBCRFJ5bk1pNXlPbHU1NVBkbmJ1b3BSVU91S05kaTBXSERhenFCbnQ5VWpuSzlEZ3ZLWGhhR3lWVmkzQmJkRFhsOVk1aFNDbU50RDd0QWJ6WnFjbXM5WFZTTkZsU01kdTdkbDFZM0s1YS02Wl9qUTFGZzZIazhfcDN3SUJZX1dQcGpTUGhRVVNMZ01pUWFx0gG2AkFVX3lxTE9mc0E3V2tiR3EwWTNMTTBaSjFSaFQ5WWZoTTZzWGN1SU51WVl4ZVNxY3BvWlVnU2pfT3BHZi0xX1h3R292bUUzZmNYcG9FbzdIcVo1VWVsNE1LdFZIMy00SXFSN3FKbDBYczR5Nm43NWdoVWpmWHp3YklCbzZSWnk4N0JtZmVRTWtxbEhRcVI3QllzWlhSQjNyVHJqOU1Qa0xxdU8wUjFIRk9BazV0RW1XMGRId1NzdXlwSG11WGxrNG83cG5lM0hFcFdNOUpfSUN6Q085Wm41ZzRkdG9Dd2UwNzRTLURNakx0WjZqZjVrUnA0NjJ1VnBkelRTR2FNTklmUHJ5VDA1RzhPeS16c1Vkc0ttWHNWdFdNeWE1QlF6RHVpQ1M1SkViZE5oclRZLWgxX1gxSWc",
+        "CBMixgFBVV95cUxNT3JYYkpnamoyM0RENEZldGRKQTdHQnZfNS1TOG80MjhwdjBrNmN2RklKTGRVcjR5aHRNZklhcWRSYTlvak1PMUNlUGg1NTdBLXlsaUNZZGpubnFXdjBBNThQWTNVaWszbjR3bzRPZS0wTTFFbTliX0x1RXo4OUVqcjZzX2dsYUEwZnkybmJvRHUweVItX3hvdWZqaXVlcmZKVGJ5ZlNLWWVoY19JcTVmUmVtdlhPLXpyWXo5Vnh5Skw2bjFpcUE",
+        "CBMizgFBVV95cUxOYUU4U0UxTHBnWkk5Nmc1RDhRNUZIZFVkYzBkRHRfZ2ZhdEU5WmhXTXFPQ1hiVWY2UlpsT1c4U0VoakpkRmpkOUtMbTAtQnNscjVOZmVOS2wwZWdwc1NrbWYxMks2RFZWZjF1WDlTd190VEpwSUtqY3g5YzBUamhUemY5Y29RZGsta0pjQzhvaGRpdHlJWDh0ZlM5Q0s2XzJ5VXNXWHRWcHhXMlZnR3RnY3lZR2tqampOUFdqOHp6a2g1X09rNnNMdTZJTHFLdw",
+        "CBMiYEFVX3lxTE0yUXZLMm9XM0dONXQtOE02cHVySjQtNkFLSE1RVEl3VUZEcmZoU2dxbUtNU0tNNTVPRXdMdlFxZExFTUR0WEVvMG9lSXdsb0dsRjI5TWRIOHpocXoyVUdLbA",
+        "CBMickFVX3lxTE42Q0puY3ozLXlJcE1qSzU3RVA0dDdaZWFMemJSazVXZTY0OHFjcmpZdnpPT3NfMUQwUUxmNHBZY1R3TkV5aDZWVVFQM240WENPUGthR2J0ZG0zbVhrdHRleF91emFWTk5FNXlLLU5CNmRDUQ"
       ]
     },
     "et-industry": {
-      "last_fetched": "2026-12-28T03:51:44.408Z",
-      "last_epoch": 1798352138000,
-      "etag": "\"038aef6575c13c296681ea5eb527cf750-gzip\"",
-      "last_modified": "Mon, 28 Dec 2026 03:45:28 GMT",
+      "last_fetched": "2026-12-28T12:43:03.784Z",
+      "last_epoch": 1798438888000,
+      "etag": "\"02243bcd273752c51dd443db3c2f7c307-gzip\"",
+      "last_modified": "Mon, 28 Dec 2026 12:22:08 GMT",
       "seen": [
-        "https://economictimes.indiatimes.com/industry/transportation/airlines-/-aviation/bharat-forge-secures-contract-from-pratt-whitney-canada-for-aerospace-engine-components/articleshow/134692869.cms",
         "https://economictimes.indiatimes.com/industry/auto/auto-news/honda-targets-20-cost-cuts-faster-car-development-in-india-with-tata-technologies-report/articleshow/134688084.cms",
         "https://economictimes.indiatimes.com/industry/services/property-/-cstruction/embassy-developments-sells-477-homes-for-rs-1800-cr-in-township-project-at-bengaluru/articleshow/134687328.cms",
         "https://economictimes.indiatimes.com/industry/transportation/roadways/gadkari-calls-for-better-highway-planning-safety/articleshow/134716366.cms",
@@ -809,18 +808,19 @@
         "https://economictimes.indiatimes.com/industry/services/property-/-cstruction/unstoppable-nashik-credai-nashik-metro-outlines-investment-opportunities-beyond-kumbh-2027/articleshow/136984889.cms",
         "https://economictimes.indiatimes.com/industry/services/property-/-cstruction/signature-dwellings-strengthens-its-south-bengaluru-presence-with-rs-1200-crore-signature-regal-project/articleshow/137036145.cms",
         "https://economictimes.indiatimes.com/industry/services/hotels-/-restaurants/radisson-sharpens-india-focus-on-weddings-mice-sees-india-among-top-global-feeder-mkts-executive/articleshow/137076301.cms",
-        "https://economictimes.indiatimes.com/industry/healthcare/biotech/pharmaceuticals/generics-innovation-indian-pharma-eyes-high-value-leap-in-2027-amid-global-headwinds/articleshow/137075912.cms"
+        "https://economictimes.indiatimes.com/industry/healthcare/biotech/pharmaceuticals/generics-innovation-indian-pharma-eyes-high-value-leap-in-2027-amid-global-headwinds/articleshow/137075912.cms",
+        "https://economictimes.indiatimes.com/industry/transportation/shipping-/-transport/swan-defence-to-build-four-more-tugs-for-denmarks-svitzer/articleshow/137099277.cms"
       ]
     },
     "moneycontrol-business": {
-      "last_fetched": "2026-12-28T03:51:44.700Z",
+      "last_fetched": "2026-12-28T12:43:04.339Z",
       "last_epoch": 0,
       "etag": null,
       "last_modified": "Mon, 03 Jun 2024 17:36:31 GMT",
       "seen": []
     },
     "pib-releases": {
-      "last_fetched": "2026-12-27T10:50:21.529Z",
+      "last_fetched": "2026-12-28T12:43:04.524Z",
       "last_epoch": 0,
       "etag": null,
       "last_modified": null,
