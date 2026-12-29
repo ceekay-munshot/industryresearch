@@ -1,7 +1,7 @@
 {
   "sources": {
     "google-news-industry": {
-      "last_fetched": "2026-12-29T11:49:19.570Z",
+      "last_fetched": "2026-12-29T19:20:39.536Z",
       "last_epoch": 1798105529000,
       "etag": null,
       "last_modified": null,
@@ -220,19 +220,18 @@
       ]
     },
     "gdelt-industry": {
-      "last_fetched": "2026-12-29T11:49:48.626Z",
+      "last_fetched": "2026-12-29T19:21:13.643Z",
       "last_epoch": 0,
       "etag": null,
       "last_modified": null,
       "seen": []
     },
     "google-news-companies": {
-      "last_fetched": "2026-12-29T11:49:49.753Z",
-      "last_epoch": 1798511286000,
+      "last_fetched": "2026-12-29T19:21:14.823Z",
+      "last_epoch": 1798540320000,
       "etag": null,
       "last_modified": null,
       "seen": [
-        "CBMisgFBVV95cUxOTW5Xa3FabkQ2RkZoeDMxYTZXbk95Q2dCS0ZELUJkdGZUcE05UXBzaFdFMGRVOEljYzFaenhjWV9wOG1XQUdGVnphZmtsQ2I0TV9RR09WYnhvVzFFYmdieVFaS1VQdHRhdjlIV3JBNlg5ZU04VnZqR3FuMFVPalJoYXZaTk1CU1VVX29KU3VacU1KYzhYNHdzd1YxTmtyVEEtRUNuei1yR1FUaUpBQjRadDVB",
         "CBMiZEFVX3lxTE8ySHFaNTZqMG05U0E1blp1emx1aFVRXzJKcEpIN0cxNFp5cTZiVjdfREFHYmJfSjF0WG5WVHhKVEJiM3RZaTVzNHBERUc0R3lELWxZalJ2cWpsX2dsZElpMmhtXzA",
         "CBMivgFBVV95cUxNU1RKdFE5TzZ1Mm5kM1NmdExQSU5nZ2IwcS1laWRHRTJERzZBR2gzYmFyY1ZrUWJ6VUFvcHdJcWtfMzhUaEpWOEJTTzBRS2JrT0NSbEJRYVFjeTlHZmxVOFVhcnBJcG93b0NrMW1LRk5ZV2ZWdF8taDBjVXdMS3MxLXVDNXA2QlVKNFJsZG8xUkd0akFVeU5FbzZ6WGRTcWtZeExQd3JxaU1reXdLUWZtcldfejZ3U25CcnRlcTdn",
         "CBMiqAFBVV95cUxNckV3V05icGZsTmFNT1Z1aXUza1B0Rms2dzlDQXVQTGtBY1lBR3J0aXEzNDJtcGd6a001cFVJdXJEaFJQZE5wTDhTYkUtREpNa0xURGJlLUZ3eU9ONmhYSktxU2JVTDZlMmIyTHZlQkFaWlRNREN4RGdhc21INWFaeExuWmwwdWp5NTBQSmFEZVZSTF9QMEZJdG9BZ0lRdzN5YUN2UWp0TXE",
@@ -531,14 +530,15 @@
         "CBMiqwJBVV95cUxQZmlTT2YtRjZsakQycW5TZXhlTkxveExjcFZhZWtPMjlxSGJoN0NWZnlMeVFNNmR4dUNiX2dXYUUzQ1NCMFhoV2JtUEx0aG15VFNyQTR1eHNkekQ3VnYwakpfX2puSXpZLTVfQlpLZjJyYmhZZkZNRS00eDY4OFRpZVk3YXNOMVpEVHliZWpPa1hOMnIxUzlzYTBRT0h4dnpsWmpIdjNMTlFQRjZqbzZaUDVoS3RtdTdQUTNfVEJqNnplOFVHMHJRU09kd21wY0s4TVd3SVV0TEtkc2EyeFFFR2lvYVNKX0I3TGx3S0pkWEh4Ynp3ZFp1Z3VXa2E3emdISHkzXzhjM3BwakRwZkRvajR1Skx0NGIydy1lSjU0MGtxR1ZJdEROaEVkRQ",
         "CBMizgFBVV95cUxNdXZiYl9BLTV1NmI3M2dIU1NvUjlwTkVBZjRXNjg2TTZIZmdZTG5CX2JlcDdmN0lsV2hTZmxpRzJVV19sOGZoZk00aUZ1ZnlhdjhHNjRHNWpSalUyMWNpZlNWM2xPa1F2QVlxdXBZZVl0Mm9jRTZnU2lzbExLT3BOZ0ZndlJWcVVLRUlORGdWazljMkJpVDJ0XzBoZXNuT0RzbWU0cVNIRzZxelNOckk5TTI5bnF5V2R5NkNBSG9xYUdiVVdGZG9ZRzdWeVZaUQ",
         "CBMisgFBVV95cUxPeFllcWtRUE16RnJpYjFvZzh0SzVlVEpYeE5jbERnRkV5SFhuQVdPc3JoQlY2NDlkU2o3V1oxLUtkN1pzVVhWTnNSQU5scTBIZ0NJaFhvOUxTS0NiUWxSUFBkMnVNRnE5YTBCWElQMEQySVpERWRrS1lUN2c5LWdhRkhkOGdxZXZfVFE1Z0hNcDRSLUlkeGhZbmd3eWdOYjJRVkU0enVvZGRoVFFwRFJzUWp3",
-        "CBMiswFBVV95cUxNcXVPSHVST2xPQjJheXhkdTd4SHE4S3NlSUdSZk1HQXM2ZkdBWDE0bDNjaTdxNlU5em42RHRwenRneEcwSmV2ajZrdGpYTl9qMG51LUVubTA5Z0pMV2FIMU84LWdrV09UaUFnYlFPVGQ5Q05WQ19sdkZkTmhRTkpZc2FPc2ZkNkVWRDZ6R2FHbTl4WWFsQmZ6YnFxbWFVMXNWcmtsV2locjZkSzdtZmExeWJaVQ"
+        "CBMiswFBVV95cUxNcXVPSHVST2xPQjJheXhkdTd4SHE4S3NlSUdSZk1HQXM2ZkdBWDE0bDNjaTdxNlU5em42RHRwenRneEcwSmV2ajZrdGpYTl9qMG51LUVubTA5Z0pMV2FIMU84LWdrV09UaUFnYlFPVGQ5Q05WQ19sdkZkTmhRTkpZc2FPc2ZkNkVWRDZ6R2FHbTl4WWFsQmZ6YnFxbWFVMXNWcmtsV2locjZkSzdtZmExeWJaVQ",
+        "CBMirgFBVV95cUxOckxVN2J3Q3Y4LUNqcTdHVXJ0RlZLX3d4QUp6R2pTdHR2cXVnSEpTbHVPRGItQ1FKRURiN0dFaEttVFhOS0NRUWRTSktJOUJfTjBtMTEwcXVfeDdTRXJ0bnNhY1RObXlFT3lmdjlRNHJqTDQ1OVk2YXFnUTEySTlVUXhhcjFZMFZILU9zYmpLalJNbk5ITnYxdGE0ZzF3ZHdoNDJzVEhVc0V4LXRzeHc"
       ]
     },
     "et-industry": {
-      "last_fetched": "2026-12-29T11:49:49.785Z",
+      "last_fetched": "2026-12-29T19:21:14.923Z",
       "last_epoch": 1797691412000,
-      "etag": "\"07dcb0354847a415be3725612a7024237-gzip\"",
-      "last_modified": "Tue, 29 Dec 2026 11:30:10 GMT",
+      "etag": "\"01fb483ca44982f7e580711428d999042-gzip\"",
+      "last_modified": "Tue, 29 Dec 2026 19:15:45 GMT",
       "seen": [
         "https://economictimes.indiatimes.com/industry/indl-goods/svs/steel/jindal-stainless-investing-rs-900-crore-to-increase-cold-rolling-capacity-to-2-67-mt-by-fy28-md/articleshow/133270494.cms",
         "https://economictimes.indiatimes.com/industry/services/property-/-cstruction/maharashtra-govt-forms-panel-to-tackle-chakan-industrial-belts-infrastructure-crisis/articleshow/133285550.cms",
@@ -625,14 +625,14 @@
       ]
     },
     "moneycontrol-business": {
-      "last_fetched": "2026-12-29T11:49:49.866Z",
+      "last_fetched": "2026-12-29T19:21:15.279Z",
       "last_epoch": 0,
       "etag": null,
       "last_modified": "Mon, 03 Jun 2024 17:36:31 GMT",
       "seen": []
     },
     "pib-releases": {
-      "last_fetched": "2026-12-28T12:39:34.490Z",
+      "last_fetched": "2026-12-29T19:21:15.848Z",
       "last_epoch": 0,
       "etag": null,
       "last_modified": null,

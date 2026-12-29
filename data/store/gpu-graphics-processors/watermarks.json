@@ -1,7 +1,7 @@
 {
   "sources": {
     "google-news-industry": {
-      "last_fetched": "2026-12-29T11:51:43.703Z",
+      "last_fetched": "2026-12-29T19:25:27.551Z",
       "last_epoch": 1796991636000,
       "etag": null,
       "last_modified": null,
@@ -21,20 +21,18 @@
       ]
     },
     "gdelt-industry": {
-      "last_fetched": "2026-12-29T11:52:21.515Z",
+      "last_fetched": "2026-12-29T19:25:51.459Z",
       "last_epoch": 0,
       "etag": null,
       "last_modified": null,
       "seen": []
     },
     "google-news-companies": {
-      "last_fetched": "2026-12-29T11:52:23.473Z",
-      "last_epoch": 1798537982000,
+      "last_fetched": "2026-12-29T19:25:53.749Z",
+      "last_epoch": 1798563993000,
       "etag": null,
       "last_modified": null,
       "seen": [
-        "CBMirwFBVV95cUxQZGFDOFZ4eVFnMElIcVFmWW9PamIzMnBTOHZ0VWRmQzV1clgxVTIyM2V0R3A1UkJLSWJwZzNPQzNwSDJoWE1XQnlTRnpFSzZrY3JfTTh2YUJIbl9uVGFIX1o0V1AzWTRjbkxkclRhZ29jN2FRLVVfa1JaNXV0OUNyTGdESGFTcnlMSk9fd2NWS3F4bkdqcWhMbXI1LW93dFV0dDhIR0xlelhyZmlFaVBF",
-        "CBMijAJBVV95cUxOTWg0V3FnMUlzcVZHVlNMZVRaNVpRZHVqRkZiN0JBY3Z0elNPMVkyZDlFMndNZlpXZnJwVHJyNDN3QUVkYTN5TmFWVTJISVNScUU3VjdTaUtNYXR5bGx6VmVzend3VVJEZ185OHR2SEZGR3JXQUFkYjlGNjFYU1ZTYUw0U0dHM1FsVjQ2VTVkcEU1UFY2WDZPS2l4MXFFWDlQaFhyS3NocnZMVjV3UE9DU21YTFlYUTVTUFhPQ194WXR5SzNYeUFvRVdVWTJORThtOTBvMnQ2WmxYNF9rN2xldUJFVzJhVVZ1RVNEY0VLRl90eVA2cDhmUlF5aDhiczVXeFlRMjdrTFdXMm1T0gGSAkFVX3lxTE9GQnUybWZET3VTMFFoNnZxVHVSU3JscDlpMWIxUGNLNUtFRG01LVhzSWVoT1JsOFZnengyU0ZENy12aUwtYWJUdlRBdDlDQkNuVUFQdW1BTy15dVZZTTFBU1lBQlVIZVZWWXFfc1p4QUp6RF9iOG1FeTZnYWlhVkZpQjhmblNVbjBETzlfbTNLZ2VmTEVNX3BQSUNOM1FRdmNDUUZGOXkyOVpzX2xHVDkwV3VPTzN0VWVNRW80bFgwTFNiZkhJYkVGSGpyNDNlUEJpOVpxWDNjSlgzOFhsZUlvV0VrbWpWWXBMbUNjSndfb3oxLW5kODQ2WEM5MjVrQmdjY1habm9mX3hTT1p6VHZLY0E",
         "CBMitwFBVV95cUxNdnBRSFlReFoxbUUwUGo0Qk5vRjlJLUEtQW1nbHp6YUF6cjFSRTVLTGxRbi01b3hNc2drYkxlN0dtWXA1eXJtMHdFTjVrcmJYWEwwaF9uRjViTlVka2x1dkdtZHE2UkJqLU5QQmpySG1jb0JrTTVyM0FHcVhrMl83TEN3SGF2aDBFMU93WEt5VUV4Rko1dzVibEdEM2tQS1JDNHJORGJwdWFvQURWM1Y3cHhQUXh1dTg",
         "CBMivAFBVV95cUxNeXcwMXR6UGFZeXA3bDMwWkk4Z2xyeHNBWHE2aDRZdlR2REFCRnVsbmd1T2tvVkk2SVFvNWNteXJpcjJtR2lzODduS0dTNmtvNEl1NVB2X0RvVWdHRXZIb05KazcxSkxTSE1pdW41LTZFcUJZaWZkOHlIU3pGS2FXTVJibWduV0ZNYnprSDNIVnVpSU4yZUtOT3lIX0tLaXJtdXVFdFNvcHN0aFlTZkdnTG9DbHdUMGFJc3I2bg",
         "CBMikwFBVV95cUxOdnRmZ0RDajJsQ2VKZElGYjdJWm9ESnNkUEFELTFwenp0al9WczQtR2Jucjl0X2lwWTNybF9tdW00bE5IT2xmUmVablJZR3RFRURtSFpKeDAzX3J4TTNMN1FHTndQUTI1OUJmQWVicFN2aWNGZ0pyMG9nLTdTOWc4bkJEQVFFdS0wMlZONjA3cHhsY2M",
@@ -332,14 +330,16 @@
         "CBMiygFBVV95cUxNSzlqUElJaWUxNXRrSFE4NXA5aHN1UldkRHI4TVNoZFdNMnZ4eG1IOFpJckpCT1N3bG43MkI5cXpTQllad3lwc1pfdllvV2hSS0ZGRVgtYkc1ekJxUEw5dkJhR0FkR184Z2Raem5aekRMSTZGb1NkWmdfSUhUckJFdVpDdU1kZ09yekh0NUxnNDZGb2JuZTZGUUtpZFVTZmNUdUlhQkRwelZidUUydVBCbE9vWFg1UUVOcHd0eS1sS3RCdllFS1lTMkd3",
         "CBMimwFBVV95cUxOUlQwM0o1YjBkUDFJMnhmLWV6QWE0c0hmNl83YXpHN3BFRWd1S0FCMU5BVjdXOW5zUzRhOFZ5U2h5a0lyeFlQRkNqbmhIOVV3ZUMtRHg4VnlRYTVzeDdtNW1NYUF6c2Rta1p0SU9XR2o4RUdyc0xxTjRoSzZTN3AteVEyb0FBcmoyZlYxaC1qR0ZJSEVQNkVxa0VzTQ",
         "CBMikAJBVV95cUxQR2pLb2U2Xy00QnduS2J0VGN0cEN3dFM5dEtPZk52UEl3UWxmVXZmRF80QzU3TGtoYmM1SXFPcVdkVWRPYXJUM1NSbWthTTVZX1RwSXpvSFZ1VW9DWXBmSFQxY2JGUXE4MEg2aFhBTlZiZ1VIVjgwaFpqYjFWWl9FVnN0XzVGUzFETFMtVk01VlJQUTFzN2NldkdLUGVXSXNDZENhTDJ4d2hacHBZeThDT05XbFB1MERsSVRWTjEtQ0dwazctSlpzNGlJRXEwYXY0ZmpKREtEb2xzemlUZVFsTWlOTWY4R2MyMGJuMENYTFR1cjFNSVpKM1lVSlBteWNkYnZkVmNaMVJuMTM1ZFdmdtIBlgJBVV95cUxORjdSTGJ2b3Y3V3AzWTFtSnNKYS01ZE5jZkF5NnI2ZFRhOTdGM3VCOENoejNpMGZNcTZGSU9OckVLSGgzOTdfUmFaemlpUnkyZVp0MHlKZEtybm9SeHkwajlmcnE5aHVWSTFRRWJVLXZFcU9uRnFjbDRYbTktQjNzVUV5Xy12QnFSOUFfc1d6Um9FcnRjMG1aUGtVUFQ5RFhSZEhqa2U5bEd5Zmlpd0VXNy02Q0dqNG51Zk94R2NmS1JBWUplb042RDlxTF81bmNCQ01BbnJ4V3ZIMHpqMUlwTnM5MEZETnktMGRHSW5MWlBNeFlUaDRTRDBTTldqRGt2MldMbXZHQzE4elU2aVhWVzBmanhBdw",
-        "CBMitgFBVV95cUxNc09IRzFXWllPbHN0NGdfb2R6MG9uQUtUSF9FMlJRN2JNVDVsalhGb3h0dlI3d1huRjU3eHk0SVEzdHFOSHcxS1hlZjhQRVBOVEU3XzZkN19sS0tZRmx5WlVEWWhibVRwcGZMMlJUVWNPZ2tLN3lGMWE1YkNMbTFmUjVtdi1XNFp0QjBTUklPdjhFTmhLa2taVE94S05RT3l2Z0wzSWdOQXdKa1BlTDJjb3dWNDI2dw"
+        "CBMitgFBVV95cUxNc09IRzFXWllPbHN0NGdfb2R6MG9uQUtUSF9FMlJRN2JNVDVsalhGb3h0dlI3d1huRjU3eHk0SVEzdHFOSHcxS1hlZjhQRVBOVEU3XzZkN19sS0tZRmx5WlVEWWhibVRwcGZMMlJUVWNPZ2tLN3lGMWE1YkNMbTFmUjVtdi1XNFp0QjBTUklPdjhFTmhLa2taVE94S05RT3l2Z0wzSWdOQXdKa1BlTDJjb3dWNDI2dw",
+        "CBMi3wFBVV95cUxQZy1GNnRndVdTQW1INnBEeXM4cHdlRDhTeWZaUWktU20xQ3VhaXpJVTVuY0FTUkhVQ0ZNS0FoSEVxUlA5Y1BlcFdEYzJDdWFVbldwekt0ZnVtd0phS0hYcGZaR2Q2WVM4TG1YVnRIYXpWTUk0dGdNMU9QVDg2YXpwaUJPNVNFVGpoY2RFTW1FelY2RThlNHhJdzF6NXZ4a3NxaGhQZ28zN25Pd1dYb1p0VmNnLUJqa1RiU2xxbEpENFN6VlhkWmNZcWxBQjlZQi1mZVk4UFRaUXVkVDZsRjlJ",
+        "CBMimgFBVV95cUxPQ1lsenpwQ1plaVBFZzRfWEM0Uk5CMEtKdE5nbzJXUE83WE14T3lpV0pseHZ5ejFBMWhxb2h6Y3RwSThYWkpXdTRqbERVd0VtRTl5VmZHZjZMNGppTmItekFVb1BaRWFIRnRLWm9MUldZMVkyYzRKRkRZSUp3T2FxMndta0tVZG5la0F0T29nN3pFQS1lTFZ5aTRB"
       ]
     },
     "et-industry": {
-      "last_fetched": "2026-12-29T11:52:23.508Z",
+      "last_fetched": "2026-12-29T19:25:53.806Z",
       "last_epoch": 1797330244000,
-      "etag": "\"04c9d11174c0369deaa73b6e40cb3f0b3-gzip\"",
-      "last_modified": "Tue, 29 Dec 2026 11:46:13 GMT",
+      "etag": "\"01fb483ca44982f7e580711428d999042-gzip\"",
+      "last_modified": "Tue, 29 Dec 2026 19:15:45 GMT",
       "seen": [
         "https://economictimes.indiatimes.com/industry/healthcare/biotech/pharmaceuticals/novartis-india-to-acquire-pfizers-minipress-trademark-for-rs-1250-crore/articleshow/133870192.cms",
         "https://economictimes.indiatimes.com/industry/media/entertainment/media/youtube-pushes-indias-content-industry-towards-owning-ip/articleshow/133849782.cms",
@@ -469,14 +469,14 @@
       ]
     },
     "moneycontrol-business": {
-      "last_fetched": "2026-12-29T11:52:23.599Z",
+      "last_fetched": "2026-12-29T19:25:54.251Z",
       "last_epoch": 0,
       "etag": null,
       "last_modified": "Mon, 03 Jun 2024 17:36:31 GMT",
       "seen": []
     },
     "pib-releases": {
-      "last_fetched": "2026-12-28T12:43:45.032Z",
+      "last_fetched": "2026-12-29T19:25:54.798Z",
       "last_epoch": 0,
       "etag": null,
       "last_modified": null,
