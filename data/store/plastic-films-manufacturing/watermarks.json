@@ -1,27 +1,25 @@
 {
   "sources": {
     "google-news-industry": {
-      "last_fetched": "2026-12-30T01:07:46.468Z",
+      "last_fetched": "2026-12-30T11:32:50.224Z",
       "last_epoch": 0,
       "etag": null,
       "last_modified": null,
       "seen": []
     },
     "gdelt-industry": {
-      "last_fetched": "2026-12-30T01:08:27.022Z",
+      "last_fetched": "2026-12-30T11:33:03.627Z",
       "last_epoch": 0,
       "etag": null,
       "last_modified": null,
       "seen": []
     },
     "google-news-companies": {
-      "last_fetched": "2026-12-29T19:28:36.292Z",
-      "last_epoch": 1798541178000,
+      "last_fetched": "2026-12-30T11:33:03.963Z",
+      "last_epoch": 1798584316000,
       "etag": null,
       "last_modified": null,
       "seen": [
-        "CBMiygFBVV95cUxOT1pnVDBULUVSWW9vQ1oyMmw0WXZvZDJOSzVWUXcxRjhxQWd5T2JyUV9nVnhrZWpOM0JTdlpNZnU2Q3ZNWjhpcFlTdWk1TDczWW5GZWhYeGhhd3p5STE1NFNndFBYYUhCX2NqOGNVa0owOHJmRHYwQndPXzU2UURvWXFoWFRyT2wtaEVMTkJuQ2lqSzRZNmhwVGpITjFjNHhlQzBwdjNXelB0VXBEemxQeGdxeF9VNzJnUEtWU0RJVG1WQXM4N2lkeEdn",
-        "CBMinwFBVV95cUxOWWZlaG9vS3V4WWd3LUxlVDI4dlgxN1l4c0NGNFY0M2NQZ09JYnhoNmxJWTdLa1A5a1VxVlFaWUh2dGJlaTQ2ZWFjc0FXVGE0c0w3Z1gtZUhTN2pKOTFaQ1g3ZUZERUMzS0dWVDVmQy1PcG9vaW5YRFU2ZGRtalk3aEVBT3ZsN3paZ0pNM0hWLUJBQUJCdFdEZDRham5KNlU",
         "CBMilAFBVV95cUxPNk55VkhkczVVZTN6NTZYVjJIVW45SXdwbGF3cE4xTzhYLVFHV2NTZUZhRFNhZ0JrbFExWjgzWFZCNlctV2hQbnRaOEExRDZBS0dNQV9DdWh3SGx1OTZmLVFqTVBBel9TVVF2Y29WWUpUUGh2NER1bFdXaWFpMHZoTlNJMV9ScDh3c0xrakkzR2RIbFlW",
         "CBMigwJBVV95cUxNQTYxXzFpQTNKLS1oVHNRMTRpR0hRYnFWTlljZ3h5MGo0Ti0yWjBwcl9sRE4wUTRFQ0NZNm1ReE43LWtBX3FsQVg0VTFwMEZIODRhX0NGMlRHMzRzYVRDM081STBBWXJBXzlST0I2TnJJdEduSDdyb0lDdWs1UFZyank5ZDNOTFVLY1FSWk41eVQtbGFMdDJ0MjY2LW4xb3VSNlNtSHBBeDgxZklXeHl6MXpMNlgxX3Vzc0NYSjZtY0I3cG9oZmJfWHhwVzFNb0FrNEVVVk9MUmtQQ3dmOU5BcUx5UGlRWWpzRWIyRGl3Qm9mOUtOWk9YbEZXTnFEeUhzeFVF",
         "CBMickFVX3lxTE5Gb1NhWC1CMG9jc3MxUlhvTDdyeDRGWWJKRFRXN2lGUHBHczQ2TzkxRll4aTBTQ3JHTVpUZlItY01CdjhNQW54TGFOYzJWdXJHNEJCa3FreGNRMENYMm9rcXhyWTI4VkhmTDBhN0VCYm1Odw",
@@ -319,14 +317,16 @@
         "CBMiqgFBVV95cUxOX3dLTy1nTWNzWjlsZlRCVXFPbURlOVlrZU9VVEhpVXRQX2c1bm8zbzR1WkpsaHBVVEZ0NWF1T0ZrbTA5QTVXWVZjUG1HTk1DQTUzdXVlWFRDSXZhLTk3RDdvMEllSkZMUVF0V1FuaDNsX1AyMnlQVkc5SDF3UkxIVTZ2MHpsWWI0QmZiVWl5dmlpMW1id2JxY0hYOTdSdEFMWTJIeDhtSTlodw",
         "CBMinAFBVV95cUxPdk9yV2lHeVJENFRjZ0ZRVjg2SWNFSmlLRmhXRGc5SkljdFJDeVo5NjExQW4tcE9yczVJMXVaaGJKeW1rZ0VMRk1oSlBTclBEY3N6Y0J1MFZobWdadFZIaTloYWJRRnNaNHo0U2QxRlVsYlRuS3ZJTHlpdjRwazN1Y3lYQkJGTVlzX2QzWXUtbjZqbFJIT2RrbjN1TE8",
         "CBMixgFBVV95cUxQTnNXZGNUUG5vYVlZdURZWUJNRWNaZk9pemphcS1ZSngyV3BsWFFhU2J4ajg1dHJPRWE5OUg5VWhwMndhdDZpcUVVV2FaX3R1TnFyQ2d6U0VBTUxHd3V6SUgtcEVSWEJWZEhGTE9nMEdXODZwRXlqSTgxRWgxYlBTOTNjdXBhSHJXN0RDWlQtX2FvOE83QXBxMVIzbThYOThBVUVNdWg3VFM2cmphVFE0MEJ2R3hKMWZFQzdPUlR3SEZQTXREblE",
-        "CBMipgFBVV95cUxQYndBMVhwLTlLeFA3NFRoNWFiQ2RjYTBJY0VYWGxhb0g5NUhyNEdvMGRXQUpmY01yUnZNMDZuTmh2Z2JQQ2lMa0hpVmY5T1lNNWVKNVl6Qm94MWNaT04yVW9aNnhHVFF2NlVsZXBveF9nLXY4Ym1pUlRjbm93X3V3TlhVR2hIYUoxM05BZUcwbFhNaHpqeHlicF9jaHVOY0p6MGQ1WEFn"
+        "CBMipgFBVV95cUxQYndBMVhwLTlLeFA3NFRoNWFiQ2RjYTBJY0VYWGxhb0g5NUhyNEdvMGRXQUpmY01yUnZNMDZuTmh2Z2JQQ2lMa0hpVmY5T1lNNWVKNVl6Qm94MWNaT04yVW9aNnhHVFF2NlVsZXBveF9nLXY4Ym1pUlRjbm93X3V3TlhVR2hIYUoxM05BZUcwbFhNaHpqeHlicF9jaHVOY0p6MGQ1WEFn",
+        "CBMib0FVX3lxTE1kN2l2R0xsOTk0ZzdFWlB3MV93aTdsaHNUZkdUSHZZMTJ6RW1Zcm5YWjFXeEFSRzhEbjB0aDlWT1dpYkJYemdLM2hvQ1hUanFMVUxUcVBoU01FajE0S250dVpGaEpfbDI5Y3BaOHJ1QQ",
+        "CBMicEFVX3lxTFBiTkhYNDhtQmpGVU9hTU1hYkQ2XzJDYnNjZ3hVWHJZdE93c3BvQUNXV2l1Wm1IbEs3bHB6TTg5QlN2UnBOWDNPb2NRRTZ2Wms3ZGFFZUh2MGZqVm9PWHp5VW04ZWdTR0EzTGZaUlBISEE"
       ]
     },
     "et-industry": {
-      "last_fetched": "2026-12-29T19:28:36.323Z",
+      "last_fetched": "2026-12-30T11:33:03.987Z",
       "last_epoch": 1797848319000,
-      "etag": "\"01fb483ca44982f7e580711428d999042-gzip\"",
-      "last_modified": "Tue, 29 Dec 2026 19:15:45 GMT",
+      "etag": "\"036ca3561ad89c21f6a9bec38ded0b4d1-gzip\"",
+      "last_modified": "Wed, 30 Dec 2026 11:11:58 GMT",
       "seen": [
         "https://economictimes.indiatimes.com/industry/healthcare/biotech/pharmaceuticals/rs-78400-vs-rs-7750-medicine-novartis-eli-lilly-oppose-bid-to-cut-breast-cancer-drug-prices-in-india/articleshow/134500531.cms",
         "https://economictimes.indiatimes.com/industry/renewables/easemytrips-emtev-rolls-out-electric-buses-in-bhopal-targets-5000-units-annually-in-5-years/articleshow/134487054.cms",
@@ -495,7 +495,7 @@
       ]
     },
     "moneycontrol-business": {
-      "last_fetched": "2026-12-29T19:28:36.393Z",
+      "last_fetched": "2026-12-30T11:33:04.013Z",
       "last_epoch": 0,
       "etag": null,
       "last_modified": "Mon, 03 Jun 2024 17:36:31 GMT",
