@@ -1,7 +1,7 @@
 {
   "sources": {
     "google-news-industry": {
-      "last_fetched": "2026-12-31T11:50:53.148Z",
+      "last_fetched": "2026-12-31T19:20:05.554Z",
       "last_epoch": 1798664400000,
       "etag": null,
       "last_modified": null,
@@ -35,20 +35,18 @@
       ]
     },
     "gdelt-industry": {
-      "last_fetched": "2026-12-31T11:51:29.957Z",
+      "last_fetched": "2026-12-31T19:20:42.515Z",
       "last_epoch": 0,
       "etag": null,
       "last_modified": null,
       "seen": []
     },
     "google-news-companies": {
-      "last_fetched": "2026-12-31T11:51:30.998Z",
-      "last_epoch": 1798699620000,
+      "last_fetched": "2026-12-31T19:20:43.403Z",
+      "last_epoch": 1798738948000,
       "etag": null,
       "last_modified": null,
       "seen": [
-        "CBMiVEFVX3lxTFBHR0FvRms5SG81NkROVmNId3ZVU1N2R3lWRHJoU0tvd0JVdjhRd3M1TW9oT2Z0c2dvOHpta2wyeXRCNHcyWFNYbXdlSUZUUkxYVEdvcw",
-        "CBMiZEFVX3lxTFBDTE1kc3JzbzlydVJVNDVyaHRBLU5tcTc1eHYxb2R0SUE2MkVjbi1URXFWUEpTaURHdTcwdU1iME1IQzZkdVhwbWJHSTh1WUhGMHhEVkNtUzR5cmw3UHNjVU5FeHo",
         "CBMiWEFVX3lxTFBiSnc1UEtVQXJBTThDYjViSTJoZ0FpbVlBOFdaSWExdjVpS01vWHF3cFpxMHIzQ2F3RVMtdUJqOVB0a2VLMGU2eDlUTXRvR2VYdGJjQ2pHOXI",
         "CBMi3AFBVV95cUxOUDFtellDQXBXM3JmOGFxUHZ2dXdOSU1JbEptOUJJZUlOdVlNTjBoNEZpQW1xdUdnMkI4ejdBMExkVEFmOFFQM0NUaFMtWjc2bVlJTnBpdEpsM3dHdjB3UE42MDZTWkRrVTY5R0xvZ3ZxZV90RENqWHpXbHpGV3pjZ3JaRV9yWGJuMXhVaEMtN3UxVDI5TmQwMDdXdC00VzZRY0ktcEh1eElHdEpXeGlvTEkxUFhvTDRtLUVhVnozTmt0WWxxeklsdkVsN2FmUDZCQkVUSzZrTXdNSFFi",
         "CBMikAFBVV95cUxPcU1HMHkyRzZMdks3blpUaDBDWkxDZ2p0dU1pSDZZbzVBOXNhY3dtTmpJRU0zRVM3enRKaUpfdDRQbzdqSEhyNlRPcjVxUGJmenVkdnZteFl0RlBXdlJFXzZ4NUo2M0hvZ051SHY3VzRKQzYxakZfNkh3T0tINlVKVENidzJnQy0xZ3pMTE9XTHk",
@@ -346,14 +344,16 @@
         "CBMiuAFBVV95cUxPR2R2SDJMTEdfQmhsemJEV1BPUENFSzY3S3VEeG1kal9pcU5HTkxaWmZIQS1Dc1gtS3pSV0FmaGRqWFIwNGdyMFZ2TnhMc3hFamFRcmlHSFJYZzFNUy1IbnZ3SmpDYllLbXlhVFc0aDJCaGs2eTVlQWdpSi1GWHo3MGR2VFgzV0V2TU0zZDBIdUpzWnp2cC1vWDJnZXFsNE9GcFJvVXJZMVVtWmQ4b3RlSDVYMDEyYUZj",
         "CBMipAFBVV95cUxPUVh5bThZbmJXZjByLUF6bjZDMWNYVnpiMGtLS1hRMF9fU3U0TkZfLXR4Qy0tNVhhc1ktMlVzVzJITVp3elVYVGlKOWxpNEVONTZOcW9KZ2FEcGMwX1VkRlBGelAxZy12ZHN3VFVqcnV1WU1WUVEzSWpoR0tlLUpScVdFVVZEQzlfUVZTTDFqWEJZQ0J3T2FpZkJkVGZSUVdqZkpyaw",
         "CBMiygFBVV95cUxQTlZCMThKOE53Mlltdmd2UjRVVGtyT2ItRUswT0NJb2ZtdDhEcXNKSGk2YlRGSm1jWW1JV2hCd195RFNwYTA2MVRWZ2cwWC1XSV9IQXBSSzRjdm9JdFY3bkxZdktYZzFwaTBlcW9MNm9HOUNCU1lrUXUzdE1VVUdBb0UteXNuZ1U2cjlhQ0ZnUXVtMzV4ekhHVS02QVpyUW1iQ0pZTk1WYk5sVG9DTHJJNFpDMXVhUm41NGZFMk9jYXlnTHVsS0QyVmZ3",
-        "CBMiwgFBVV95cUxOQmdoSmo5MmxkV2xtNWJfbW5jTUZBd3pUY1FTQkNuOHZ6a0tRNU5WcEN0U2dvd2Q2RmxNQmp4RXh6Q2h5YWg0TWI3c1ZmUkhhS0Vab2ZUQUJCMUxWRmxXTWh6NTVYcVp0QUlsSEVacU9oU1hYMDlxU3dyV1h4bDlxajhvbV9KQklWZk0wZ3Z0Vk13UVJSY1FLVENnQ2wwd0V4RVVSRnhWRUpQdktlOTF2czBneXI5dnVQWUJvU2w4WERTdw"
+        "CBMiwgFBVV95cUxOQmdoSmo5MmxkV2xtNWJfbW5jTUZBd3pUY1FTQkNuOHZ6a0tRNU5WcEN0U2dvd2Q2RmxNQmp4RXh6Q2h5YWg0TWI3c1ZmUkhhS0Vab2ZUQUJCMUxWRmxXTWh6NTVYcVp0QUlsSEVacU9oU1hYMDlxU3dyV1h4bDlxajhvbV9KQklWZk0wZ3Z0Vk13UVJSY1FLVENnQ2wwd0V4RVVSRnhWRUpQdktlOTF2czBneXI5dnVQWUJvU2w4WERTdw",
+        "CBMi2gFBVV95cUxQeXF5NWhjcEJYMVN2Z0lBdzAxWkwtLTQyR09qMkJMUGlXNzk2NUt6VjQ5SUJlQkFPU2V1bTlBNXBzd1pfMnhKWVJ1ODdNVHdTTWNCa0M2VE9iQ0hVWjVzNHNGVG1maFNsOXhtb1FRMDdWRHhnX3k2WHdXOWQ3cHh1QlZiWlZ5VVJhTjRBLXo4d1BkU3dyTlRyN2VfdVNCRHNHdXZUX3lTQ0cydHBoNnVsSzEydVdUMHhBVFJxNFNCYnE5QXdScldTUHBkVUZ1NHVVOXRYMS1UaGpvZw",
+        "CBMiogFBVV95cUxPUGRva1VhMW5YYzJQU1JBMXJTQ3Q0R1FzcXd3c3RXS1AyS09LOFlqdzV5RmRneUh5SmxJRHdzSEd6a25UT3JnSVRXS3hUMmpiMDdHdUdJeXVjR05PakktMlIwel9rdTFtM3dmMllZSG04WldNWFNsYXRPa1FLR1FkdlF4VHpmTGhWM2NueEszMTlnVkh3cWpJd3l4dnNaN1RKS2c"
       ]
     },
     "et-industry": {
-      "last_fetched": "2026-12-31T11:51:31.083Z",
+      "last_fetched": "2026-12-31T19:20:43.519Z",
       "last_epoch": 1797848319000,
-      "etag": "\"0578eb464db460bc400c9e34824a6b08c-gzip\"",
-      "last_modified": "Thu, 31 Dec 2026 11:33:01 GMT",
+      "etag": "\"04df56b5df30af4c53522a292f5cee505-gzip\"",
+      "last_modified": "Thu, 31 Dec 2026 18:52:32 GMT",
       "seen": [
         "https://economictimes.indiatimes.com/industry/banking/finance/insure/jobs-in-line-as-irdai-commission-caps-force-insurance-brokers-to-rethink-models/articleshow/134573767.cms",
         "https://economictimes.indiatimes.com/industry/healthcare/biotech/pharmaceuticals/maharashtra-fda-cancels-cipla-warehouse-licences-over-drug-violations/articleshow/134641214.cms",
@@ -384,7 +384,7 @@
       ]
     },
     "moneycontrol-business": {
-      "last_fetched": "2026-12-31T11:51:31.168Z",
+      "last_fetched": "2026-12-31T19:20:43.651Z",
       "last_epoch": 0,
       "etag": null,
       "last_modified": "Mon, 03 Jun 2024 17:36:31 GMT",
