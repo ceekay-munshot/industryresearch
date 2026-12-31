@@ -1,33 +1,25 @@
 {
   "sources": {
     "google-news-industry": {
-      "last_fetched": "2026-12-31T00:46:13.239Z",
+      "last_fetched": "2026-12-31T11:46:04.307Z",
       "last_epoch": 0,
       "etag": null,
       "last_modified": null,
       "seen": []
     },
     "gdelt-industry": {
-      "last_fetched": "2026-12-31T00:46:49.572Z",
+      "last_fetched": "2026-12-31T11:46:41.131Z",
       "last_epoch": 0,
       "etag": null,
       "last_modified": null,
       "seen": []
     },
     "google-news-companies": {
-      "last_fetched": "2026-12-30T18:52:49.086Z",
-      "last_epoch": 1798560708000,
+      "last_fetched": "2026-12-31T11:46:42.054Z",
+      "last_epoch": 1798710000000,
       "etag": null,
       "last_modified": null,
       "seen": [
-        "CBMilgFBVV95cUxQbjFHcDgzWWdTOGNpdEgzYXZSQ2F0S3hVWng3enlfM3lQWDJFemoyOEUzQnV2clBFZkR6V1U3WkxaQVpmUk80TFRvd2ROZlpCYTFIckZOOXFVUTRfTlh2djdjdnExSHN2b0JIem9wWkpzNWp4ejFJczBqS25sUUswUHpuN3J5Zk5UMWJCSmNETmFNbEpjbHc",
-        "CBMipwFBVV95cUxOdDY0MmRTQ2hGVXYwZURZQkZBRWlWMk55eHJNbmxBMGVRVTk3emNabFBHd2EyUlBTekNZSUo3RVFIX3BxVGI4MEo2S0NaX2VpR3h2Ym9TQXhTb244UkJiVzMwTmVtTUQtNF81dS1QOWxNaUlHZ1lBVDBqbVlsWnZhUUVFbVRDbDVkZW1KdFd0Z281WHQ2dnZiMWpfaHRtSnVadllDc09lSQ",
-        "CBMiqgFBVV95cUxQc2ZSUDBoN0hsT1pPU2c3ejJCby1wQ3FtcWJPMUZ5djJybF9mMGJyT2w0N2R2OV9ST1EzaFNaTTJSRGlJSzFlMzVvQ1NvQzh5MVowcFZqclppMEMzd2M0U1lPN0s1Sy1BMW91QkhjT1M1WWppbjR6SkVVTlhyanVVNXRHd292bkJZa0VJSHNmT2tSalpCM3Q4WVAtaE1nRG9XU0NpV0Fac3JCZw",
-        "CBMiwwFBVV95cUxOQkFYdjJ2WkpmUmk2dUFBZ3l3QU56U0MtX0tSVnVMVnlqYmVwUDhMeVQxSjZfWk5vS1hFOGU3Zjl4MXBua2lPUzNUVUxySXBDNlc3Y0N6a0dhTkJqam42WFJyZ0RtRjFSaTFqQTVieUg0YnBFdnhxbXlseXAyb3BFRHVPR2JWSGJ6Z0NQUGFCVUNidENBNV9FX0ttd1h0MDl4ZnkyU2dsb08xM0JKRmNneFBNMkhnaml3WW5WdUI5bFdqNjA",
-        "CBMiwgFBVV95cUxOeDhvX0NNTnNMcFpqTkRfcVZwU29EYlpabXMtY2xmQm5DeEo2S1NEcTBfTVVLZ2pyX0pxYTNjOW1Bc0RHcDFLN202UjNQbUI3MVRNckhiTFhOQW50TFNubFloVmdjN014QlpnLVVYcGhoUjJKTGFNYVNQTkdSeEhwMS1uUkJBOVFsRzR1bmFwSDZrcGotQkhVdFRqZE10YS16RG9IRGhDRFBTR29PVThxdDc5VUFOcFg5Z3k0QXRLbkxndw",
-        "CBMisAFBVV95cUxQNzgzaUpwVEdfQ1FXNktDbGdTZl9hSG95VEVYUV9oelZiazY3TDdYQ1lqN0ZQX3BKbmZtWDJzaHBCZHI0QnFlR2JXalFzT3JGbmJZTmFpeDgtU0FmM2lXYS1wblZhNGF2TmZub0V3bGRUX0ZtRXRydUpEbHJQXzlXTnpTV294aTdoUE9tandtX21tNkV4b0dkaDMtMGN3bVljTzNvRTY3SG5xSDZLWmwxYg",
-        "CBMid0FVX3lxTE50Zm9HYzN2LVFmcTB1RWI4NFZFaU5fc3Rqb0FicmNPcEdWQ3NlZGVqa3JuclBpSWlwaEtDQVhuemd2U0RvdTVzZllGV0h1QkZsY0RkS29kaXZvdXVIcWJhLURZT3Rqa1daRFhjdkotb3VIWUEzY2s0",
-        "CBMidkFVX3lxTFBxbVlFNGt1dzRCb1dJaE04QWNadzFoRWZTODhuSFNrWFBCWVJGSzBFcU5FeGJYZjZzX0o2VGR2eDJKcnlOSlhjcVF2MjZYWjhCa3pxeE9xYUN1TXFyLW9SQ0J1eDhVdGI3dU1BekRMdDEtcXUyX0E",
         "CBMivgFBVV95cUxPaHdvNV9CTmhZT1g4N3JET0drN1BKUjFIQ2g1VFhBS2RuY3cxMVdvUVZZVGdzYy1fY2FGNFVabFFIaHZUWVNrZVZBTjZRajVIRHN0cURJMnhKLWctRTZLOTZ1Q2ljWlZwcXI4ZUhJMzJna2pFM1V5VlQxU0cydDVhcnZXcXNYbzZIcThQRjJ4R1FNMEpfbUxNRjlOdmlhdWoxMENUc29CNzQ4Nl9hYm1QcnFaNWtmLW4tNDdoSE1B",
         "CBMi2AFBVV95cUxOdlJ2MWZsaXBlMDktdDc5dXdrNFBhUmZJMUtHeGR6Mzczc1hINFpKSDRTNWt3d3ZuN21YdWI3MFI5TXd1aXcxYkdvRGQxcU1YOXg5dVNMTTFrTl92bW1udHJuWGFtdndzbVhxd3dWZEJ0MklCaWkxbVpzLWpleHlRR3JWMVZyMXRFdWxlNjdfOXhMVHI1RERqZVhVOWE0YnFtbVdwM3U1bGpXQWM4Sm15ZU9JYlJDSEtlMUl6Ni1iRDFjTFB3bjNHejFqZWxiZ2xGNk1pT3diV3A",
         "CBMiXkFVX3lxTE5YZGVTX2ZaRUFZNVZwMnNhVUdYdEhDcUl3RTMwQm0tempSSlUyeTFhQWZOUThqN3gwUzRVVXpDZUszekc5SEtMTzdKdnB3bTIxZ2lLMXZIamVka1BTd0E",
@@ -319,14 +311,22 @@
         "CBMitwFBVV95cUxNSEthUlhCeWoxZW1fYl9LN2xhZEFzT2k0T3hTcWxjSWRLc2tMaVJuT2NBeE9UVERGd3ZWdVBNN3RxYlExQmFoazN1S2tmU2pZeGJySmtNTUdaUW9XQ2xuaVV4dWRXaFNYLVJFM3g3TXNaZW5ERG8xZjFqbklsQ0JmalE1dWQ2czhoLUFobmgtaEVNYnZuS3ZkN3dVN3hKTE00WVlBclNnQnRCdEFLUDc1ZWVIclFOWU0",
         "CBMikwFBVV95cUxNbGRzM2xoOGNQeURiTWh4cTA2Q1hFOVBqcjRZeTROYzY4THk2WXJSNjdpcDg5NkFkWWR2ZU1MZkoyV0l5cEp5UEluaDhUaXozVmtjVVA3V1FraUlueUhRajVKUk5ZRU5abTJndnhhSFgwbHRzMzdJVkF0UERBeTNqU1J3bV8tcU0tUzdCcDE0b25xVjA",
         "CBMihgFBVV95cUxQQUZ2LWZqXzhyR1pncWpUZ01NZkRoZnE2eENGeFVlNjM0ekxudUJ0M2wtQUVmQzJCc2lKaXR5dzFUZWJUTExTVVNlYXdWY3NVcTV6ekdsNVNUV1VJR1hTeEtXQUZsZVkwVkNoV0h2M3UxTzczTzdzMVhGTTZ0M3RqQy1ndzM3d9IBiwFBVV95cUxOaTNTYnVqMHc1d1NzVEdraF9OY0RwYVdPV1hwb0FBMVdHMjJraHpnVWhSeU9ra2Y1TVNtWXdsSEFKVzRfWWozeEJEODh3X3FIQ1pQUnJYZTloNUNEWUluclk0cDg2YU5EbHpoWVphZklhamQxVXFlOV9VLU9pNnptQUs0T0s5YU9sX3gw",
-        "CBMifEFVX3lxTFA4UnRqaHhFTEpobGVUTm1WcjN3WkFnanlGTlJlUVhzLWhPb3FzMXJHcTE5TmdleF9kNDdGczByM0F6dHB2aTRFRkZmX3loVEVPMW0zSUN5QldncUpxaHo3eXJXbWhxaFFWTU1XUElLMEhoVFJqSXMza2UtazE"
+        "CBMifEFVX3lxTFA4UnRqaHhFTEpobGVUTm1WcjN3WkFnanlGTlJlUVhzLWhPb3FzMXJHcTE5TmdleF9kNDdGczByM0F6dHB2aTRFRkZmX3loVEVPMW0zSUN5QldncUpxaHo3eXJXbWhxaFFWTU1XUElLMEhoVFJqSXMza2UtazE",
+        "CBMiugFBVV95cUxNMmJCd3A5N3VvblJxekFaQUxsN2tiS1phaXhtVmZLMVRjcDR5dUhsOElJOFJXZDhhSEI3R1ZOVU9MVUwwN294dDdsZ0htWnE3MUc2ZU8wOWhyZEE4YTJuUjRoREFjSGdBZVUyWUR3MGpLNmd6blB6M0M5OHJWTlI4a2xxdWk2eUpiaFZ2RVY5UGh4ZUVGZVU3VjlaT0J5TVNvNm1kWVVhR0FnZE9PM3dlTnU4Nk9PS01tR0E",
+        "CBMi5gFBVV95cUxNNHhyYnVXdlR6YjJoeW5sOHJkT1VTaHNzZVhJQXhMRmE0SGdEY3llOXo5bnl2Y0hWOWh6UkxZNDdnZEFXNUl1X2lVb2RNNEVjMG9uRTJBVTNycmZyN0doc1RtOG8tUHZHT2VHcXNPSVFUNGlKMG5IdWhvZnA4M08wclJjcVBBd2hkR0xIblpKQ1lUeHNCT0lCLVp4c0Itb2xmN051aDM1WmF5bDdxS1lyel9NbEtSeEVzcGJJUjhyb2U5ZDhQb2dRV3NETmY3RU5ueklYdzBDc1M2bE5Ed0VNNjhvdjluQQ",
+        "CBMixwFBVV95cUxPc1cwcWFBUXFsX0ZobnJ6UnI2M0RHQVh5LW0tV0RyWkVGaW1WRmtsZFlJa0tzNUJLdl9Tb2RuQXU5TVFoUUNrNVdKSS1JMk9QQTdaZk5wNjVfZ1pjOEl2WEc2OGVVeTNkZU1TaGMzYjFQWkxicEJEcGxpLV9nazQwY0RCbmE0MFFyOENYU0ltbi1ja0c4NTZwSFRtZG1yQ3ZBNnJ4WTd4d0llSllUOG0zR25MMXFIUFNUdlRVU1Y4VmJLVEV4VTM4",
+        "CBMiowJBVV95cUxPWTdqY01XMHdNb2htRFVCZEVGNzN0azg4SXViNnQzb2duVjVYeEVOMEdPOTllUEZwbkRETE1lb2t5NnNNUGloN2xYTy1iVFBDNGhMMndFQ2tLbTRJcVdRTVgwMFNZMXJfRGY2RDhscGdROGJpMVVwVEFjYnVKYUFuam41di1pdnZ3UEpRM2dGMnNNNnI0a2JKYzVPbXR3Q3lmNTdzQWJfUjZ0UDhGS1FFa2FPVVpMRFZFVWZ5WHF3Y3dGdjdkeU13THBGYTNpX1kwNFhRM2xIbFEwTlhTZkg4RUt6Q0Q4MHFzaDI5Q0p4QkVHdy1NQWlzOE5PRFZTcUFUd21tVWxHd3BsdGhLbWl3dHZEamxFXzBVV3dzZ09KLVpFTGvSAagCQVVfeXFMTTcxR1N3LWppQ21LbWxWOFhWcUI5MXYxbFk0NE02RkJxblNNbVMzN1ViTV9kRWVyZXNtWmdaSGlVZ0IzV1hsVWFTOVQxWmh1TFJXdWRnempVWUljTUFTbElQSlk5RFRlb3dVZldiQTlpeHBRb2ltSmNLdk9SNjJKbmFTVmZjN3VkSF8yM0ZXNXF6cHZMelBuZmZ2Rm1MZGxlT0VuckRwZVdpaks1dDNVSjA4R1N5OWlJelZQRjQ1NzVmUzRqSjh4Yl85WWdCMTZ0RktOdWhYbTJzUnR1NEpCOVdTZzBwazBQZHQtMkdkV3hHQl9RT2ZkNE91cjAzVEVSSkZnVHNPWUhqWXVkOTdrdUR1eVczRGt0NVRQVXZnTkJhTjM0YWVUNTg",
+        "CBMilAFBVV95cUxNbzZDYVZ2UXl6YnFicFAzcnhBdmlJM09xNFU1eDhkbFNfSXJJYnRaTk5WVmZUTXhwZWJNYlBIdm9Lb3drZWZfQlFCbFNEQzhNNGtXdWJDaHAtMGN1VW41MGVnV1NzWHlVVlR3aUxZNnZBRTNNVmtxUUNmaFloeEx0RFl3bEltRWNJcFh0WG00NnBsRjlT",
+        "CBMi4gFBVV95cUxQY0VLMVhKb0hCc2lYOTZGck5CenExTWd4NzZsTlVyTU9zbHIwdWlPZWwtSThXNVhJc3NhZHQ3QkpSN0tuelcwZHk0aE5pajBkWVhnRGJTS19GUm5QTTg0aXhFYnFnR00td200dTZYSjBfYk1meGFBVHdWRS0tUWpCS1EtLWVPcmtmVk5ldDlOMVZGaC1GZklPNTFaTzlTZmVEQ2xJRjdFVWJVaWpNb28xcThjdWp1QTNwa09qYWJmbmE3aGRHYjAyUUJaRVVJTXNxZ1F4VEJXVWZmQ0FsZkxTTFdB",
+        "CBMijgFBVV95cUxOV19FT1BpLXRaZm1Ra0xjdVJzT2FKbDBhRzQzbmFqb2JzWEJWRWdUdVEzQndmOFV2LXItdzBUZHNjTUZObXF2b1JkZFFSNW94dmRyZzFuY2lRRVVqbjJDc1plVHJBUksyT19talpjd1dIMzlOc2ttYXJtZjMwNjVFUmJaRFlMeXhyaVNXMFBR",
+        "CBMivgFBVV95cUxPaFZLdGJSRHRiTU9OZVhQclRRQWZkVWFrdXEyZ3p5U0RmY1dXMzhfcWVFMWZkV05tMEhjNkVwYXFmU0c3Vlgzbnc3UUc2azh3bkZsbkJMVTM1eDNDQk84U201dnIwdWt6Zk00THhaZXRmVkhwdU16U2stQXdvVFFNY0Y5dWVuTG53dEFLcGU2SlpyUlRyd2puM1RmTjZxSWJVYVM2VkUxN1BSQ0w5aWc2MUZPMk53ZFROa19KUDh3"
       ]
     },
     "et-industry": {
-      "last_fetched": "2026-12-30T18:52:49.130Z",
-      "last_epoch": 1798530705000,
-      "etag": "\"0aa6b6f4cf51ca7ab3600442a57140dc3-gzip\"",
-      "last_modified": "Wed, 30 Dec 2026 18:37:14 GMT",
+      "last_fetched": "2026-12-31T11:46:42.150Z",
+      "last_epoch": 1798704777000,
+      "etag": "\"0578eb464db460bc400c9e34824a6b08c-gzip\"",
+      "last_modified": "Thu, 31 Dec 2026 11:33:01 GMT",
       "seen": [
         "https://economictimes.indiatimes.com/industry/healthcare/biotech/healthcare/tata-capital-healthcare-fund-iii-invests-30-million-in-tenet-diagnostics/articleshow/133299776.cms",
         "https://economictimes.indiatimes.com/industry/services/education/small-city-aspirations-power-education-loan-demand/articleshow/133324094.cms",
@@ -530,11 +530,13 @@
         "https://economictimes.indiatimes.com/industry/media/entertainment/music-labels-sony-warner-and-universal-t-series-fear-losses-as-they-challenge-openais-india-court-win/articleshow/136815709.cms",
         "https://economictimes.indiatimes.com/industry/healthcare/biotech/healthcare/a-new-picture-of-healthcare-in-punjab-mann-governments-1245-clinics-and-cashless-treatment-up-to-10-lakh-bring-relief-to-ordinary-families/articleshow/136990035.cms",
         "https://economictimes.indiatimes.com/industry/healthcare/biotech/healthcare/building-a-healthcare-innovation-hub-department-of-health-abu-dhabi-the-economic-times/videoshow/137021776.cms",
-        "https://economictimes.indiatimes.com/industry/healthcare/biotech/healthcare/punjab-youth-first-mann-government-provides-77149-jobs-opens-1512-aam-aadmi-clinics/articleshow/137132019.cms"
+        "https://economictimes.indiatimes.com/industry/healthcare/biotech/healthcare/punjab-youth-first-mann-government-provides-77149-jobs-opens-1512-aam-aadmi-clinics/articleshow/137132019.cms",
+        "https://economictimes.indiatimes.com/industry/healthcare/biotech/healthcare/what-to-check-before-buying-health-insurance-in-india/articleshow/137191821.cms",
+        "https://economictimes.indiatimes.com/industry/healthcare/biotech/pharmaceuticals/nine-big-moments-in-medicine-one-blood-test-many-cancers-and-eight-more-medical-firsts-and-breakthroughs-of-2026/freeform/137190849/"
       ]
     },
     "moneycontrol-business": {
-      "last_fetched": "2026-12-30T18:52:49.196Z",
+      "last_fetched": "2026-12-31T11:46:42.242Z",
       "last_epoch": 0,
       "etag": null,
       "last_modified": "Mon, 03 Jun 2024 17:36:31 GMT",
