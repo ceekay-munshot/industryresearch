@@ -1,7 +1,7 @@
 {
   "sources": {
     "google-news-industry": {
-      "last_fetched": "2027-01-01T11:57:03.282Z",
+      "last_fetched": "2027-01-01T19:20:03.782Z",
       "last_epoch": 1798531200000,
       "etag": null,
       "last_modified": null,
@@ -47,19 +47,18 @@
       ]
     },
     "gdelt-industry": {
-      "last_fetched": "2027-01-01T11:57:36.580Z",
+      "last_fetched": "2027-01-01T19:20:38.013Z",
       "last_epoch": 0,
       "etag": null,
       "last_modified": null,
       "seen": []
     },
     "google-news-companies": {
-      "last_fetched": "2027-01-01T11:57:37.580Z",
-      "last_epoch": 1798738317000,
+      "last_fetched": "2027-01-01T19:20:39.040Z",
+      "last_epoch": 1798797270000,
       "etag": null,
       "last_modified": null,
       "seen": [
-        "CBMigAJBVV95cUxNQ0l6bnhYT3dBcmFONUp4QVhOOHRTd0l0ZU9vZDlsRTZrekhKTUNfZF9ZWGlBaVJKSF8xRjQ0emx2WFJlVGFsYl9wZVBnaXNEVkRxc0NaNzV4aVNHVlZvY0l0aEpwUFVTeEtjMXRfOTRGeVoxWnJqbmxyR1MyaUFHN2V1R0dQdE9xN1VxS2lfbmVzS0huV29nVGlFZVR6WnJfY19rUk51eWF3RjVBZWlldS1UYktBVi1pcHNaZVlEQ2dZTkZjakZqWVk2SWp4Vzlqa25NazNaUVhwVzhPWjVSbXhYVC1lMWtlS0pGbC03M210TTlSb3JBMnZDVEM0UGFF0gGGAkFVX3lxTE9CZGpNX0YtVVNBU2hETXgyZGNZRXlVd0FTOWxLbU1Wbl9OUnZ4eHlZeVpFLUxKTkFnWlBTbU56Zk1tMVFRT2k3NmlYRG9hcGV0ejZhZktvYUMzSTlzdEtuODZISmRKTWZrQ2xQWG9SSndYVDlsNW5MUUlfUHBMYktUVXpEcERfcFI1cXZWSXY2NzdIMVVaaTlaSEkwRzRnajc4SHp0eGE0S241VTlSUzF5eUN6b2R4cnRxeEx0TUkxNmlXS3Q0dGRrUWFmdW1OWUwwMEZleTFDT3B5ODVyZkowTV9Zc0F4TXl4ellZWE5fNUd4ZmNjTnRtVHpaLVZZR0Rva3NJSEE",
         "CBMiowFBVV95cUxNWWs4bXVZYVFrMHpVOHkzY2Fpei12MjR2dzRkTHpha085eWdMXzdlc0VGWElVTUNiSzdPdzdqbHh0V2lHclFDZFB2TjBzN2ZPc3JpYTF1aWI1c2RTN2NyRGs5Z2VQT3MxeGFWdGtTOXdnck9za3JLR2xFYWt6b01yVXRCOHdFbXpMSUZPMVZJMENGNmpnbUpETmNWb1dNcW53RldJ",
         "CBMiekFVX3lxTE5fWWltOUgxNWF5N05LR1dSb2R4LVRQamsxUjhOWnVyTE5IdHFjQTRJZldkOHpnNXExOGJ3b0pKZ1V2ZVMxT3V4SmRUdkFiTG1mRktHd0VaMVhwUlAtV1dJQnlHdzFBZ0h0d2RVWUZERFRNYWZHcWtPNXl3",
         "CBMiZkFVX3lxTE8zSUQ3U2w0ajNJWGdqdVNDR0lnYm5qWXBwU1JUeHd2U0xHZXR0RE1EZEFxR0lXREtaNXc0UlR5RGpWdmNjTXhaeHlqcGdyeXJURkd2SENUem12UlRUYVphQ1NaS3dLdw",
@@ -358,14 +357,15 @@
         "CBMinAFBVV95cUxORG9FUksxM0ozUXh0QWQ5ejZoQWttZUN2R1kzZ2VrLVhDdGFCYmFoT3E4NzNTUlZPNDB2WFV2WVFrR1ZBU0hRd0gtUEloSE1vc25JRFg5RWtha21xQTlfeG9XbHRjdi14aFFuZlpDMUZmUUFVUDA4Z3pIZ3dlbElabkV1YjV1eV9BdkNMeHFJZ0dKNVI4aGtpb05YRl8",
         "CBMitwFBVV95cUxPWXF3RFU0Wm5xRlBQcEc5X29FYzRsNUtFXzJIampfOWlhcmlmM2hSYnRreTFJS2ZHSlhTYk5hel9HZVRmdk1BZ1JIVkx3OVNOSGJYSkJBNWpiYmdJS2hndDhlREJteDJqSXFVenN6TTF5QUlMZ09FbUFPSG9nRmFzUDYyQndVUF9aT0ZJb3RIOHNOb1hhU05RWnNPRzlCeHF0MkdnZDJNYm5WZmlVckpDQmNnZUdPTjg",
         "CBMivgFBVV95cUxNSUtnQlVYcTdLRVg3YklzTGxKYmxqd0pMRXA4VkNXNm5yRHF2N1dPWXM2S0FaRXNoSFM5X1gwUWt2Ml9pU2ttdTNzMkdMbEdkUGJTWEkwYnM1VzBPc3hqaG5vYXV6Sy04cld1N3FwdlVqMVBGT3RWUy1wbXJGb2ZRX1hia1BPSDhLaFZ1bjNXNjg3T3lIQmdfNmEwOEJSOGxaQk9wTTBlY1BmS3o4Qk5CZzVUeEhDeHNVTjZubTJB",
-        "CBMixAFBVV95cUxQenhnRjZPa21nbGl1NWh5WGk2NVRNZ1N3SC13WElqbUNrdHV2TWFrMFBpc0xLRXVaYXFxUld4OXd2bjMtRVNHX2xnUFk2RWdwa3cycTY2S3BEcTZhZDF2LUo2VF9uT2VxbXBObnZ2Y0p3NUdyVlJmTTdBWjRxNU1ZWE1pOFNNM3pyZEFld2thU1k5NGh6Q2lNTEd6REVoU2VpVWVyUV9CaDZCSTNsRnJGZ1lVd0V6MzdrWVJIOER1WjIxaktf"
+        "CBMixAFBVV95cUxQenhnRjZPa21nbGl1NWh5WGk2NVRNZ1N3SC13WElqbUNrdHV2TWFrMFBpc0xLRXVaYXFxUld4OXd2bjMtRVNHX2xnUFk2RWdwa3cycTY2S3BEcTZhZDF2LUo2VF9uT2VxbXBObnZ2Y0p3NUdyVlJmTTdBWjRxNU1ZWE1pOFNNM3pyZEFld2thU1k5NGh6Q2lNTEd6REVoU2VpVWVyUV9CaDZCSTNsRnJGZ1lVd0V6MzdrWVJIOER1WjIxaktf",
+        "CBMibkFVX3lxTE81RWJZaTFwQkdoNEowYzBDd3BUelU1U05aZFJrUmlTYXBVYVMzeU9kam5CS0tCRWFHQkJQdHVaV3hlSV85bFhzSnpVZGtJdnpENUk0ckNtVmpUSmpNUnZzWHNGWlZHQVdFNkZfakF3"
       ]
     },
     "et-industry": {
-      "last_fetched": "2027-01-01T11:57:37.651Z",
+      "last_fetched": "2027-01-01T19:20:39.086Z",
       "last_epoch": 1798127543000,
-      "etag": "\"05df74a6a75c1289920d82eee7b960d2f-gzip\"",
-      "last_modified": "Fri, 01 Jan 2027 11:36:37 GMT",
+      "etag": "\"0952f3fb2aa50e4b15c998091fb82bb6e-gzip\"",
+      "last_modified": "Fri, 01 Jan 2027 19:02:45 GMT",
       "seen": [
         "https://economictimes.indiatimes.com/industry/healthcare/biotech/pharmaceuticals/pharma-sector-revenue-to-grow-11-13-pc-in-fy27-on-strong-exports-domestic-demand-crisil/articleshow/134460174.cms",
         "https://economictimes.indiatimes.com/industry/banking/finance/banking/holding-companies-nbfcs-rejig-assets-income-to-escape-rbi-scrutiny/articleshow/134525412.cms",
@@ -385,7 +385,7 @@
       ]
     },
     "moneycontrol-business": {
-      "last_fetched": "2027-01-01T11:57:38.079Z",
+      "last_fetched": "2027-01-01T19:20:39.451Z",
       "last_epoch": 0,
       "etag": null,
       "last_modified": "Mon, 03 Jun 2024 17:36:31 GMT",
