@@ -1,7 +1,7 @@
 {
   "sources": {
     "google-news-industry": {
-      "last_fetched": "2027-01-01T01:03:43.362Z",
+      "last_fetched": "2027-01-01T12:00:45.186Z",
       "last_epoch": 1798723013000,
       "etag": null,
       "last_modified": null,
@@ -175,22 +175,18 @@
       ]
     },
     "gdelt-industry": {
-      "last_fetched": "2027-01-01T01:04:22.671Z",
+      "last_fetched": "2027-01-01T12:01:19.493Z",
       "last_epoch": 0,
       "etag": null,
       "last_modified": null,
       "seen": []
     },
     "google-news-companies": {
-      "last_fetched": "2026-12-31T19:15:38.491Z",
-      "last_epoch": 1798691034000,
+      "last_fetched": "2027-01-01T12:01:23.118Z",
+      "last_epoch": 1798791754000,
       "etag": null,
       "last_modified": null,
       "seen": [
-        "CBMibkFVX3lxTE5fclk1amVMSGhtX2sxRDlXQ0V3c0JySTh1YUVVOGZ6WTdQRU53RFBCYzMwZGtJNXByOS15UXZHNGhUaHhfM3JDTkdYbWluclljNmh2WndyS2QwX0w4eWZDdUVFd0h0c0podEVpcVRn",
-        "CBMi5wFBVV95cUxOV3lVVkVSTWlrRlJ6QzR1TUZsVGVoaWxyXzVsUUVhVHlLeC1kZHdmaFVpbDhOLXFfZmIyVWdRVFJnTlE1Z2ZMSWpFSVR4eXRNeXF0cmNBZ25tUG12NlRQYjlmSVozbGtjdXZ4aEtwcGFLU01xZ0dQTWZMTXZTa3NqcE9OLVlyNTNic1N2Rlg4MnFJWmQ4RkpMcENpNEVsV0tDTzlLXzFuZXNuN25jUVNOYldCODZwaXc0X0ZEelo4bjNablNrS1NfYkFhc0dPckpqTFhONWZELXQ4YVJ1czdJTTRsV3h6OVnSAecBQVVfeXFMTld5VVZFUk1pa0ZSekM0dU1GbFRlaGlscl81bFFFYVR5S3gtZGR3ZmhVaWw4Ti1xX2ZiMlVnUVRSZ05RNWdmTElqRUlUeHl0TXlxdHJjQWdubVBtdjZUUGI5ZklaM2xrY3V2eGhLcHBhS1NNcWdHUE1mTE12U2tzanBPTi1ZcjUzYnNTdkZYODJxSVpkOEZKTHBDaTRFbFdLQ085S18xbmVzbjduY1FTTmJXQjg2cGl3NF9GRHpaOG4zWm5Ta0tTX2JBYXNHT3JKakxYTjVmRC10OGFSdXM3SU00bFd4ejlZ",
-        "CBMinAFBVV95cUxOVDQxUGs2WFYyc2xmNjhrZFdBQWNhM2RkTjJ5UXI4a256NXBQTGxrR3hqMUxxU0JQamlyODY5RnZjMVJxYi15ZEJjczM5QzkweTl2cEplWXgxZXVEQWw5TWw3UjFKRW5HMzBJVWJpN3V0bXpIRlByUnhpSVZ5dWNuR1JETFp3cUozMC1TUXlWWWhQdWlpMUU2RUZSOGI",
-        "CBMinAFBVV95cUxQdkxBSU13ajJ3aURhMm5XSXR5SDhUMzB0b254bXUwZE9OUnlPeWRZM21mZFlVd3d0SzBhMUVfeG5vOEY2Y0pMTDkta2FTemtnSW03YTRuTHBEaHl4RjVoMEwzLUNKLTFZcDdycjIxbDk2LXlldVBoS2Vfbzhnc1Q2VWFvbVNuVk9fcDFGR1pmQk0wOGRudlA5MWhndnk",
         "CBMikgFBVV95cUxOY21JbnZpN1g0cERBX2pkeVR2anNSenhDN3FsSVpXMEhDZV9vTEdHQ0pIaEltcGhEbUMyOTNaRW9rUkpEWmdOYlZlU1ZyRHRzUTFldnZ2SlpmWGFUSjMtMnVXV2xadVBSdkpxdTlGcm1Fakl3SzVocE5iWThYWEJKRzA0TmlXMklqRTEwRW0zQmZfZw",
         "CBMiyAJBVV95cUxQU1ZqYldmQ2N6eVhjV2x6RXREVUpXZFlacHhYRFU2eTY5cW9QbU11REJQTHR5YUx2MzVMRDN6V2pHMUc5YlBCaTMxYjZVeUZxZEsxM3BnZ3c0bUFSTmZSS2hiOHdmMTREZUQyelhJSHE4bDJzTl9aRnhUZEFyUXRlNDdzai1yOU43WmEzLV81clZFdFFrcDJ6ZlNVQmFYOUd0b01ZVFdDRnVNOENEUjdHdXl0ZFJFUm5Ca3U4TWw1LW1uQ0IxckljeVpzMEc1bkJQSm56NWxGSFo5cG9hRWxhWmRzOUJjVUJMNjJxcVZ6Y0NSSXRGdGlDTVdycmk2dWNEV1VKNVJqTHlubnBmVFhlLUZtUUYzVU95XzRvNFA0SjJhUkt4WjVsOUVWT1ZnMjhBd0RRdThpU3N0WnRFOGo4R1BEZjFSWkFC",
         "CBMiwgFBVV95cUxQZUN5NnZ5S1hqMTY1MmJDM2Zjdm5Db3JJdzBDakZnUGF3RTlocEdvSnZMZ1VsTFY3V3FRVUV3bjZERTczMUdNUjFBeF9wWUZBY0NqLVNEVEl4TlFjX2xIY09YNFgycjJOdVZVcDBWQUFHaUhXR1cyMlpPeG5sSjJsdGlKUkh4VkxNRklHX05wNExrUWdUYWo4VDJlRkg1Z1BRSzNmRFBpSVRPQnRVZkdWay1IaUdqTFZqSHBfTzV5aDFmUQ",
@@ -486,14 +482,18 @@
         "CBMibkFVX3lxTE5YcUxjZTdDOWtYZ2JEY2tSYml5b0sxV0lqdGprVlBlbmFyMncwZ1VHWHQ0dE9va185VnkzNVdqM1pjd0dKWnpsaF9GRDJDN1lDVUo4Tnk2Qk9NY3FzRmo2VG1weWF4SUdhZDU5dE9B",
         "CBMiZ0FVX3lxTFA4OGU1bmJiM2ZFREFpOG9FV0U2NUc4dmdmdi1oZnR3M2p2eTg3c0wteWtBMXR6WXlTNGpVaEVrcmdVQ2dhOTlLbnZaU21DeVNpWElpUkNXM0JseFVsTUQ4Rk1LQktqTnc",
         "CBMimAFBVV95cUxQd0pETC16YXhreEw0Zk5ubWN4S1VrNDRlRmMwR3hkcmVoZUQxMFBEVWxub0FnRzVRMU85ZFhqT21kQUs3aVdBYXVQd1RFMk83WUNtMV9XUFgxSmI5TFR4bkdxaUU2ZGlfWmxhQ1paNDVFcDR2a2NKMmdZTWxjaU1IOUxXZUk5RXp6Q0lLY3NFdHZIRWo4cmNRZQ",
-        "CBMihgFBVV95cUxNdExNZGNCYzktNDhOdm1NSVhuRUlhQ3FPMVNlcUlReWN3VDgwUGt1Zl90TWJ2M2NwQnpvQXRYQU9NLTUyTklHTEpWTVFDcVBncTY0aGQ1YjZuZFBUT1poSmw5YnVvYUxuVnl6OVFKYUlfRXhEQ2FOOFBSQmZxbzgzU0lyU0RIUQ"
+        "CBMihgFBVV95cUxNdExNZGNCYzktNDhOdm1NSVhuRUlhQ3FPMVNlcUlReWN3VDgwUGt1Zl90TWJ2M2NwQnpvQXRYQU9NLTUyTklHTEpWTVFDcVBncTY0aGQ1YjZuZFBUT1poSmw5YnVvYUxuVnl6OVFKYUlfRXhEQ2FOOFBSQmZxbzgzU0lyU0RIUQ",
+        "CBMibEFVX3lxTFBDTy1tZ0luLTFkTkVvZFY3Z0ViRGpkVVRRYjV1T0Vaam5JRzQ3WWQxUnE1aE1EVS1jM1BBSGpKbjBIdDh2eV9zblQtNlFFTlBORGNySmdzTVdjaDVHR1VhY29XTEQtelNXVGFkSg",
+        "CBMiswFBVV95cUxNQ3d3cExBYm1LYkZWbUpKMy1vaENvZTJIRldKTE9rSng0NzVFeG5Dc0kxWDUzeDNKbXZRa05aV1F6LWJneGRkcXJTOE1nSzZFN0lMa0d1T3BhLVRHc1hlOFM2eXNmMHNIRnJpRTVWOC11WVBNbmI1ZTlVNXo2bzhoTkF5ZnNyclRCaXhzSzk2NzR2THY0VFFUWjhNLWJIaTJRcXA3NVNSUWJsbFB4aDhrMzhicw",
+        "CBMijAFBVV95cUxOeF9tOXVCX0xITXhfU1BRUTNaYnpRMUpWMG1HM3dGbHdha1FYekdCMlBOcXBsMEFJd29TcXFLWnVQRXJGREVIbTRYeWxRY05teWpNLXduWTVXQkI0T21rcGYtanFBMWYyeU1SRHNRYlNOVm1vMWFJZ2EwOTlFbnZkTWE0NW1Gam9iYldObQ",
+        "CBMinAFBVV95cUxNVF9MZ3hadllsWHZVRDAxRFlGbEx0bExPMG5Jc3FWdVpubnhISHdEMFdhbkMzY2dvcGVCdGVYTElTQi1BTVpPU003emVTNnJRaDZNbTRTendFSEhBM2ZLRzhoV0R6NmJVNUQtWHFjU3QxT1FROWVZaEpNUzNibDR4eExJQmNCanZqQkFKYmw4VUprWlV4T0RkRmlJb1g"
       ]
     },
     "et-industry": {
-      "last_fetched": "2026-12-31T19:15:38.623Z",
+      "last_fetched": "2027-01-01T12:01:23.154Z",
       "last_epoch": 1797766862000,
-      "etag": "\"04df56b5df30af4c53522a292f5cee505-gzip\"",
-      "last_modified": "Thu, 31 Dec 2026 18:52:32 GMT",
+      "etag": "\"05df74a6a75c1289920d82eee7b960d2f-gzip\"",
+      "last_modified": "Fri, 01 Jan 2027 11:36:37 GMT",
       "seen": [
         "https://economictimes.indiatimes.com/industry/indl-goods/svs/chem-/-fertilisers/himadri-speciality-chemicals-sets-rs-3000-cr-revenue-target-for-its-arm-birla-tyres/articleshow/133313272.cms",
         "https://economictimes.indiatimes.com/industry/cons-products/liquor/diageo-agrees-to-reformulate-india-whisky-rum-drinks-after-flavouring-breach-sources-say/articleshow/133301953.cms",
@@ -575,7 +575,7 @@
       ]
     },
     "moneycontrol-business": {
-      "last_fetched": "2026-12-31T19:15:38.785Z",
+      "last_fetched": "2027-01-01T12:01:23.223Z",
       "last_epoch": 0,
       "etag": null,
       "last_modified": "Mon, 03 Jun 2024 17:36:31 GMT",
