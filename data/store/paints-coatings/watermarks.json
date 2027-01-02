@@ -1,7 +1,7 @@
 {
   "sources": {
     "google-news-industry": {
-      "last_fetched": "2027-01-02T00:58:52.877Z",
+      "last_fetched": "2027-01-02T10:57:33.647Z",
       "last_epoch": 1798797360000,
       "etag": null,
       "last_modified": null,
@@ -222,20 +222,18 @@
       ]
     },
     "gdelt-industry": {
-      "last_fetched": "2027-01-02T00:59:04.395Z",
+      "last_fetched": "2027-01-02T10:58:09.259Z",
       "last_epoch": 0,
       "etag": null,
       "last_modified": null,
       "seen": []
     },
     "google-news-companies": {
-      "last_fetched": "2027-01-01T19:21:19.196Z",
-      "last_epoch": 1798813397000,
+      "last_fetched": "2027-01-02T10:58:10.313Z",
+      "last_epoch": 1798879424000,
       "etag": null,
       "last_modified": null,
       "seen": [
-        "CBMikwFBVV95cUxPbDQ3Y1dGSTFWM1pVU3AyRHJjd245aFhqTGtURlpVQ2dpblFHZkZMV3ZzdDlpTzJpclB2MlVrLVJuRGN4R2xxbTdnOEhRVEZpdUdwak5ubGpDSmx4bkJJOXNVUTVJQVFpamJHYThvMWhjdnRfcVFkVngwNjY0Tl9jS3hPb1RmVUw0bjBhbjZSN2hnTlE",
-        "CBMirgFBVV95cUxQSnlQQmZJQVV5OC1Hd1JGeHgzbWRzc2hBTEdoRng4alhRXzM1T1hZaXl3TFpadUxwZU9KQVFQMjNZTGlOQ2lfVTRQOUpHV0N6RDJmRDJiSHNhWnZZLXluMWExelphYkdhMHRoZ1JPbXJkTm1GcnV6ZUtnSlpmdDNGekZ2Z0tOOGJLSVJtYjVBaDZScnk1STdvQUMxMXlUbDJtbVB6eTlsczBtZXgwMkE",
         "CBMitwFBVV95cUxQOXNDbE94cnZCR0NhMThfWklHS3d0eC1IZExXMjBmSkI2OUxwLUJrUEdTZWk3bEltWEw2MFlVd1dabUt0Tm5YQUktWW5FMS1NN0RCRC11eVpUVERfMUltRFFONVJINWFjTGU2YVJMZGFsM2FpVFppMno3c1NMNDlSN3ZRMjd1WlJ6TDhaQWZXc2ZNLUFBb3ZHWW51SjBMRUgzUkFGNmFzMFlWVy1Mbjg1YmJMSkNwb1k",
         "CBMirAFBVV95cUxOazBSTEFUWlFzVEx1LXp5X19KQUJwMmE3cG1pLVoxN0ZDQnNQWjB3UU0zc2RTTFdGTlphQ2FPN1VtMGNfdGdTaUhzVVlxel9fbHVPbmtqVVNqSGdqU1NSbm4zaHRjaHh4TW82eEE4enpvekZ3NnE4R2h2ZHJkbUNJX2NBVzhsR2xjanktMDFBa05KNVZsY2RfWkUzbklOUUxHdFVmcHQ5VUI0dzJO",
         "CBMirgFBVV95cUxOSzJtN0dicTNjOUlfYmdKWDdBUHRLUUY2aElfbkVVLUdhZGF6eGtVc3lla3doamlCdVp0bHVMdGJtM3Z0NmRaWWJkdWNMTUxaOWFyb3RzY1NlUllqSDN6aXNrTTV1d2x3eFg4cF96M1NjbFk5eEU2MmJkMmtKMGp0M21rRTBxVzRpalBfMGIxV0hNbzNUVFAyeVJuMy1LWHQ4MXF6YnctX2pEYXBfM2c",
@@ -533,14 +531,16 @@
         "CBMixAFBVV95cUxNUERYWWxLelhfMEw0dDVUUkJRYnRWOFdoeUZvQW5WbXhaTFVZOUVkTThQbE16WFdVc3ZKaTRfRUlkcy1GZVQyWUFuWURWSFV2d09pQXF2WlBGUmp1blNQcjBmS3hzZEhTMzNVQmFla2NHd2E1V0hwTGxBUHR0Z0JobWVPbUxzX2U5RHJsU2RlaDhCc2o0Y1VEYUtNWm5yR1d1OFdCZDNDQkFhNlI0NWFlNF9CV2dnNlpxUDEyNEtTbEJ0UkVa",
         "CBMivgFBVV95cUxONXQtdmhmeVNjdGVxMXZLRW1uQzRMQVA0NUxIMGhvRzNCNXA0cl9GSk9WWF9WTUFFMVU5eEx4WXd5aVZuMWhmVXY4UENkYWl0QTVCVWJRVkNUYWZ5eHRSN0ZVWjlRd3gwUE9UUzExYzBnOHFrd0Z6NWlXWUx5aGIwcHNCOU44RENnbHFxV1dmZjBTd0VZLW8xS2N5NFZONy1KekpUMVlDLXNtbDFhLVA0SmZocnFKbHh2VGU5NnFR",
         "CBMigwFBVV95cUxNZld2YUdSYzFZc0lMdzN5TkhKUXJpcDlfQUx5eDB1SG9VaFJJU2pqTHA3cWVlY2lkZnFhWHBLZnpYQmQ4ckdhMFBmTm5jOWZzbjhldUtFbXRyOThHVEh1alpwUEVqcUhwN243NGU0dWNDQXdoNjNUSEVXRXJ1UmV1TTJrRQ",
-        "CBMipgFBVV95cUxPVFFhWWlOTmRMTTFKMmZEOVVfR0VwZmdZV01yNldMWmlhTnB0WENjc1dWMllaQy0wRmpHb0pVd0lhY1ExMVFERlNmdUJUaGhncEc2RV95SUNqYmN1aVN1U2NGaVllZ3pHQ0RxVVNJbS1neTJqNlBub25HQWJzSHJGMlpGVWI0dWpYWlRZTUFndlJCWEhyZU1sdzIwM1hKaDN6NGFxRmZR0gGrAUFVX3lxTE5RcnB4bnZvWl9STGQzb0EwY0dZR3AyVmliOHh1bjYzNUxkOXhReXpHNnZzNnhqNEJFNTl5VjFieFNsTkdKOEM1ZzZ0d2dYQjlkNzVqLVBINW9uTEdGWkh0LWduZFF4UERRcWVZUWZDR2ctc01qdGhkWHNsa3lUejUxcUUzekM1WVZoVEttVEs3LW5DSG5lNDl4amwwcEROWGZJZkFDVFJTMEUzMA"
+        "CBMipgFBVV95cUxPVFFhWWlOTmRMTTFKMmZEOVVfR0VwZmdZV01yNldMWmlhTnB0WENjc1dWMllaQy0wRmpHb0pVd0lhY1ExMVFERlNmdUJUaGhncEc2RV95SUNqYmN1aVN1U2NGaVllZ3pHQ0RxVVNJbS1neTJqNlBub25HQWJzSHJGMlpGVWI0dWpYWlRZTUFndlJCWEhyZU1sdzIwM1hKaDN6NGFxRmZR0gGrAUFVX3lxTE5RcnB4bnZvWl9STGQzb0EwY0dZR3AyVmliOHh1bjYzNUxkOXhReXpHNnZzNnhqNEJFNTl5VjFieFNsTkdKOEM1ZzZ0d2dYQjlkNzVqLVBINW9uTEdGWkh0LWduZFF4UERRcWVZUWZDR2ctc01qdGhkWHNsa3lUejUxcUUzekM1WVZoVEttVEs3LW5DSG5lNDl4amwwcEROWGZJZkFDVFJTMEUzMA",
+        "CBMiYkFVX3lxTE5zbW9OMWRYdkdqZ0xUVjJjZVllSGx3cnV1MWh3VWpSbV8xUEd1NTJBQzBwTmtBdk1qUjZ5YkhycTVYWUw0Q0JrU1doeVFOQmlTbm91X1NGNTk3c004QXNUY1FB",
+        "CBMiY0FVX3lxTFA2YVlHdkMya010STJWbmdwNm5GeW52VkJwVGVpbGtzWkp4dFhqTW1PWkVENW9ndzE0b3JmMkl6dW5icXIxQ2xaOWtCZFhFOGswcXkycjRPZmtaQ0VHSWJkdVNESQ"
       ]
     },
     "et-industry": {
-      "last_fetched": "2027-01-01T19:21:19.295Z",
+      "last_fetched": "2027-01-02T10:58:10.396Z",
       "last_epoch": 1797691412000,
-      "etag": "\"0952f3fb2aa50e4b15c998091fb82bb6e-gzip\"",
-      "last_modified": "Fri, 01 Jan 2027 19:02:45 GMT",
+      "etag": "\"0363017c3e51929739132198e460a9f49-gzip\"",
+      "last_modified": "Sat, 02 Jan 2027 10:33:01 GMT",
       "seen": [
         "https://economictimes.indiatimes.com/industry/indl-goods/svs/steel/jindal-stainless-investing-rs-900-crore-to-increase-cold-rolling-capacity-to-2-67-mt-by-fy28-md/articleshow/133270494.cms",
         "https://economictimes.indiatimes.com/industry/services/property-/-cstruction/maharashtra-govt-forms-panel-to-tackle-chakan-industrial-belts-infrastructure-crisis/articleshow/133285550.cms",
@@ -627,14 +627,14 @@
       ]
     },
     "moneycontrol-business": {
-      "last_fetched": "2027-01-01T19:21:19.384Z",
+      "last_fetched": "2027-01-02T10:58:10.475Z",
       "last_epoch": 0,
       "etag": null,
       "last_modified": "Mon, 03 Jun 2024 17:36:31 GMT",
       "seen": []
     },
     "pib-releases": {
-      "last_fetched": "2027-01-01T01:01:16.361Z",
+      "last_fetched": "2027-01-02T10:58:10.867Z",
       "last_epoch": 0,
       "etag": null,
       "last_modified": null,
